@@ -1,0 +1,3058 @@
+{
+  "validated": [
+    {
+      "name": "BVL Supply Chain CX",
+      "aliases": [
+        "BVL Kongress",
+        "Deutscher Logistik Kongress"
+      ],
+      "dates": "October 21-23, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Estrel Berlin",
+      "summary": "Premier supply chain conference connecting logistics experts with cutting-edge innovations. Target: C-level executives, logistics managers. Highlights: German Logistics Award, networking night.",
+      "website": "https://cx.bvl.de/en/",
+      "logo": "https://cx.bvl.de/_assets/9ebe51156f8229bdb6dd8b3e7a310c1f/Static/cx/img/logo.svg",
+      "tags": [
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "LogiMAT",
+      "dates": "March 24-26, 2026",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "venue": "Stuttgart Trade Fair Centre",
+      "summary": "Europe's biggest annual intralogistics exhibition. Target: warehouse managers, automation engineers. Key topics: automation, software, material handling, process management.",
+      "website": "https://www.logimat-messe.de/en",
+      "logo": "https://www.logimat-messe.de/sites/all/themes/logimat/logo.png",
+      "tags": [
+        "Automation / Robotics",
+        "Intralogistics",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Intermodal Europe",
+      "dates": "November 10-12, 2026",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "venue": "Rotterdam Ahoy",
+      "summary": "Leading event for container and intermodal transport industry. Target: shipping lines, port operators, freight forwarders. Focus: multimodal logistics, container shipping.",
+      "website": "https://www.intermodal-events.com/",
+      "logo": null,
+      "tags": [
+        "Rail",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Interpack",
+      "aliases": [
+        "interpack"
+      ],
+      "dates": "May 7-13, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Messe Düsseldorf",
+      "summary": "World's largest trade fair for processing and packaging. Target: packaging engineers, food/pharma manufacturers. Key topics: sustainable packaging, automation, Industry 4.0.",
+      "website": "https://www.interpack.com/",
+      "logo": "https://www.interpack.com/interpackcache/picf/1/3/9/4/24010191707465177/interpack2026_banner_og.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Food & Beverage",
+        "Packaging",
+        "Pharma / Healthcare",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "IFA Berlin",
+      "aliases": [
+        "IFA"
+      ],
+      "dates": "September 4-8, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin",
+      "summary": "Global trade show for consumer electronics and home appliances. Target: retailers, tech companies, media. Highlights: latest innovations in smart home, entertainment tech.",
+      "website": "https://www.ifa-berlin.com/",
+      "logo": "https://drive.ifa-berlin.com/drive/2024/04/IFA-logo-black-square.jpg",
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "BreakBulk Europe",
+      "aliases": [
+        "Breakbulk Europe"
+      ],
+      "dates": "June 16-18, 2026",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "venue": "Rotterdam Ahoy",
+      "summary": "World's largest event for project cargo and breakbulk industry. Target: heavy lift operators, project cargo specialists. Focus: oversized cargo, specialized transport.",
+      "website": "https://www.breakbulk.com/",
+      "logo": "https://ite-prod-cdn-end.azureedge.net/sharedmedia/breakbulk/media/agenda/breakbulk-events-media-open-graph.png?ext=.png",
+      "tags": [
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    },
+    {
+      "name": "E-Commerce Berlin Expo",
+      "dates": "February 17-18, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin",
+      "summary": "Germany's leading B2B e-commerce event (10th anniversary). Target: online retailers, e-commerce managers. Key topics: digital commerce trends, fulfillment, marketing.",
+      "website": "https://ecommerceberlin.com/",
+      "logo": "https://ecommerceberlin.com/opengraph-image.jpg?86cfe0fe0dcee298",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "TOC Europe",
+      "dates": "May 19-21, 2026",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Hamburg Messe",
+      "summary": "Terminal operations conference for port and shipping industry. Target: terminal operators, port authorities. Focus: container handling, port automation, efficiency.",
+      "website": "https://www.tocevents-europe.com/",
+      "logo": null,
+      "tags": [
+        "Automation / Robotics",
+        "Shipping / Maritime"
+      ]
+    },
+    {
+      "name": "SPS",
+      "aliases": [
+        "SPS - Smart Production Solutions",
+        "SPS IPC Drives"
+      ],
+      "dates": "November 24-26, 2026",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "venue": "Nuremberg Exhibition Centre",
+      "summary": "Leading trade fair for industrial automation. Target: automation engineers, plant managers. Key topics: smart manufacturing, robotics, digital factory.",
+      "website": "https://sps.mesago.com/",
+      "logo": "https://sps.mesago.com/content/dam/messefrankfurt-redaktion/technology/logos/sps-it-smart-production-solutions-bangkok-1x1.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Swissbau",
+      "dates": "January 20-23, 2026",
+      "city": "Basel",
+      "country": "Switzerland",
+      "venue": "Messe Basel",
+      "summary": "Switzerland's leading construction trade fair. Target: architects, builders, construction professionals. Focus: building technology, sustainable construction.",
+      "website": "https://www.swissbau.ch/",
+      "logo": "https://www.swissbau.ch/media/raw/3f633fa9d99f9b47a36940d2c9051f59d4d8c160c715cdf360959a6924864372/Swissbau%20Favicon.png",
+      "tags": [
+        "Construction / Machinery",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "XPONENTIAL Europe",
+      "dates": "March 24-26, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "CCD Congress Center",
+      "summary": "Unmanned systems and robotics conference. Target: drone operators, robotics engineers. Key topics: autonomous vehicles, drones, AI integration.",
+      "website": "https://www.xponential-europe.com/",
+      "logo": "https://www.xponential-europe.de/logo",
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "CeMAT",
+      "dates": "April 20-24, 2026",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Fairgrounds",
+      "summary": "Intralogistics and material handling fair (co-located with Hannover Messe). Target: warehouse managers, logistics planners. Focus: automated guided vehicles, warehouse systems.",
+      "website": "https://www.hannovermesse.de/",
+      "logo": "https://www.hannovermesse.de/files/files/assets/v6.5.7/assets/static/hannovermesse/meta/og-hannovermesse.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Intralogistics"
+      ]
+    },
+    {
+      "name": "AgriSIMA",
+      "aliases": [
+        "SIMA"
+      ],
+      "dates": "February 22-25, 2026",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris-Nord Villepinte",
+      "summary": "International agricultural machinery exhibition. Target: farmers, agricultural dealers. Key topics: precision farming, agricultural innovation.",
+      "website": "https://www.simaonline.com/",
+      "logo": null,
+      "tags": [
+        "Agriculture",
+        "Construction / Machinery"
+      ]
+    },
+    {
+      "name": "Gartner Supply Chain Symposium",
+      "aliases": [
+        "Gartner Supply Chain Symposium/Xpo"
+      ],
+      "dates": "May 18-20, 2026",
+      "city": "Barcelona",
+      "country": "Spain",
+      "venue": "CCIB Barcelona",
+      "summary": "Premier research-driven supply chain conference. Target: supply chain executives, CSCOs. Highlights: Gartner research insights, peer networking, technology showcase.",
+      "website": "https://www.gartner.com/en/conferences/emea/supply-chain-spain",
+      "logo": null,
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "GREENTECH FESTIVAL",
+      "dates": "April 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Station Berlin",
+      "summary": "Leading platform for business sustainability and green technology. Target: sustainability managers, green tech innovators. Focus: decarbonization, circular economy.",
+      "website": "https://greentechfestival.com/",
+      "logo": "https://greentechfestival.com/wp-content/uploads/2025/07/DHL-GTF-FESTIVAL-REPORT.jpg",
+      "tags": [
+        "Construction / Machinery",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "EuroCucina",
+      "dates": "April 21-26, 2026",
+      "city": "Milan",
+      "country": "Italy",
+      "venue": "Fiera Milano Rho",
+      "summary": "Biennial international kitchen furniture exhibition. Target: kitchen designers, furniture retailers. Highlights: latest kitchen trends, appliance innovations.",
+      "website": "https://www.salonemilano.it/en/manifestazioni/eurocucina",
+      "logo": null,
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "OMR Festival",
+      "aliases": [
+        "OMR"
+      ],
+      "dates": "May 5-6, 2026",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Hamburg Messe",
+      "summary": "Europe's leading digital marketing and tech event. Target: marketers, startup founders, tech executives. Key topics: AI, e-commerce, content, data.",
+      "website": "https://omr.com/",
+      "logo": "https://omr.com/daily/img/omr_daily_social-share-image_v1.png",
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Xylexpo",
+      "dates": "June 9-12, 2026",
+      "city": "Milan",
+      "country": "Italy",
+      "venue": "Fiera Milano Rho",
+      "summary": "International woodworking technology exhibition. Target: furniture manufacturers, wood industry. Focus: wood processing machinery, manufacturing solutions.",
+      "website": "https://www.xylexpo.com/",
+      "logo": "https://www.xylexpo.com/images/xylexpo_social.jpg",
+      "tags": [
+        "Construction / Machinery",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Fashion Week Berlin",
+      "dates": "January 30 - February 2, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "Germany's premier fashion event showcasing AW26/27 collections. Target: fashion buyers, designers, media. Features: runway shows, exhibitions, networking.",
+      "website": "https://fashionweek.berlin/",
+      "logo": "https://fashionweek.berlin/fileadmin/user_upload/HotelZoo_Logo_black_V1_neu.svg",
+      "tags": [
+        "Fashion / Textile",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "K5 Future Retail Conference",
+      "aliases": [
+        "K5 Konferenz"
+      ],
+      "dates": "June 23-24, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Estrel Berlin",
+      "summary": "Leading e-commerce conference in Germany. Target: e-commerce executives, retail innovators. Focus: digital retail transformation, omnichannel strategies.",
+      "website": "https://www.k5.de/",
+      "logo": "https://k5.de/wp-content/uploads/2024/02/2a380e9b8521d743c60f18bdb2ddcc81.png",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Deutscher Materialfluss-Kongress",
+      "aliases": [
+        "Materialfluss-Kongress"
+      ],
+      "dates": "April 15-16, 2026",
+      "city": "Dortmund",
+      "country": "Germany",
+      "venue": "Westfalenhalle",
+      "summary": "German Material Flow Congress for intralogistics. Target: logistics engineers, automation experts. Theme: 'Beyond Automation' - next-gen material handling.",
+      "website": "https://www.bvl.de/",
+      "logo": "https://www.bvl.de/files/429/2106/standard-share-image.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Intralogistics"
+      ]
+    },
+    {
+      "name": "StocExpo Europe",
+      "aliases": [
+        "StocExpo"
+      ],
+      "dates": "March 10-11, 2026",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "venue": "Rotterdam Ahoy",
+      "summary": "Largest event for tank storage and future fuels industry. Target: terminal operators, energy companies. Focus: energy storage, sustainable fuels.",
+      "website": "https://www.stocexpo.com/",
+      "logo": "https://easyfairsassets.com/sites/157/2020/04/STOC-EXPO-11-MAR-2020-LR-22.jpg",
+      "tags": [
+        "Energy / Chemicals",
+        "Intralogistics",
+        "Shipping / Maritime"
+      ]
+    },
+    {
+      "name": "Bits & Pretzels",
+      "dates": "September 28-30, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "ICM Munich",
+      "summary": "Europe's leading founders' festival during Oktoberfest. Target: startup founders, VCs, corporate executives. Highlights: networking, masterclasses, Oktoberfest finale.",
+      "website": "https://www.bitsandpretzels.com/",
+      "logo": "https://cdn.prod.website-files.com/65a699b9cbf436f3d7fd1318/6781173362bd6bb7ccabeed9_Bits%26Pretzels25_meta-description.png",
+      "tags": []
+    },
+    {
+      "name": "Plast",
+      "aliases": [
+        "PLAST"
+      ],
+      "dates": "June 9-12, 2026",
+      "city": "Milan",
+      "country": "Italy",
+      "venue": "Fiera Milano Rho",
+      "summary": "International exhibition for plastics and rubber industries. Target: plastic processors, packaging manufacturers. Key topics: recycling, sustainable materials.",
+      "website": "https://www.plastonline.org/",
+      "logo": "https://plastonline.org/wp-content/uploads/2025/07/plastonline-favicon-420x420.jpg",
+      "tags": [
+        "Packaging",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "Fakuma",
+      "dates": "October 12-16, 2026",
+      "city": "Friedrichshafen",
+      "country": "Germany",
+      "venue": "Messe Friedrichshafen",
+      "summary": "World's leading trade fair for industrial plastics processing. Target: injection molding specialists, plastic engineers. 30th edition with 1,500+ exhibitors.",
+      "website": "https://www.fakuma-messe.de/en/",
+      "logo": "https://www.fakuma-messe.de/wp-content/uploads/2024/08/fakuma_og_logo.png",
+      "tags": [
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Wire",
+      "aliases": [
+        "wire Düsseldorf"
+      ],
+      "dates": "April 13-17, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Messe Düsseldorf",
+      "summary": "World's leading trade fair for wire and cable industry. Target: wire manufacturers, cable producers. 2,700 exhibitors from 65 countries.",
+      "website": "https://www.wire-tradefair.com/",
+      "logo": "https://www.wire.de/cache/picf/7/2/3/4/23191511256034/wir1802_tm01_rgb01.gif",
+      "tags": [
+        "Trade Fair"
+      ]
+    },
+    {
+      "name": "Tube",
+      "aliases": [
+        "Tube Düsseldorf"
+      ],
+      "dates": "April 13-17, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Messe Düsseldorf",
+      "summary": "World's largest exhibition for tube and pipe processing. Target: tube manufacturers, steel industry. Co-located with Wire Düsseldorf.",
+      "website": "https://www.tube-tradefair.com/",
+      "logo": "https://www.tube.de/cache/picf/7/2/3/4/23191511256034/wir1802_tm01_rgb01.gif",
+      "tags": [
+        "Trade Fair"
+      ]
+    },
+    {
+      "name": "EIMA International",
+      "aliases": [
+        "EIMA"
+      ],
+      "dates": "November 10-14, 2026",
+      "city": "Bologna",
+      "country": "Italy",
+      "venue": "Bologna Fiere",
+      "summary": "International agricultural and gardening machinery exhibition. Target: farmers, agricultural dealers. 1,750 companies, 60,000+ machine models.",
+      "website": "https://www.eima.it/",
+      "logo": "https://www.eima.it/images/logo-eima.png",
+      "tags": [
+        "Agriculture",
+        "Construction / Machinery"
+      ]
+    },
+    {
+      "name": "LOGISTICS & AUTOMATION",
+      "aliases": [
+        "Logistics & Automation Hamburg"
+      ],
+      "dates": "June 2-3, 2026",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Messe Hamburg",
+      "summary": "Leading trade fair for intralogistics and material flow. Target: logistics decision-makers, warehouse operators. Focus: automation, digitalization.",
+      "website": "https://www.logistics-automation.de/",
+      "logo": "https://elitedomains.de/static/images/brand/open-graph.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Intralogistics",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Handelslogistik Kongress",
+      "aliases": [
+        "Log 2026"
+      ],
+      "dates": "April 21-22, 2026",
+      "city": "Bonn",
+      "country": "Germany",
+      "venue": "Alter Bundestag",
+      "summary": "32nd Retail Logistics Congress. Target: retail logistics managers, FMCG professionals. Focus: sustainable packaging, supply chain efficiency.",
+      "website": "https://www.bvl.de/",
+      "logo": "https://www.bvl.de/files/429/2106/standard-share-image.jpg",
+      "tags": [
+        "E-commerce / Retail",
+        "Packaging",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "Tag der Logistik",
+      "aliases": [
+        "Supply Chain Day"
+      ],
+      "dates": "April 16, 2026",
+      "city": "Germany-wide",
+      "country": "Germany",
+      "summary": "19th nationwide logistics awareness day. Target: general public, students, job seekers. Free company tours, webinars across Germany.",
+      "website": "https://www.tag-der-logistik.de/",
+      "logo": "https://www.tag-der-logistik.de/files/1/546/TdL_CMYK_Plain_1.jpg",
+      "tags": [
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "Forum Automobillogistik",
+      "aliases": [
+        "BVL/VDA Forum Automobillogistik"
+      ],
+      "dates": "March 4-5, 2026",
+      "city": "Wolfsburg",
+      "country": "Germany",
+      "venue": "Autostadt Wolfsburg",
+      "summary": "Joint BVL/VDA automotive logistics conference. Target: OEM logistics managers, tier suppliers. Theme: Speed & Efficiency in automotive supply chains.",
+      "website": "https://www.bvl.de/",
+      "logo": "https://www.bvl.de/files/429/2106/standard-share-image.jpg",
+      "tags": [
+        "Automotive",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "DVZ Conference Future Commerce",
+      "aliases": [
+        "DVZ E-Commerce Logistics Day"
+      ],
+      "dates": "January 29, 2026",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Westfield Hamburg",
+      "summary": "DVZ conference on future of commerce and logistics. Target: e-commerce logistics professionals. Focus: last-mile delivery, fulfillment trends.",
+      "website": "https://www.dvz.de/",
+      "logo": "https://www.dvz.de/typo3conf/ext/sitepackage_dvz/Resources/Public/assets/images/logo/dvz-shadow-blue-subline.svg",
+      "tags": [
+        "E-commerce / Retail",
+        "Last Mile / Delivery",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Logistics Summit",
+      "dates": "October 7-8, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Areal Böhler",
+      "summary": "Premier logistics innovation conference. Target: logistics executives, tech providers. Key topics: digitalization, automation, sustainability.",
+      "website": "https://logisticssummit.net/",
+      "logo": "https://logisticssummit.net/uploads/media/1170x/04/6464-Logistics_Summit_index-2025.gif?v=1-0",
+      "tags": [
+        "Automation / Robotics",
+        "Electronics / Consumer Goods",
+        "Software / IT",
+        "Supply Chain",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "TEST CAMP INTRALOGISTICS",
+      "dates": "April 15-16, 2026",
+      "city": "Dortmund",
+      "country": "Germany",
+      "venue": "Westfalenhalle",
+      "summary": "Intralogistics innovation showcase and testing event. Target: warehouse operators, tech evaluators. Features: live demonstrations, IFOY Award.",
+      "website": "https://www.ifoy.org/",
+      "logo": "https://www.ifoy.org/images/jyaml/logos/IFOY-Logo-short-black135px2.png",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Intralogistics"
+      ]
+    },
+    {
+      "name": "Handelskongress Deutschland",
+      "dates": "November 18-19, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "JW Marriott Hotel Berlin",
+      "summary": "Germany's largest retail congress by HDE. Target: retail executives, consumer goods industry. 1,200+ attendees discussing retail trends.",
+      "website": "https://www.einzelhandel.de/",
+      "logo": "https://www.einzelhandel.de/images/Logos/hde-logo.svg",
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "ORGATEC",
+      "dates": "October 27-30, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "summary": "World's leading trade fair for modern work environments. Target: office designers, HR managers. Theme: 'From Rooms to Relationships' - workplace design.",
+      "website": "https://www.orgatec.com/",
+      "logo": "https://media.koelnmesse.io/orgatec2021/redaktionell/orgatec/img/for-exhibitors/become-an-exhibitor.jpg",
+      "tags": [
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "Zukunftskongress Logistik",
+      "aliases": [
+        "Dortmunder Gespräche"
+      ],
+      "dates": "September 8-9, 2026",
+      "city": "Dortmund",
+      "country": "Germany",
+      "venue": "Dortmund Congress Center",
+      "summary": "44th Dortmunder Gespräche by Fraunhofer IML. Target: logistics researchers, industry innovators. Focus: future logistics trends, science-industry exchange.",
+      "website": "https://www.iml.fraunhofer.de/",
+      "logo": "https://www.iml.fraunhofer.de/content/dam/iml/de/images/Homepage/iml_logo_190.png",
+      "tags": []
+    },
+    {
+      "name": "imm cologne",
+      "aliases": [
+        "IMM Cologne"
+      ],
+      "dates": "January 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "summary": "International furniture fair. Target: furniture retailers, interior designers. Showcases latest furniture and interior design trends.",
+      "website": "https://www.imm-cologne.com/",
+      "logo": "https://media.koelnmesse.io/imm2021/redaktionell/imm/img/layout/imm_cologne_840.jpg",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Prosweets Cologne",
+      "dates": "February 1-4, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "summary": "Trade fair for confectionery and snack production. Target: candy manufacturers, bakery industry. Focus: production technology, ingredients.",
+      "website": "https://www.prosweets.com/",
+      "logo": "https://media.koelnmesse.io/prosweets/redaktionell/prosweets/img/startseite/themenwelten_1200x675.jpg",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "ISM Cologne",
+      "aliases": [
+        "ISM"
+      ],
+      "dates": "February 1-4, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "summary": "World's largest trade fair for sweets and snacks. Target: confectionery buyers, retailers. 1,400+ exhibitors from 70 countries.",
+      "website": "https://www.ism-cologne.com/",
+      "logo": "https://media.koelnmesse.io/ism/redaktionell/ism/img/layout/logos/ism_1200x675.jpg",
+      "tags": [
+        "E-commerce / Retail",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "didacta",
+      "dates": "February 24-28, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "summary": "Europe's largest education trade fair. Target: teachers, education professionals. Key topics: digital learning, educational technology.",
+      "website": "https://www.didacta-cologne.com/",
+      "logo": "https://media.koelnmesse.io/didacta/redaktionell/didacta/img/logos_14/logo_didacta_1200x675.png",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Intec",
+      "dates": "March 3-6, 2026",
+      "city": "Leipzig",
+      "country": "Germany",
+      "venue": "Leipziger Messe",
+      "summary": "International trade fair for machine tools and manufacturing. Target: manufacturing engineers, tool makers. Focus: metalworking, precision engineering.",
+      "website": "https://www.messe-intec.de/",
+      "logo": "https://www.messe-intec.de/files/intec/media/fotos/itc23-uf-0338_16_9_s.jpg",
+      "tags": [
+        "Construction / Machinery",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Tire Technology Expo",
+      "dates": "March 4-6, 2026",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Fairgrounds",
+      "summary": "International tire manufacturing technology exhibition. Target: tire engineers, rubber industry. Focus: tire production, testing, materials.",
+      "website": "https://www.tiretechnology-expo.com/",
+      "logo": "https://cdn.asp.events/CLIENT_CloserSt_D86EA381_5056_B739_5482D50A1A831DDD/sites/tire-technology-expo-2026/media/ttx-logos/TTX_26_Colour.png/fit-in/1200x630/filters:no_upscale()",
+      "tags": [
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "ProWein",
+      "dates": "March 15-17, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Messe Düsseldorf",
+      "summary": "World's leading trade fair for wines and spirits. Target: wine importers, sommeliers. 6,000+ exhibitors from 60+ countries.",
+      "website": "https://www.prowein.com/",
+      "logo": "https://www.prowein.de/cache/picf/3/3/2/4/1087081758702875/Logo_32.png",
+      "tags": [
+        "Food & Beverage",
+        "Potential customer event",
+        "Shipping / Maritime"
+      ]
+    },
+    {
+      "name": "embedded world",
+      "dates": "March 10-12, 2026",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "venue": "Messe Nuremberg",
+      "summary": "World's leading conference for embedded systems. Target: embedded developers, IoT engineers. Key topics: security, AI, connectivity.",
+      "website": "https://www.embedded-world.de/",
+      "logo": "https://www.embedded-world.de/_next/image?url=https%3A%2F%2Fedge.sitecorecloud.io%2Fnurnbergmes0e18-nmmultisite6e34-prod50da-6065%2Fmedia%2FProject%2FNuernbergMesse%2Fembedded-world%2FDefaultImages%2Fembeddedworld-logoheader.png%3Fh%3D50%26iar%3D0%26w%3D309&w=640&q=75",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "IDS",
+      "aliases": [
+        "International Dental Show"
+      ],
+      "dates": "March 25-28, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "summary": "World's leading dental trade fair. Target: dentists, dental technicians. 2,000+ exhibitors showcasing dental innovations.",
+      "website": "https://www.ids-cologne.de/",
+      "logo": "https://media.koelnmesse.io/ids/redaktionell/ids/img/teaser/flaggen.jpg",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "analytica",
+      "dates": "March 31 - April 3, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Messe Munich",
+      "summary": "World's leading trade fair for laboratory technology. Target: lab managers, scientists. Focus: analysis, diagnostics, life sciences.",
+      "website": "https://www.analytica.de/",
+      "logo": "https://d2n1n6byqxibyi.cloudfront.net/asset/933560888063/image_hlcdugtrq17vj15ug47otb6n43/analytica-logo.svg?content-disposition=inline",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "ISPO Munich",
+      "dates": "November 30 - December 2, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Messe Munich",
+      "summary": "World's leading sports trade fair. Target: sports retailers, brands. Key topics: outdoor, fitness, team sports innovations.",
+      "website": "https://www.ispo.com/",
+      "logo": "https://www.ispo.com/media/templates/site/portaler_ispo/images/site-share.jpg",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event",
+        "Shipping / Maritime"
+      ]
+    },
+    {
+      "name": "productronica",
+      "dates": "November 17-20, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Messe Munich",
+      "summary": "World's leading trade fair for electronics manufacturing. Target: electronics manufacturers, PCB producers. Focus: SMT, semiconductor production.",
+      "website": "https://www.productronica.com/",
+      "logo": "https://d2n1n6byqxibyi.cloudfront.net/image/933560888063/image_nc38ps1l410j55vnbnc8f6q85j/-Ro:middle_center,w:1200,h:627,n:default-FJPG",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "electronica",
+      "dates": "November 17-20, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Messe Munich",
+      "summary": "World's leading trade fair for electronics. Target: electronics engineers, component buyers. Co-located with productronica.",
+      "website": "https://www.electronica.de/",
+      "logo": "https://d2n1n6byqxibyi.cloudfront.net/image/933560888063/image_16q1dgtm1p5ih0gt9mdnm1080l/-Ro:middle_center,w:1200,h:627,n:default-FJPG",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "COMPAMED",
+      "dates": "November 16-19, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Messe Düsseldorf",
+      "summary": "International trade fair for medical technology suppliers. Target: medical device component manufacturers. Co-located with MEDICA.",
+      "website": "https://www.compamed-tradefair.com/",
+      "logo": "https://www.compamed-tradefair.com/compamedcache/pica/5/2/3/3/1/9/12089771759308766/Resonetics_Logo_250x200.jpg",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Pharma / Healthcare",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "A+A",
+      "aliases": [
+        "A+A Düsseldorf"
+      ],
+      "dates": "October 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Messe Düsseldorf",
+      "summary": "World's leading trade fair for safety, security and health at work. Target: safety officers, HR managers. Focus: occupational safety, ergonomics.",
+      "website": "https://www.aplusa.de/",
+      "logo": "https://www.aplusa.de/htdocs/assets/img/footer2023/logo_md_on_light_background.svg?d3c86a2b",
+      "tags": [
+        "Pharma / Healthcare",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Heimtextil",
+      "dates": "January 2026",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "summary": "World's largest trade fair for home and contract textiles. Target: interior designers, textile buyers. Key topics: sustainable textiles, trends.",
+      "website": "https://heimtextil.messefrankfurt.com/",
+      "logo": "https://heimtextil.messefrankfurt.com/content/dam/messefrankfurt-france/texworld-evolution-paris/logos/messefrankfurt-small.svg",
+      "tags": [
+        "Fashion / Textile",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Grüne Woche",
+      "aliases": [
+        "GREEN WEEK"
+      ],
+      "dates": "January 16-25, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin",
+      "summary": "International Green Week - world's largest consumer fair for food, agriculture, horticulture. Target: consumers, food industry. 400,000+ visitors.",
+      "website": "https://www.gruenewoche.de/",
+      "logo": "https://messe-berlinprod-media.e-spirit.cloud/36b01921-e247-4b4d-87d4-f20914a19134/internationale-gr%25C3%25BCne-woche/layout/images/opengraph/gruene-woche-start.jpg",
+      "tags": [
+        "Agriculture",
+        "Electronics / Consumer Goods",
+        "Food & Beverage",
+        "Potential customer event",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "LivingKitchen",
+      "dates": "January 20-23, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "summary": "International kitchen trade fair. Target: kitchen studios, furniture retailers. Showcases premium kitchen concepts and appliances.",
+      "website": "https://www.livingkitchen.de/",
+      "logo": null,
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Munich Fabric Start",
+      "dates": "January 27-29, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "summary": "International fabric trade fair. Target: fashion designers, apparel manufacturers. Focus: fabrics, textiles, fashion trends.",
+      "website": "https://www.munichfabricstart.com/",
+      "logo": "https://www.munichfabricstart.com/wp-content/uploads/2021/05/motiv-home.jpg",
+      "tags": [
+        "Fashion / Textile",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "FRUIT LOGISTICA",
+      "dates": "February 4-6, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin",
+      "summary": "World's leading trade fair for fresh produce. Target: fruit/vegetable traders, retailers. 3,000+ exhibitors, entire fresh produce value chain.",
+      "website": "https://www.fruitlogistica.com/",
+      "logo": "https://www.fruitlogistica.com/_next/image?url=%2Fapi%2Fimage-without-cache-control%3Furl%3Dhttps%253A%252F%252Fmesse-berlinprod-media.e-spirit.cloud%252Fa1df0db7-5587-490f-b68d-2d8767a5500f%252FFRUIT-LOGISTICA%252FLayout%252FImages%252Fmesse-logo-weiss.svg&w=16&q=75",
+      "tags": [
+        "Automotive",
+        "Cold Chain",
+        "E-commerce / Retail",
+        "Food & Beverage",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Ambiente",
+      "dates": "February 6-10, 2026",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "summary": "World's leading consumer goods fair. Target: retailers, buyers. Three product worlds: Dining, Living, Giving.",
+      "website": "https://ambiente.messefrankfurt.com/",
+      "logo": "https://ambiente.messefrankfurt.com/content/dam/messefrankfurt-redaktion/ebu23/logo/cubes/messefrankfurt-small.svg",
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "BIOFACH",
+      "aliases": [
+        "BioFach"
+      ],
+      "dates": "February 10-13, 2026",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "venue": "Messe Nuremberg",
+      "summary": "World's leading trade fair for organic food. Target: organic retailers, producers. 2,500+ exhibitors, VIVANESS naturals co-located.",
+      "website": "https://www.biofach.de/",
+      "logo": "https://edge.sitecorecloud.io/nurnbergmes0e18-nmmultisite6e34-prod50da-6065/media/Project/NuernbergMesse/BIOFACH/BIOFACH/DefaultImages/fair_logo.svg?iar=0",
+      "tags": [
+        "E-commerce / Retail",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "EuroCIS",
+      "dates": "February 22-26, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Messe Düsseldorf",
+      "summary": "Leading trade fair for retail technology. Target: retail IT managers, tech vendors. Focus: POS, omnichannel, retail analytics.",
+      "website": "https://www.eurocis.com/",
+      "logo": "https://www.eurocis.com/cache/pica/3/5/0/0/4/7/190181732178477/Logo-ADVANTECH-AURES-Vertical.gif",
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Internorga",
+      "dates": "March 13-17, 2026",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Hamburg Messe",
+      "summary": "Leading trade fair for foodservice and hospitality. Target: hoteliers, restaurateurs. Focus: out-of-home food market.",
+      "website": "https://www.internorga.com/",
+      "logo": "https://www.internorga.com/fileadmin/_processed_/3/e/csm_in23_impressionen-2_0155415b7e.jpg",
+      "tags": [
+        "Food & Beverage",
+        "Pharma / Healthcare",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Light + Building",
+      "dates": "March 8-13, 2026",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "summary": "World's leading trade fair for lighting and building technology. Target: architects, electrical engineers. Focus: smart buildings, LED.",
+      "website": "https://light-building.messefrankfurt.com/",
+      "logo": "https://light-building.messefrankfurt.com/content/dam/messefrankfurt-redaktion/ebu23/logo/cubes/messefrankfurt-small.svg",
+      "tags": [
+        "Construction / Machinery",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Holz-Handwerk",
+      "dates": "March 24-27, 2026",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "venue": "Messe Nuremberg",
+      "summary": "European trade fair for woodworking and wood processing. Target: carpenters, furniture makers. Co-located with FENSTERBAU FRONTALE.",
+      "website": "https://www.holz-handwerk.de/",
+      "logo": "https://edge.sitecorecloud.io/nurnbergmes0e18-nmmultisite6e34-prod50da-6065/media/Project/NuernbergMesse/HOLZ-HANDWERK/DefaultImages/fair_logo.svg?iar=0",
+      "tags": [
+        "Construction / Machinery",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Hannover Messe",
+      "dates": "April 20-24, 2026",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Fairgrounds",
+      "summary": "World's leading industrial technology fair. Target: manufacturing executives, engineers. Key topics: Industry 4.0, automation, energy.",
+      "website": "https://www.hannovermesse.de/",
+      "logo": "https://www.hannovermesse.de/files/files/assets/v6.5.7/assets/static/hannovermesse/meta/og-hannovermesse.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Electronics / Consumer Goods",
+        "Energy / Chemicals",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Salone del Mobile Milano",
+      "dates": "April 21-26, 2026",
+      "city": "Milan",
+      "country": "Italy",
+      "venue": "Fiera Milano Rho",
+      "summary": "World's largest furniture fair. Target: furniture designers, retailers. Defines global design trends, 300,000+ visitors.",
+      "website": "https://www.salonemilano.it/",
+      "logo": "https://www.salonemilano.it/themes/custom/sdm/images/header/logo-black.svg",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "DMEA",
+      "dates": "April 21-23, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin",
+      "summary": "Europe's largest event for digital health. Target: hospital IT managers, health tech startups. Focus: e-health, telemedicine, AI in healthcare.",
+      "website": "https://www.dmea.de/",
+      "logo": "https://messe-berlinprod-media.e-spirit.cloud/66f3eab8-afd4-4bb6-a037-1716ef7cd543/dmea/layout/images/dmea__logo_claim_rechts_brombeer.svg",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Pharma / Healthcare",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "IFAT",
+      "dates": "May 26 - June 7, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Messe Munich",
+      "summary": "World's leading environmental technology trade fair. Target: waste managers, water treatment professionals. Focus: circular economy, recycling.",
+      "website": "https://www.ifat.de/",
+      "logo": "https://d2n1n6byqxibyi.cloudfront.net/asset/933560888063/image_9c8ie46rh52jvc6o5gah9j8l6d/IFAT_Logo_RGB.jpg?content-disposition=inline",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "InnoTrans",
+      "dates": "September 22-25, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin",
+      "summary": "World's largest trade fair for transport technology. Target: railway operators, public transport authorities. 3,000+ exhibitors on rail and urban mobility.",
+      "website": "https://www.innotrans.de/",
+      "logo": "https://www.innotrans.de/_next/image?url=%2Fapi%2Fimage-without-cache-control%3Furl%3Dhttps%253A%252F%252Fmesse-berlinprod-media.e-spirit.cloud%252F448767fa-cc42-4213-b1d2-4a6d7cb01b90%252Finnotrans%252Flayout%252Fimages%252Fmesse-logo.svg&w=16&q=75",
+      "tags": [
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Rail",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    },
+    {
+      "name": "AMB",
+      "dates": "September 15-19, 2026",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "venue": "Messe Stuttgart",
+      "summary": "International exhibition for metalworking. Target: manufacturing engineers, tool makers. Focus: machine tools, precision tools.",
+      "website": "https://www.messe-stuttgart.de/amb/",
+      "logo": "https://www.messe-stuttgart.de/amb/fileadmin/media/allgemein/amb-keyvisual.jpg",
+      "tags": [
+        "Construction / Machinery",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Automechanika Frankfurt",
+      "aliases": [
+        "Automechanika"
+      ],
+      "dates": "September 8-12, 2026",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "summary": "World's leading trade fair for automotive aftermarket. Target: workshop owners, parts distributors. 4,000+ exhibitors, 78 countries.",
+      "website": "https://automechanika.messefrankfurt.com/",
+      "logo": "https://automechanika.messefrankfurt.com/content/dam/messefrankfurt-redaktion/ebu23/logo/cubes/messefrankfurt-small.svg",
+      "tags": [
+        "Automotive",
+        "E-commerce / Retail",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Motek",
+      "dates": "October 6-8, 2026",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "venue": "Messe Stuttgart",
+      "summary": "International trade fair for automation in production and assembly. Target: production engineers, assembly planners. Focus: handling, joining.",
+      "website": "https://www.motek-messe.de/",
+      "logo": "https://www.motek-messe.de/wp-content/uploads/2022/08/motek_logo-footer.png",
+      "tags": [
+        "Automation / Robotics"
+      ]
+    },
+    {
+      "name": "EuroBlech",
+      "dates": "October 20-23, 2026",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Fairgrounds",
+      "summary": "World's largest sheet metal working technology exhibition. Target: metal fabricators, sheet metal processors. 1,200+ exhibitors.",
+      "website": "https://www.euroblech.com/",
+      "logo": "https://www.euroblech.com/content/dam/sitebuilder/rxmb/euroblech/2024/images/EB24_Exhibition-experience.jpg/_jcr_content/renditions/original",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Fashion / Textile",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "MEDICA",
+      "dates": "November 16-19, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Messe Düsseldorf",
+      "summary": "World's largest medical trade fair. Target: healthcare professionals, hospital purchasers. 5,000+ exhibitors from 70 countries.",
+      "website": "https://www.medica-tradefair.com/",
+      "logo": "https://www.medica-tradefair.com/medicacache/pica/3/0/0/3/8/8/1/2195051756385798/Lepu_Medical_Europe_Inc._Logo_250x200.jpg",
+      "tags": [
+        "Pharma / Healthcare",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "EuroTier",
+      "dates": "November 10-13, 2026",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Fairgrounds",
+      "summary": "World's leading trade fair for animal husbandry. Target: farmers, livestock producers. Focus: modern farming technology, animal welfare.",
+      "website": "https://www.eurotier.com/",
+      "logo": "https://www.eurotier.com/fileadmin/medianet_bootstrap/images/eurotier_2023_rgb.svg",
+      "tags": [
+        "Agriculture",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "IAA TRANSPORTATION",
+      "dates": "September 15-20, 2026",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Fairgrounds",
+      "summary": "Leading platform for commercial vehicles and logistics. Target: fleet managers, transport operators. Focus: e-mobility, autonomous driving.",
+      "website": "https://www.iaa-transportation.com/",
+      "logo": "https://www.iaa-transportation.com/.imaging/mte/vda-theme/1400w/dam/iaa-transportation/2024/presse/keyvisual/iaa-transportation-2024-keyvisual.jpg/jcr:content/iaa-transportation-2024-keyvisual.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Construction / Machinery",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Bauma",
+      "dates": "November 26-27, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Messe Munich",
+      "summary": "World's leading trade fair for construction machinery. Target: construction companies, equipment dealers. Largest trade fair worldwide.",
+      "website": "https://www.bauma.de/",
+      "logo": "https://d2n1n6byqxibyi.cloudfront.net/asset/933560888063/image_se4la0jo3p3lb6b29gj4uugr6h/bauma-logo.svg?content-disposition=inline",
+      "tags": [
+        "Construction / Machinery"
+      ]
+    },
+    {
+      "name": "FESPA Global Print Expo",
+      "dates": "May 19-22, 2026",
+      "city": "Barcelona",
+      "country": "Spain",
+      "venue": "Fira de Barcelona",
+      "summary": "Leading exhibition for specialty print. Target: print service providers, signage companies. Focus: digital printing, textiles.",
+      "website": "https://www.fespaglobalprintexpo.com/",
+      "logo": null,
+      "tags": [
+        "Fashion / Textile",
+        "Potential customer event",
+        "Printing / Packaging Industry",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "PARCEL+POST EXPO",
+      "dates": "September 23-24, 2026",
+      "city": "London",
+      "country": "UK",
+      "venue": "Excel London",
+      "summary": "World's leading exhibition for postal and parcel technology. Target: postal operators, e-commerce logistics. 4,000+ attendees, 220+ exhibitors.",
+      "website": "https://www.parcelandpostexpo.com/",
+      "logo": "https://cdn.asp.events/CLIENT_CloserSt_D86EA381_5056_B739_5482D50A1A831DDD/sites/parcel-post-expo-2025/media/ppx/Parcel-Post-Expo-logo-.png/fit-in/1200x630/filters:no_upscale()",
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Last Mile / Delivery"
+      ]
+    },
+    {
+      "name": "World Health Summit",
+      "dates": "October 11-13, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "Global health policy conference. Target: health ministers, WHO officials, researchers. Key topics: pandemic preparedness, health equity.",
+      "website": "https://www.worldhealthsummit.org/",
+      "logo": "https://a.storyblok.com/f/305196/2086x1132/d5b9c4cdb3/whs_academic_alliance_logo_blue_type_rgb.png/m/1280x0/filters:quality(45)",
+      "tags": [
+        "Pharma / Healthcare",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "EMO Hannover",
+      "dates": "September 22-26, 2026",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Fairgrounds",
+      "summary": "World's leading trade fair for metalworking. Target: production managers, machine tool buyers. 130,000+ visitors, 2,200 exhibitors.",
+      "website": "https://www.emo-hannover.de/",
+      "logo": "https://www.emo-hannover.de/apple-touch-icon.png",
+      "tags": [
+        "Construction / Machinery"
+      ]
+    },
+    {
+      "name": "Tendence",
+      "dates": "January 19-22, 2026",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "summary": "International consumer goods fair. Target: gift retailers, home accessory buyers. Focus: gifts, decorations, lifestyle products.",
+      "website": "https://tendence.messefrankfurt.com/",
+      "logo": "https://tendence.messefrankfurt.com/content/dam/messefrankfurt-redaktion/ebu23/logo/cubes/messefrankfurt-small.svg",
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "ECR in Motion",
+      "aliases": [
+        "ECR Tag"
+      ],
+      "dates": "September 16-17, 2026",
+      "city": "Bonn",
+      "country": "Germany",
+      "venue": "World Conference Center Bonn",
+      "summary": "32nd retail and consumer goods industry congress. Target: retail executives, FMCG managers. Organized by GS1 Germany.",
+      "website": "https://www.ecr-austria.at/",
+      "logo": "https://ecr-austria.at/wp_contents/uploads/2017/07/shareimg.png",
+      "tags": [
+        "E-commerce / Retail",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "VeggieWorld",
+      "aliases": [
+        "Veggie World"
+      ],
+      "dates": "March 28-29, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Areal Böhler",
+      "summary": "Europe's largest vegan lifestyle fair. Target: vegans, vegetarians, conscious consumers. Features: tastings, cooking demos, lectures.",
+      "website": "https://veggieworld.eco/",
+      "logo": "https://www.veggieworld.eco/wp-content/uploads/2024/02/VeggieWorld_Logo_MitClaim_DarkGreen_Sand_CMYK.png",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "DELIVER Europe",
+      "dates": "June 3-4, 2026",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Taets Art and Event Park",
+      "summary": "VIP retail and logistics matchmaking event. Target: retail directors, e-commerce managers. Focus: 1:1 meetings, supply chain partnerships.",
+      "website": "https://delivereurope.com/",
+      "logo": "https://delivereurope.com/assets/images/logo.svg",
+      "tags": [
+        "E-commerce / Retail",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "Slush",
+      "dates": "November 18-19, 2026",
+      "city": "Helsinki",
+      "country": "Finland",
+      "venue": "Messukeskus Helsinki",
+      "summary": "World's leading startup and tech event. Target: startup founders, VCs, corporates. 15,000+ attendees from 130+ countries.",
+      "website": "https://www.slush.org/",
+      "logo": "https://cdn.prod.website-files.com/680b90dd9e313eae06e2cd8a/682c94639a977360866387cf_Frame%201.png",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Zurich Fashion Week",
+      "dates": "February 11-15, 2026",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "venue": "Kongresshaus Zürich",
+      "summary": "First official Zurich Fashion Week. Target: fashion buyers, designers, media. Platform for Swiss and international designers.",
+      "website": "https://www.zfw.swiss/",
+      "logo": "http://static1.squarespace.com/static/669e3a17837b232dbd50e86e/t/68dd4dc16727bf47cb48cbd2/1759333825776/ZFW+oben.png?format=1500w",
+      "tags": [
+        "Construction / Machinery",
+        "Fashion / Textile",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Agrarschau Allgäu",
+      "dates": "April 16-20, 2026",
+      "city": "Dietmannsried",
+      "country": "Germany",
+      "venue": "Schochenbühl",
+      "summary": "Agricultural outdoor fair in Bavaria. Target: farmers, agricultural suppliers. 400+ exhibitors on 80,000 m², Alpine setting.",
+      "website": "https://www.agrarschau-allgaeu.de/",
+      "logo": "https://www.agrarschau-allgaeu.de/fileadmin/user_upload/logos-2025/A.G.H._-_Agrarhandel-weikmann-350x150.png",
+      "tags": [
+        "Agriculture"
+      ]
+    },
+    {
+      "name": "Food 4 Future",
+      "aliases": [
+        "Expo FoodTech"
+      ],
+      "dates": "May 27-28, 2026",
+      "city": "Bilbao",
+      "country": "Spain",
+      "venue": "BEC Bilbao",
+      "summary": "Food industry technology conference. Target: food manufacturers, tech providers. Focus: automation, food processing, AI.",
+      "website": "https://www.expofoodtech.com/",
+      "logo": "https://www.expofoodtech.com/app/uploads/sites/9/2021/01/f4f.png",
+      "tags": [
+        "Automation / Robotics",
+        "Electronics / Consumer Goods",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "IAMO Forum",
+      "dates": "June 17-19, 2026",
+      "city": "Halle",
+      "country": "Germany",
+      "venue": "Halle (Saale)",
+      "summary": "Agricultural economics research conference. Target: agricultural economists, policy makers. Focus: methodology in agricultural research.",
+      "website": "https://www.iamo.de/",
+      "logo": "https://www.iamo.de/fileadmin/user_upload/Bilder_und_Dokumente/logos/iamo/logo.svg",
+      "tags": [
+        "Agriculture",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "DLG Feldtage",
+      "dates": "June 16-18, 2026",
+      "city": "Bernburg",
+      "country": "Germany",
+      "venue": "DLG Crop Production Centre",
+      "summary": "Germany's leading field exhibition. Target: farmers, agronomists. 300+ exhibitors, live demonstrations on 600 ha.",
+      "website": "https://www.dlg-feldtage.de/",
+      "logo": "https://www.dlg-feldtage.de/fileadmin/_processed_/d/f/csm_DLG_Feldtage_pos_rgb_bbef760532.jpg",
+      "tags": [
+        "Agriculture"
+      ]
+    },
+    {
+      "name": "Tavola",
+      "dates": "March 15-17, 2026",
+      "city": "Kortrijk",
+      "country": "Belgium",
+      "venue": "Kortrijk Xpo",
+      "summary": "Biennial trade fair for premium food & drinks. Target: food professionals, caterers. Focus: delicatessen, specialty foods.",
+      "website": "https://www.tavola.be/",
+      "logo": null,
+      "tags": [
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Swiss Classic World",
+      "dates": "May 29-31, 2026",
+      "city": "Lucerne",
+      "country": "Switzerland",
+      "venue": "Messe Luzern",
+      "summary": "Switzerland's biggest classic car exhibition. Target: classic car enthusiasts, collectors. 1,000+ vehicles, 200+ exhibitors.",
+      "website": "https://www.swissclassicworld.ch/",
+      "logo": "https://static.wixstatic.com/media/a5e3a2_168ed71409ac4e0c9e51e066366e3f3b~mv2.jpg/v1/fill/w_2500,h_1665,al_c/a5e3a2_168ed71409ac4e0c9e51e066366e3f3b~mv2.jpg",
+      "tags": [
+        "Automotive",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Auto China",
+      "aliases": [
+        "Beijing Auto Show"
+      ],
+      "dates": "April 24 - May 3, 2026",
+      "city": "Beijing",
+      "country": "China",
+      "venue": "China International Exhibition Center",
+      "summary": "World's largest auto show by area. Target: automakers, suppliers, media. 380,000 m², theme: 'Future of Intelligence'.",
+      "website": "https://www.autochinashow.com/",
+      "logo": null,
+      "tags": [
+        "Automotive",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "OLMA",
+      "dates": "October 8-18, 2026",
+      "city": "St. Gallen",
+      "country": "Switzerland",
+      "venue": "OLMA Messen St. Gallen",
+      "summary": "Switzerland's largest public fair since 1943. Target: general public, farmers. Focus: agriculture, food, Swiss traditions.",
+      "website": "https://www.olma-messen.ch/",
+      "logo": null,
+      "tags": [
+        "Agriculture",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "e-Commerce Day",
+      "aliases": [
+        "eCommerce Day",
+        "e-Commerce Day Cologne"
+      ],
+      "dates": "June 11, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "RheinEnergieSTADION",
+      "summary": "Trade fair for e-commerce professionals by Kaufland. Target: online retailers, marketplaces. 2,000+ participants, 100 exhibitors.",
+      "website": "https://www.ecommerceday.de/",
+      "logo": "https://cdn.prod.website-files.com/66db1235708ae7a23814b70d/67af4b61851004df682e5e4f_ECD25_Open-Graph-Image_01_(MARKETING-11046).jpg",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "Mobile Robotics Summit",
+      "dates": "October 7-8, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "venue": "Areal Böhler",
+      "summary": "Conference on autonomous mobile robots in logistics. Target: warehouse operators, automation engineers. Focus: AGVs, AMRs, fleet management.",
+      "website": "https://logisticssummit.net/",
+      "logo": "https://logisticssummit.net/uploads/media/1170x/04/6464-Logistics_Summit_index-2025.gif?v=1-0",
+      "tags": [
+        "Automation / Robotics",
+        "Intralogistics",
+        "Software / IT",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Automotive Logistics Supply Chain Europe",
+      "aliases": [
+        "ALSC Europe"
+      ],
+      "dates": "March 17-19, 2026",
+      "city": "Bonn",
+      "country": "Germany",
+      "venue": "Kameha Grand Bonn",
+      "summary": "23rd automotive logistics conference. Target: OEMs, tier suppliers, logistics providers. 500+ attendees discussing supply chain resilience.",
+      "website": "https://alsceurope.automotivelogistics.media/",
+      "logo": "https://alsceurope.automotivelogistics.media/fileadmin/user_upload/alsceurope/ALSC_Europe.png",
+      "tags": [
+        "Automotive",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "BME/VDV Forum Schienengüterverkehr",
+      "aliases": [
+        "BME/VDV Forum Rail Freight Transport",
+        "Forum Schienengüterverkehr"
+      ],
+      "dates": "February 3-4, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "19th Rail Freight Forum by BME/VDV. Target: shippers, rail operators. Theme: Sustainability in company transport.",
+      "website": "https://www.bme.de/",
+      "logo": "https://img2.storyblok.com/1200x630/smart/f/104752/1200x630/58fb0bc910/bme-facebook-1200x630.png",
+      "tags": [
+        "Rail",
+        "Shipping / Maritime",
+        "Sustainability",
+        "Transport"
+      ]
+    },
+    {
+      "name": "OTM WMS User Conference EMEA",
+      "aliases": [
+        "OTM User Conference"
+      ],
+      "dates": "March 25-27, 2026",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Marriott Hotel Amsterdam",
+      "summary": "Oracle Transportation Management user conference. Target: OTM/WMS users, logistics professionals. Focus: supply chain optimization.",
+      "website": "https://www.oracle.com/",
+      "logo": null,
+      "tags": [
+        "Intralogistics",
+        "Shipping / Maritime",
+        "Software / IT",
+        "Supply Chain",
+        "Transport"
+      ]
+    },
+    {
+      "name": "SIAL Paris",
+      "aliases": [
+        "SIAL"
+      ],
+      "dates": "October 17-21, 2026",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris Nord Villepinte",
+      "summary": "World's largest food innovation exhibition. Target: food industry professionals. Biennial event showcasing food trends.",
+      "website": "https://www.sialparis.com/",
+      "logo": null,
+      "tags": [
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Shopware Community Day",
+      "dates": "June 10, 2026",
+      "city": "Aachen",
+      "country": "Germany",
+      "summary": "Annual Shopware e-commerce conference. Target: Shopware developers, online merchants. Focus: platform updates, extensions.",
+      "website": "https://www.shopware.com/",
+      "logo": "https://images.ctfassets.net/nqzs8zsepqpi/d05147b9-821c-428c-9ff0-8c8e8ba09650/7d89c16474d168d054ddb92b96cb5800/Shopware_6_Tour.jpg",
+      "tags": [
+        "Construction / Machinery",
+        "E-commerce / Retail",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Design District",
+      "aliases": [
+        "Design District Rotterdam"
+      ],
+      "dates": "May 27-29, 2026",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "venue": "Van Nelle Fabriek",
+      "summary": "Leading Dutch trade event for interior design. Target: interior designers, furniture retailers. 200+ brands, design exhibitions, networking.",
+      "website": "https://www.designdistrict.nl/",
+      "logo": "https://designdistrict.nl/wp-content/plugins/sitepress-multilingual-cms/res/flags/nl.png",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "BahnCongress Bayern",
+      "dates": "April 22, 2026",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "venue": "Meistersingerhalle Kongress-Zentrum",
+      "summary": "Bavarian rail congress for the rail industry. Target: rail operators, railway suppliers. Focus: rail technology innovation.",
+      "website": "https://www.bahncongress.bayern/",
+      "logo": "https://www.c-na.de/bcb/wp-content/uploads/sites/23/2024/07/Logo_CBT_Website.jpg",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Rail"
+      ]
+    },
+    {
+      "name": "Green Marine Transport",
+      "dates": "March 18-19, 2026",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Van der Valk Hotel Amsterdam-Amstel",
+      "summary": "European conference on sustainable shipping. Target: shipping companies, port authorities. Focus: decarbonization, green maritime fuels.",
+      "website": "https://www.greenmarinesummit.com/",
+      "logo": null,
+      "tags": [
+        "Energy / Chemicals",
+        "Shipping / Maritime",
+        "Sustainability",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Commercial Vehicle Show",
+      "aliases": [
+        "CV Show"
+      ],
+      "dates": "April 21-23, 2026",
+      "city": "Birmingham",
+      "country": "UK",
+      "venue": "NEC Birmingham",
+      "summary": "UK's leading commercial vehicle trade show. Target: fleet operators, transport managers. 300+ exhibitors, 15,000 visitors.",
+      "website": "https://www.cvshow.com/",
+      "logo": "https://cdn.asp.events/CLIENT_Nineteen_F7A1E73F_5056_B725_6BE81DEAAC036B43/sites/CV-Show-2026/media/Untitled-design-20-.png/fit-in/1200x630/filters:no_upscale()",
+      "tags": [
+        "Automotive",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Supply Chain Innovation Summit",
+      "dates": "June 4-5, 2026",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Novotel Amsterdam City",
+      "summary": "Supply chain innovation conference. Target: supply chain executives, tech vendors. Focus: digital transformation, AI in logistics.",
+      "website": "https://www.supplychaininnovationsummit.com/",
+      "logo": "https://supplychaininnovationsummit.com/wp-content/uploads/2024/08/20230317-DSC08058-300x200.jpeg",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Software / IT",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "BME European Procurement & Supply Chain Excellence Summit",
+      "aliases": [
+        "EP&SCE Summit"
+      ],
+      "dates": "April 20-21, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "European procurement and supply chain summit by BME. Target: CPOs, procurement leaders. Focus: strategic procurement excellence.",
+      "website": "https://www.bme.de/",
+      "logo": "https://img2.storyblok.com/1200x630/smart/f/104752/1200x630/58fb0bc910/bme-facebook-1200x630.png",
+      "tags": [
+        "Software / IT",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "Global Supply Chain and Logistics Summit",
+      "aliases": [
+        "GSCL Summit"
+      ],
+      "dates": "April 16-17, 2026",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Radisson Blu Amsterdam Airport Schiphol",
+      "summary": "13th edition of global supply chain summit. Target: logistics executives, supply chain managers. Focus: e-commerce logistics, sustainability.",
+      "website": "https://conferenziaworld.com/",
+      "logo": "https://conferenziaworld.com/wp-content/themes/cwtheme/assets/img/Conferenzia-World-Logo-2D.png",
+      "tags": [
+        "E-commerce / Retail",
+        "Software / IT",
+        "Supply Chain",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "Swiss Corporate Fashion",
+      "dates": "May 20-21, 2026",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "summary": "Swiss workwear and corporate fashion fair. Target: HR managers, workwear buyers. Focus: workwear innovations, textile management.",
+      "website": "https://www.swiss-corporate-fashion.ch/",
+      "logo": "https://arbeits-sicherheit-schweiz.ch/wp-content/uploads/1Securite-au-carre.webp",
+      "tags": [
+        "Fashion / Textile",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Divinum",
+      "aliases": [
+        "Swiss Wine Fair Divinum"
+      ],
+      "dates": "March 25-30, 2026",
+      "city": "Switzerland",
+      "country": "Switzerland",
+      "summary": "Swiss wine fair in its 8th edition. Target: wine enthusiasts, sommeliers. Focus: Swiss and international wines.",
+      "website": "https://www.divinum.ch/",
+      "logo": "https://www.divinum.ch/cdn/shop/files/dinovum-logo-ohne-HG_groesser.png?v=1732032845",
+      "tags": [
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Weinfestival Basel",
+      "aliases": [
+        "Basel Wine Festival"
+      ],
+      "dates": "October 24 - November 1, 2026",
+      "city": "Basel",
+      "country": "Switzerland",
+      "summary": "Switzerland's major wine festival. Target: wine enthusiasts, gastronomy. Focus: wine tasting, whiskey, gourmet products.",
+      "website": "https://www.weinfestival.ch/",
+      "logo": null,
+      "tags": [
+        "Energy / Chemicals",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Vienna Interior Days",
+      "dates": "February 26-27, 2026",
+      "city": "Vienna",
+      "country": "Austria",
+      "venue": "Marx Halle Vienna",
+      "summary": "Trade fair for design, fabrics and furniture. Target: interior architects, designers. Focus: premium interiors.",
+      "website": "https://www.viennainteriordays.at/",
+      "logo": null,
+      "tags": [
+        "Fashion / Textile",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Wohnen & Interieur",
+      "aliases": [
+        "Wohnen Interieur Vienna"
+      ],
+      "dates": "March 11-15, 2026",
+      "city": "Vienna",
+      "country": "Austria",
+      "venue": "Reed Messe Wien",
+      "summary": "Austria's largest living trends fair. Target: consumers, interior enthusiasts. 750+ exhibitors, kitchen/garden/design.",
+      "website": "https://www.messe.at/",
+      "logo": "https://www.messecongress.at/wp-content/uploads/VIECON_Logo-Zusatz-RGB_pos.png",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "DOMOTEX",
+      "dates": "January 19-22, 2026",
+      "city": "Hannover",
+      "country": "Germany",
+      "venue": "Hannover Fairgrounds",
+      "summary": "Leading trade fair for flooring and interior design. Target: flooring retailers, interior architects. Focus: carpets, parquet, design floors.",
+      "website": "https://www.domotex.de/",
+      "logo": "https://www.domotex.de/files/files/assets/v6.5.7/assets/static/domotex/meta/og-domotex.jpg",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Interzum Frankfurt",
+      "dates": "April 21-24, 2026",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "venue": "Messe Frankfurt",
+      "summary": "Furniture production supplier fair (new Frankfurt edition). Target: furniture manufacturers, suppliers. Focus: materials, components.",
+      "website": "https://interzum.messefrankfurt.com/",
+      "logo": null,
+      "tags": [
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Medical Technology Germany",
+      "dates": "July 1-2, 2026",
+      "city": "Ulm",
+      "country": "Germany",
+      "summary": "Medtech manufacturing expo in Germany's medtech cluster. Target: medical device engineers, suppliers. Focus: precision manufacturing, innovation.",
+      "website": "https://www.medicaltechnologygermany.com/",
+      "logo": null,
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Pharma / Healthcare",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Art Basel",
+      "dates": "June 18-21, 2026",
+      "city": "Basel",
+      "country": "Switzerland",
+      "venue": "Messe Basel",
+      "summary": "World's premier art fair. Target: art collectors, galleries, museums. 250+ galleries, 4,000+ artists from 5 continents.",
+      "website": "https://www.artbasel.com/",
+      "logo": "https://res.cloudinary.com/dqzqcuqf9/image/upload/v1546932493/ab-og-image.png",
+      "tags": []
+    },
+    {
+      "name": "Green Shipping Summit",
+      "aliases": [
+        "10th Green Shipping Summit"
+      ],
+      "dates": "2026",
+      "city": "Athens",
+      "country": "Greece",
+      "summary": "Sustainable maritime conference. Target: shipping executives, port authorities. Focus: decarbonization, green technologies.",
+      "website": "https://www.greenshippingsummit.com/",
+      "logo": null,
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Software / IT",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "Decarbonizing Shipping Forum",
+      "dates": "June 22-23, 2026",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "summary": "Forum on maritime decarbonization. Target: shipping industry, fuel providers. Focus: alternative fuels, emission reduction.",
+      "website": "https://www.decarbonizeshipping.com/",
+      "logo": null,
+      "tags": [
+        "Energy / Chemicals",
+        "Shipping / Maritime",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "AGROTECH",
+      "aliases": [
+        "Agrotech Kielce"
+      ],
+      "dates": "March 13-15, 2026",
+      "city": "Kielce",
+      "country": "Poland",
+      "venue": "Targi Kielce",
+      "summary": "31st International Agricultural Techniques Fair. Target: farmers, agricultural dealers. Poland's largest agri-tech fair.",
+      "website": "https://www.targikielce.pl/agrotech",
+      "logo": "https://www.targikielce.pl/storage/image/core_files/2020/1/13/ddaee01175e6ef2213cd31dca090b7c2/agrotech%20-%20baner%20główny.jpg",
+      "tags": [
+        "Agriculture",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "PPM Summit Frankfurt",
+      "dates": "November 24-25, 2026",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "summary": "Pharma & Biotech Project Management Summit. Target: pharma project managers, R&D leaders. Focus: portfolio management, drug development.",
+      "website": "https://ppmsummit.com/",
+      "logo": null,
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Pharma / Healthcare",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Pharmacogenomics & Clinical Trials Summit",
+      "dates": "May 12-13, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "Summit on drug discovery and precision medicine. Target: pharma researchers, clinical trial managers. Focus: pharmacogenomics, personalized medicine.",
+      "website": "https://www.clinicaltrialssummit.com/",
+      "logo": null,
+      "tags": [
+        "Pharma / Healthcare",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Supply Chain & Logistics Transformation Summit Munich",
+      "dates": "November 12-13, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "summary": "Digital transformation summit for logistics. Target: logistics executives, tech providers. Focus: supply chain digitalization.",
+      "website": "https://www.key-notion.com/",
+      "logo": null,
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Software / IT",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "iVT Expo",
+      "aliases": [
+        "Industrial Vehicle Technology Expo"
+      ],
+      "dates": "June 10-11, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "summary": "Industrial and off-highway vehicle technology expo. Target: vehicle engineers, OEMs. Focus: powertrain, autonomous systems.",
+      "website": "https://ivtexpo.com/",
+      "logo": "https://cdn.asp.events/CLIENT_CloserSt_D86EA381_5056_B739_5482D50A1A831DDD/sites/ivt-expo-europe-2025/media/ivt/IVT_expo_colour.jpg/fit-in/1200x630/filters:no_upscale()",
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Energy / Chemicals",
+        "Potential customer event",
+        "Rail"
+      ]
+    },
+    {
+      "name": "Electric & Hybrid Vehicle Expo",
+      "aliases": [
+        "EVTech Expo Europe",
+        "EVTech"
+      ],
+      "dates": "June 9-11, 2026",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "venue": "Messe Stuttgart",
+      "summary": "Advanced battery and EV technology trade fair. Target: EV engineers, battery suppliers. Focus: HEV technology, energy storage.",
+      "website": "https://www.evtechexpo.eu/",
+      "logo": "https://www.evtechexpo.eu/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Finforma.70f1ad05.png&w=256&q=75",
+      "tags": [
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Energy / Chemicals",
+        "Intralogistics",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Vehicle-to-Grid Conference",
+      "aliases": [
+        "V2G Conference"
+      ],
+      "dates": "April 15-16, 2026",
+      "city": "Münster",
+      "country": "Germany",
+      "summary": "Conference on grid-connected electric mobility. Target: automotive and energy sectors. Focus: bidirectional charging, smart grids.",
+      "website": "https://www.vehicle-2-grid.eu/",
+      "logo": "https://www.vehicle-2-grid.eu/wp-content/uploads/2025/04/1673442109065.jpg",
+      "tags": [
+        "Automotive",
+        "Energy / Chemicals",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "EEHE Conference",
+      "aliases": [
+        "Electrics Electronics in Hybrid Electric Vehicles"
+      ],
+      "dates": "May 12-13, 2026",
+      "city": "Bamberg",
+      "country": "Germany",
+      "summary": "International conference on EV electrification. Target: vehicle engineers, researchers. Focus: power electronics, e-mobility.",
+      "website": "https://eehe.de/",
+      "logo": "https://eehe.de/wp-content/uploads/Home-EEHE-2023.jpg",
+      "tags": [
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Energy / Chemicals",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Power2Drive Europe",
+      "dates": "June 22-23, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "venue": "Messe Munich",
+      "summary": "Conference on EV charging infrastructure. Part of smarter E Europe. Target: charge point operators, utilities. Focus: V2G, charging networks.",
+      "website": "https://www.powertodrive.de/",
+      "logo": "https://www.powertodrive.de/wc/website/logo/partof",
+      "tags": [
+        "Automotive",
+        "Energy / Chemicals",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "CSC Live Conference",
+      "aliases": [
+        "Container Supply Chain Live"
+      ],
+      "dates": "May 19-21, 2026",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "Hamburg Messe",
+      "summary": "Container supply chain conference by TOC Europe. Target: shipping lines, logistics providers. Focus: intermodal logistics, supply chain innovation.",
+      "website": "https://www.tocevents-europe.com/",
+      "logo": null,
+      "tags": [
+        "Rail",
+        "Shipping / Maritime",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "World Digital Procurement Summit",
+      "dates": "February 12, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Hotel Riu Plaza Berlin",
+      "summary": "Global procurement transformation summit. Target: CPOs, procurement professionals. Focus: digital procurement, supplier management.",
+      "website": "https://worlddigitalprocurementsummit.com/",
+      "logo": null,
+      "tags": [
+        "Software / IT",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "MedTech Summit Berlin",
+      "aliases": [
+        "MedTech Summit"
+      ],
+      "dates": "June 15-18, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "Medical technology summit by Informa Connect. Target: medtech executives, regulators. Focus: industry insights, regulatory updates.",
+      "website": "https://informaconnect.com/medtech-summit/",
+      "logo": "https://knect365.imgix.net/uploads/DFRP6H-1--369dae1ba76e3abca627bbe0ce14e741.jpg?auto=format&fit=max&w=400",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Pharma / Healthcare",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "ITF Summit",
+      "aliases": [
+        "International Transport Forum Summit"
+      ],
+      "dates": "May 6-8, 2026",
+      "city": "Leipzig",
+      "country": "Germany",
+      "summary": "World's largest transport ministers' gathering. Theme: Funding Resilient Transport. Target: transport ministers, policy makers.",
+      "website": "https://www.itf-oecd.org/",
+      "logo": null,
+      "tags": [
+        "Shipping / Maritime",
+        "Software / IT",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Car.HMI Europe",
+      "dates": "June 22-23, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Titanic Chaussee Hotel",
+      "summary": "Automotive HMI and UX conference. Target: automotive UI/UX designers, engineers. Focus: human-machine interface, connected vehicles.",
+      "website": "https://www.carhmieurope.com/",
+      "logo": null,
+      "tags": [
+        "Automotive",
+        "Construction / Machinery",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "European AI and Software-Defined Vehicle Summit",
+      "aliases": [
+        "ESDV Summit"
+      ],
+      "dates": "May 19-20, 2026",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "summary": "Summit on AI and software in vehicles. Target: automotive software engineers. Focus: autonomous vehicles, connected cars.",
+      "website": "https://www.esdv-summit.com/",
+      "logo": null,
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "ICLESC",
+      "aliases": [
+        "International Conference on Logistics Engineering and Supply Chain"
+      ],
+      "dates": "May 18-19, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "Academic conference on logistics engineering. Target: researchers, logistics professionals. Focus: supply chain optimization.",
+      "website": "https://conferenceindex.org/",
+      "logo": "https://conferenceindex.org/favicon.ico?v=2",
+      "tags": [
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "agra",
+      "aliases": [
+        "agra Leipzig"
+      ],
+      "dates": "April 9-12, 2026",
+      "city": "Leipzig",
+      "country": "Germany",
+      "venue": "New Leipzig Trade Fair Center",
+      "summary": "Leading agricultural exhibition in Central Germany. Target: farmers, agri-suppliers. Focus: livestock, farm mechanization.",
+      "website": "https://www.agra-messe.de/",
+      "logo": "https://www.agra-messe.de/wp-content/uploads/2025/02/agra2026_logo-header-center_mit-Datum.jpg",
+      "tags": [
+        "Agriculture"
+      ]
+    },
+    {
+      "name": "IPM Essen",
+      "aliases": [
+        "IPM International Plant Show"
+      ],
+      "dates": "January 27-30, 2026",
+      "city": "Essen",
+      "country": "Germany",
+      "venue": "Messe Essen",
+      "summary": "World's leading horticultural trade fair. Target: nurseries, garden centers. Focus: plants, technology, floristry, landscaping.",
+      "website": "https://www.ipm-essen.de/",
+      "logo": "https://www.ipm-essen.de/res/images/ipm/ipm_essen_kl.jpg",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Agrar Unternehmertage",
+      "dates": "February 3-6, 2026",
+      "city": "Münster",
+      "country": "Germany",
+      "summary": "Agricultural entrepreneurship expo. Target: farmers, agri-business owners. Focus: livestock, mechanization, renewable energy.",
+      "website": "https://www.agrarunternehmertage.de/",
+      "logo": "https://agrarunternehmertage.de/wp-content/uploads/2020/06/Logo_AUT.png",
+      "tags": [
+        "Agriculture",
+        "Energy / Chemicals",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "Genuss Festival Vienna",
+      "aliases": [
+        "Genussfestival",
+        "Vienna Food Festival"
+      ],
+      "dates": "May 8-10, 2026",
+      "city": "Vienna",
+      "country": "Austria",
+      "venue": "Stadtpark Vienna",
+      "summary": "Gourmet market showcasing Austrian food and drink. Target: foodies, consumers. Free open-air festival in Stadtpark.",
+      "website": "https://www.genussfestival.at/",
+      "logo": null,
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Free From & Specialty Food Expo",
+      "dates": "June 16-17, 2026",
+      "city": "Vienna",
+      "country": "Austria",
+      "summary": "Trade fair for specialty and free-from foods. Target: food retailers, producers. Focus: allergen-free, organic foods.",
+      "website": "https://vienna.freefromfoodexpo.com/",
+      "logo": "https://vienna.freefromfoodexpo.com/thumb-2026.jpg",
+      "tags": [
+        "E-commerce / Retail",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "VieVinum",
+      "aliases": [
+        "Vienna Wine Festival"
+      ],
+      "dates": "May 16-18, 2026",
+      "city": "Vienna",
+      "country": "Austria",
+      "venue": "Hofburg Palace",
+      "summary": "Austria's largest and most important wine event. Target: wine trade, sommeliers. International wines at historic venue.",
+      "website": "https://www.vievinum.at/",
+      "logo": "https://www.vievinum.at/fileadmin/_processed_/7/f/csm_hofburg_reiter_3_01_cab4cb59cb.jpg",
+      "tags": [
+        "Food & Beverage",
+        "Potential customer event",
+        "Shipping / Maritime"
+      ]
+    },
+    {
+      "name": "Berlin Fashion Film Festival",
+      "aliases": [
+        "BFFF"
+      ],
+      "dates": "February 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "13th edition of fashion film festival. Target: fashion filmmakers, brands. Features masterclasses, awards, networking.",
+      "website": "https://www.berlinfashionfilmfestival.net/",
+      "logo": "https://cdn.prod.website-files.com/6853b725b371d1a3a62e5185/68bed8da42baf98f68a55204_BFfF-OpenGraph.webp",
+      "tags": [
+        "Fashion / Textile",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "World Retail Congress",
+      "dates": "April 27-29, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "Global retail industry congress. Target: retail executives, brands. Focus: future of retail, innovation, sustainability.",
+      "website": "https://www.worldretailcongress.com/",
+      "logo": "https://cdn.asp.events/CLIENT_AIS_4ECF9403_5056_B731_4C2E7E25E0DDB2FB/sites/WRC-2026/media/branding/WRC_26_LOGO_COL_BLOCK_BLACK.png/fit-in/1200x630/filters:no_upscale()",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "eTail Connect Germany",
+      "dates": "October 14-15, 2026",
+      "city": "Germany",
+      "country": "Germany",
+      "summary": "E-commerce leaders conference. Target: e-commerce executives, brands. Focus: 1:1 meetings, digital commerce strategies.",
+      "website": "https://etailconnectgermany.wbresearch.com/",
+      "logo": null,
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Veganmania Vienna",
+      "aliases": [
+        "Veganmania"
+      ],
+      "dates": "June 4-7 & September 18-20, 2026",
+      "city": "Vienna",
+      "country": "Austria",
+      "summary": "Austria's largest vegan street food festival. Target: vegans, conscious consumers. Free entry, multiple dates.",
+      "website": "https://www.veganmania.at/",
+      "logo": "https://www.veganmania.at/wp-content/uploads/2022/10/vm_graz.jpg",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "European Healthcare Design",
+      "dates": "June 15-17, 2026",
+      "city": "London",
+      "country": "UK",
+      "summary": "Congress on healthcare architecture and design. Target: healthcare architects, planners. Focus: hospital design innovation.",
+      "website": "https://www.europeanhealthcaredesign.eu/",
+      "logo": "https://dev.salus.global/assets/ehd/images/og-image.jpg",
+      "tags": [
+        "Pharma / Healthcare",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "European Forum Alpbach",
+      "dates": "August 22 - September 4, 2026",
+      "city": "Alpbach",
+      "country": "Austria",
+      "summary": "Interdisciplinary forum for science, politics, business. Target: thought leaders, policy makers. Theme varies annually.",
+      "website": "https://www.alpbach.org/",
+      "logo": "https://www.alpbach.org/uploads/Logos-intern/_1200x630_crop_center-center_82_none/Profile-Image–400-x-400-px3.jpg?mtime=1745330692",
+      "tags": []
+    },
+    {
+      "name": "DELIVER Europe",
+      "aliases": [
+        "Deliver Europe"
+      ],
+      "dates": "June 3-4, 2026",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "venue": "Taets Art and Event Park",
+      "summary": "VIP retail and logistics matchmaking event. Target: retail directors, e-commerce managers. Focus: 1:1 meetings.",
+      "website": "https://delivereurope.com/",
+      "logo": "https://delivereurope.com/assets/images/logo.svg",
+      "tags": [
+        "E-commerce / Retail",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Digital Health Conference Berlin",
+      "aliases": [
+        "Digital Health Summit"
+      ],
+      "dates": "November 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "Conference on digital health innovation. Target: health tech startups, hospital IT. Focus: e-health, telemedicine.",
+      "website": "https://www.digitalhealthconference.de/",
+      "logo": null,
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Pharma / Healthcare",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Swiss Interior Expo",
+      "aliases": [
+        "Swiss Furniture Fair"
+      ],
+      "dates": "November 9-11, 2026",
+      "city": "Bern",
+      "country": "Switzerland",
+      "venue": "BERNEXPO",
+      "summary": "Trade fair for kitchen and furnishing industry. Target: kitchen designers, interior architects. Focus: Swiss furniture market.",
+      "website": "https://www.swiss-interior-expo.ch/",
+      "logo": "https://www.swiss-interior-expo.ch/files/layout/img/swiss-interior-expo-logo.svg",
+      "tags": [
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Digital Revolution in Connected Cars",
+      "aliases": [
+        "Car Connect"
+      ],
+      "dates": "November 10-11, 2026",
+      "city": "Munich",
+      "country": "Germany",
+      "summary": "Conference on connected vehicle technology. Target: automotive tech executives. Focus: AI, autonomous driving, connectivity.",
+      "website": "https://worldbigroup.com/",
+      "logo": "https://worldbigroup.com/dist/images/meta-tags/Meta-tags---Other-pages-(Home)-02.png",
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Vehicle Tech Week Europe",
+      "aliases": [
+        "Autonomous Vehicle Tech Expo",
+        "Automotive Testing Expo Europe",
+        "Automotive Interiors Expo Europe"
+      ],
+      "dates": "June 23-25, 2026",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "venue": "Messe Stuttgart",
+      "summary": "Unified automotive tech platform. Target: ADAS engineers, automotive testers. Three expos: autonomous, testing, interiors.",
+      "website": "https://autonomousvehicletechnologyexpo.com/",
+      "logo": "https://cdn.asp.events/CLIENT_CloserSt_D86EA381_5056_B739_5482D50A1A831DDD/sites/ADAS-Europe-2025/media/adas/logo.png/fit-in/1200x630/filters:no_upscale()",
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Construction / Machinery",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Tech.AD Europe",
+      "aliases": [
+        "Testing.AD Europe"
+      ],
+      "dates": "March 23, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "Automotive development conference. Target: automotive engineers, ADAS developers. Focus: testing, autonomous driving.",
+      "website": "https://www.tech-ad.eu/",
+      "logo": null,
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Bar Convent Berlin",
+      "aliases": [
+        "BCB"
+      ],
+      "dates": "October 12-14, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin",
+      "summary": "International bar and beverage trade show. Target: bartenders, beverage industry. Focus: spirits, mixology, bar trends.",
+      "website": "https://www.barconvent.com/",
+      "logo": "https://www.barconvent.com/content/dam/sitebuilder/rxde/barconvent/images/logos/BCB_logo_main_schatten4.png/_jcr_content/renditions/original.image_file.319.175.file/070241794/BCB_logo_main_schatten4.png",
+      "tags": [
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Future Forum on Rural Development",
+      "aliases": [
+        "RURAL DEVELOPMENT CONFERENCE"
+      ],
+      "dates": "January 21-22, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "summary": "19th Rural Development Forum. Theme: Land - Space for the Future. Target: rural policy makers, agriculture. Hybrid event.",
+      "website": "https://www.bmel.de/",
+      "logo": "https://www.bmleh.de/SharedDocs/Bilder/DE/Default/SocialmediaNavNode.png?__blob=portrait&v=3",
+      "tags": [
+        "Agriculture"
+      ]
+    },
+    {
+      "name": "Supply Chain Forum Südwest",
+      "dates": "February 5, 2026",
+      "city": "Künzelsau",
+      "country": "Germany",
+      "venue": "Kärcher",
+      "summary": "Regional supply chain forum by BVL. Target: logistics managers, mechanical engineering. 100 participants, factory tours.",
+      "website": "https://www.bvl.de/",
+      "logo": "https://www.bvl.de/files/429/2106/standard-share-image.jpg",
+      "tags": [
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "Reuters Events Automotive Europe",
+      "aliases": [
+        "Global Automotive Conference"
+      ],
+      "dates": "June 30 - July 1, 2026",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "summary": "Senior-level automotive leaders conference. Target: automaker executives, mobility innovators. Focus: EV, supply chain.",
+      "website": "https://events.reutersevents.com/automotive/",
+      "logo": null,
+      "tags": [
+        "Automotive",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "GlobalData Automotive Europe Conference",
+      "dates": "October 2026",
+      "city": "Germany",
+      "country": "Germany",
+      "summary": "Automotive technology and finance conference. Target: automotive executives, analysts. Focus: industry trends, innovation.",
+      "website": "https://www.arena-international.com/",
+      "logo": "https://www.arena-international.com/wp-content/themes/arena-live/images/arena-logo.png?ver=2.1",
+      "tags": [
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "Paris Motor Show",
+      "aliases": [
+        "Mondial de l'Auto"
+      ],
+      "dates": "October 2026",
+      "city": "Paris",
+      "country": "France",
+      "venue": "Paris Expo Porte de Versailles",
+      "summary": "Biennial international motor show. Target: automakers, media, consumers. Major vehicle launches.",
+      "website": "https://www.mondial-paris.com/",
+      "logo": "https://mondial.paris/wp-content/uploads/salons-pms/2024/02/mondial-auto-2024.jpg",
+      "tags": [
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "LOGISTICS & AUTOMATION Bern",
+      "aliases": [
+        "Logistics & Automation Switzerland"
+      ],
+      "dates": "January 28-29, 2026",
+      "city": "Bern",
+      "country": "Switzerland",
+      "venue": "BERNEXPO",
+      "website": "https://www.logistics-automation.ch/",
+      "summary": "Trade fair for intralogistics and material flow in Switzerland. Target: logistics managers, warehouse operators. Focus: automation, digitalization.",
+      "logo": "https://easyfairsassets.com/sites/94/2021/11/cropped-cropped-cropped-49.png",
+      "tags": [
+        "Automation / Robotics",
+        "Intralogistics",
+        "Software / IT"
+      ]
+    },
+    {
+      "name": "GLUG Aarau",
+      "aliases": [
+        "GLUG"
+      ],
+      "dates": "February 5-6, 2026",
+      "city": "Aarau",
+      "country": "Switzerland",
+      "venue": "Alte Reithalle Aarau",
+      "website": "https://www.glug.swiss/",
+      "summary": "Swiss logistics and supply chain event. Target: logistics professionals, industry experts. Focus: networking, knowledge exchange.",
+      "logo": "https://static.wixstatic.com/media/c4a469_ec578670e54d46468808f1b9637ad640.svg/v1/fit/w_2500,h_1330,al_c/c4a469_ec578670e54d46468808f1b9637ad640.svg",
+      "tags": [
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "LOGISTICS & AUTOMATION Dortmund",
+      "dates": "February 25-26, 2026",
+      "city": "Dortmund",
+      "country": "Germany",
+      "venue": "Messe Dortmund (Westfalenhallen)",
+      "website": "https://www.intralogistik-messen.de/",
+      "summary": "Trade fair for intralogistics and material flow. Target: logistics decision-makers, warehouse operators. Focus: automation solutions.",
+      "logo": "https://easyfairsassets.com/sites/271/2021/03/cropped-LD_favicon_new_512.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Intralogistics"
+      ]
+    },
+    {
+      "name": "LogisticsConnect Bremen",
+      "dates": "March 5-6, 2026",
+      "city": "Bremen",
+      "country": "Germany",
+      "venue": "Congress Centrum Bremen",
+      "website": "https://logistics-connect.de/",
+      "summary": "Congress fair for port and logistics industry. Target: port operators, logistics providers. Focus: maritime logistics, trade.",
+      "logo": "https://logistics-connect.de/wp-content/uploads/2024/11/LogisticsConnect_Logo_ohne_Jahreszahl_Bunt_RGB.svg",
+      "tags": [
+        "Shipping / Maritime"
+      ]
+    },
+    {
+      "name": "Circular Valley Convention",
+      "dates": "March 11-12, 2026",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "website": "https://cvc-duesseldorf.com/",
+      "summary": "Platform for industrial circular economy. Target: sustainability managers, industry leaders. Focus: recycling, resource efficiency.",
+      "logo": "https://cvc-duesseldorf.com/wp-content/uploads/2024/05/circular-valley-convention-signet-blue-orange.svg",
+      "tags": [
+        "Construction / Machinery",
+        "Potential customer event",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "SOLIDS Dortmund",
+      "aliases": [
+        "SOLIDS",
+        "Solids Dortmund"
+      ],
+      "dates": "March 18-19, 2026",
+      "city": "Dortmund",
+      "country": "Germany",
+      "venue": "Messe Dortmund",
+      "website": "https://www.solids-dortmund.de/",
+      "summary": "Trade fair for powder, granulate and bulk material technologies. Target: process engineers, material handlers. Focus: bulk handling, storage.",
+      "logo": "https://easyfairsassets.com/sites/313/2023/10/SOL-REC_Kombilogo.png",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Intralogistics",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "AWT-Seminar Erfurt",
+      "aliases": [
+        "AWT Seminar"
+      ],
+      "dates": "April 21-22, 2026",
+      "city": "Erfurt",
+      "country": "Germany",
+      "website": "https://www.awt-seminar.de/",
+      "summary": "Seminar for conveyor technology and automated material transport in clinics. Target: hospital logistics managers, healthcare facilities.",
+      "logo": "https://www.awt-seminar.de/typo3temp/assets/_processed_/0/2/csm_awt-logo_cd7e152fc8.jpg",
+      "tags": [
+        "Automation / Robotics",
+        "Electronics / Consumer Goods",
+        "Intralogistics",
+        "Pharma / Healthcare",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    },
+    {
+      "name": "ICT & Logistiek Utrecht",
+      "aliases": [
+        "ICT & Logistiek"
+      ],
+      "dates": "November 3-5, 2026",
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "venue": "Jaarbeurs Utrecht",
+      "website": "https://www.ict-en-logistiek.nl/",
+      "summary": "Trade fair for IT solutions in trade, transport and logistics. Target: IT managers, logistics professionals. Focus: supply chain software.",
+      "logo": "https://www.ict-en-logistiek.nl/data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3C/svg%3E",
+      "tags": [
+        "Shipping / Maritime",
+        "Software / IT",
+        "Supply Chain",
+        "Transport"
+      ]
+    },
+    {
+      "name": "BUILDINX",
+      "dates": "November 17-19, 2026",
+      "city": "Dortmund",
+      "country": "Germany",
+      "venue": "Messe Dortmund (Westfalenhallen)",
+      "website": "https://www.buildinx.de/",
+      "summary": "Business platform for innovative logistics and industrial real estate. Target: developers, investors, logistics providers. Focus: warehouse construction.",
+      "logo": "https://lirp.cdn-website.com/f73796a7/dms3rep/multi/opt/BuildinX-X_200-1920w.png",
+      "tags": [
+        "Construction / Machinery",
+        "Intralogistics",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "TransporterTage Berlin",
+      "aliases": [
+        "Transporter Tage"
+      ],
+      "dates": "November 26-29, 2026",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Messe Berlin - Eingang Nord",
+      "website": "https://transportertage-berlin.de/",
+      "summary": "Trade fair for transport and logistics vehicles. Target: fleet managers, transport operators. Focus: commercial vehicles, vans.",
+      "logo": null,
+      "tags": [
+        "Automotive",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    },
+    {
+      "name": "AVIATION FORUM",
+      "aliases": [
+        "Aviation Forum Hamburg"
+      ],
+      "dates": "December 14-15, 2026",
+      "city": "Hamburg",
+      "country": "Germany",
+      "venue": "CCH - Congress Center Hamburg",
+      "website": "https://www.aviation-forum.com/",
+      "summary": "Strategic development of aviation supply chains. Target: aerospace industry, suppliers. Focus: aviation logistics, supply chain management.",
+      "logo": "http://static1.squarespace.com/static/6425b5b0561e830becddd89d/t/686e60e1dcf5724b82ad2799/1752064225348/2.+AFO25_Forum_blue_invertiert_transparent.png?format=1500w",
+      "tags": [
+        "Air Freight",
+        "Supply Chain"
+      ]
+    },
+    {
+      "name": "RailTech Europe",
+      "aliases": [
+        "Rail-Tech Europe",
+        "RailTech"
+      ],
+      "dates": "March 4-5, 2026",
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "venue": "Jaarbeurs Utrecht",
+      "website": "https://www.railtech-europe.com/",
+      "summary": "International exhibition and conference for railway infrastructure innovations. Target: rail professionals, infrastructure managers. Focus: digitalisation, decarbonisation, ERTMS, talent attraction.",
+      "logo": "https://www.railtech-europe.com/wp-content/uploads/2024/05/Railtech_Europe_2026_gestapeld-datum.png",
+      "tags": [
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Rail",
+        "Software / IT",
+        "Sustainability"
+      ]
+    },
+    {
+      "name": "IFBA",
+      "aliases": [
+        "IFBA Kassel",
+        "International Trade Fair for Recovery and Towing"
+      ],
+      "dates": "June 11-13, 2026",
+      "city": "Kassel",
+      "country": "Germany",
+      "venue": "Messe Kassel",
+      "website": "https://www.ifba.eu/",
+      "summary": "Leading European trade fair for recovery and towing industry. Target: tow truck operators, vehicle manufacturers. Focus: recovery equipment, tow trucks, transport technology.",
+      "logo": "https://www.ifba.eu/assets/ifba-logo.png?width=250",
+      "tags": [
+        "Automotive",
+        "Construction / Machinery",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Sustainability",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Platformers Days",
+      "aliases": [
+        "Platformers' Days"
+      ],
+      "dates": "October 8-9, 2026",
+      "city": "Karlsruhe",
+      "country": "Germany",
+      "venue": "Karlsruhe Trade Fair Centre",
+      "website": "https://www.platformers-days.de/",
+      "summary": "Leading DACH trade fair for aerial working platforms, cranes and forklifts. Target: lifting equipment operators, rental companies. Focus: MEWPs, mobile cranes, material handling.",
+      "logo": "https://www.platformers-days.de/messe-files/fotos/2021_best-of/platformers-days_messekarlsruhe_juergenroesner-093.jpg",
+      "tags": [
+        "Construction / Machinery",
+        "Intralogistics"
+      ]
+    },
+    {
+      "name": "Europäische Taximesse",
+      "aliases": [
+        "European Taxi Fair",
+        "Taximesse Köln"
+      ],
+      "dates": "November 6-7, 2026",
+      "city": "Cologne",
+      "country": "Germany",
+      "venue": "Koelnmesse",
+      "website": "https://www.eurotaximesse.de/",
+      "summary": "Europe's largest trade fair for taxi and rental car industry. Target: taxi operators, fleet managers. Focus: vehicles, radio technology, payment systems, passenger transport.",
+      "logo": "https://www.eurotaximesse.de/src/Logo_Europaeische_Taximesse.png",
+      "tags": [
+        "Automotive",
+        "Electronics / Consumer Goods",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    }
+  ],
+  "noEdition2026": [
+    {
+      "name": "K Messe",
+      "aliases": [
+        "K",
+        "K Trade Fair"
+      ],
+      "nextEdition": "October 18-25, 2028",
+      "cycle": "Every 3 years",
+      "summary": "World's largest trade fair for plastics and rubber. Held triennially in Düsseldorf.",
+      "website": "https://www.k-online.com/",
+      "logo": "https://www.k-online.de/cache/picf/7/2/8/5/26527951742215739/KMD25_19_Favicon_96x96px_01.png",
+      "tags": [
+        "Trade Fair"
+      ]
+    },
+    {
+      "name": "ANUGA",
+      "nextEdition": "October 9-13, 2027",
+      "cycle": "Every 2 years",
+      "summary": "World's leading food fair for retail trade and foodservice. Held biennially in Cologne.",
+      "website": "https://www.anuga.com/",
+      "logo": "https://media.koelnmesse.io/anuga/redaktionell/anuga/img/teaser_7/teaser-fachmessen.png",
+      "tags": [
+        "E-commerce / Retail",
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "automatica",
+      "nextEdition": "June 22-25, 2027",
+      "cycle": "Every 2 years",
+      "summary": "Leading exhibition for smart automation and robotics. Held biennially in Munich.",
+      "website": "https://automatica-munich.com/",
+      "logo": "https://d2n1n6byqxibyi.cloudfront.net/asset/933560888063/image_ji1enj7ktd3efbuigd4crlm039/automatica-logo.svg?content-disposition=inline",
+      "tags": [
+        "Automation / Robotics"
+      ]
+    },
+    {
+      "name": "AGRITECHNICA",
+      "nextEdition": "November 14-20, 2027",
+      "cycle": "Every 2 years (odd years)",
+      "summary": "World's largest agricultural machinery exhibition. Held biennially in Hannover.",
+      "website": "https://www.agritechnica.com/",
+      "logo": null,
+      "tags": [
+        "Agriculture",
+        "Construction / Machinery",
+        "Electronics / Consumer Goods",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "IFFA",
+      "nextEdition": "May 13-18, 2028",
+      "cycle": "Every 3 years",
+      "summary": "Leading trade fair for meat processing industry. Held triennially in Frankfurt.",
+      "website": "https://iffa.messefrankfurt.com/",
+      "logo": "https://iffa.messefrankfurt.com/content/dam/messefrankfurt-redaktion/ebu23/logo/cubes/messefrankfurt-small.svg",
+      "tags": [
+        "Food & Beverage",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Autopromotec",
+      "nextEdition": "May 26-29, 2027",
+      "cycle": "Every 2 years (odd years)",
+      "summary": "International automotive equipment and aftermarket exhibition. Held biennially in Bologna.",
+      "website": "https://www.autopromotec.com/",
+      "logo": "https://www.autopromotec.com/images/og_image_2025.png",
+      "tags": [
+        "Automotive",
+        "Construction / Machinery",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Air Cargo Europe",
+      "nextEdition": "April 26-29, 2027",
+      "cycle": "Every 2 years",
+      "summary": "International air freight industry exhibition. Co-located with transport logistic in Munich.",
+      "website": "https://transportlogistic.de/",
+      "logo": "https://d2n1n6byqxibyi.cloudfront.net/asset/933560888063/image_qck2cnttgd0qpa5hl2gr0nu41f/transport-logistic-logo.svg?content-disposition=inline",
+      "tags": [
+        "Air Freight",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Interzum Cologne",
+      "aliases": [
+        "Interzum"
+      ],
+      "nextEdition": "May 11-14, 2027",
+      "cycle": "Every 2 years",
+      "summary": "International supplier fair for furniture production. Held biennially in Cologne.",
+      "website": "https://www.interzum.com/",
+      "logo": "https://media.koelnmesse.io/interzum2021/redaktionell/interzum/img/layout/interzum_logo_1200x675.jpg",
+      "tags": [
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "AutoZum",
+      "nextEdition": "January 20-23, 2027",
+      "cycle": "Every 2 years",
+      "summary": "Central European automotive trade fair. Held biennially in Salzburg.",
+      "website": "https://www.autozum.at/",
+      "logo": "https://www.autozum.at/static/autozum/images/logo-autozum-primary.87ab302f.png",
+      "tags": [
+        "Automotive",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "BlechExpo",
+      "aliases": [
+        "Blechexpo Stuttgart"
+      ],
+      "nextEdition": "October 26-29, 2027",
+      "cycle": "Every 2 years",
+      "summary": "International trade fair for sheet metal working. Held biennially in Stuttgart.",
+      "website": "https://www.blechexpo-messe.de/",
+      "logo": "https://www.blechexpo-messe.de/wp-content/uploads/2024/08/Blechexpo_og_logo.png",
+      "tags": [
+        "Trade Fair"
+      ]
+    },
+    {
+      "name": "Interlift",
+      "nextEdition": "October 12-15, 2027",
+      "cycle": "Every 2 years (odd years)",
+      "summary": "World's leading trade fair for elevator industry. Moving from Augsburg to Nuremberg.",
+      "website": "https://www.interlift.de/",
+      "logo": "https://www.interlift.de/fileadmin/interlift/2025/images/logo.png",
+      "tags": [
+        "Trade Fair"
+      ]
+    },
+    {
+      "name": "Öko-Feldtage",
+      "aliases": [
+        "Organic Field Days"
+      ],
+      "nextEdition": "2027",
+      "cycle": "Every 2 years",
+      "summary": "Germany's organic farming field days. Next in Amelinghausen, Northern Germany.",
+      "website": "https://oeko-feldtage.de/",
+      "logo": "https://oeko-feldtage.de/wp-content/uploads/logooeft-95x142.png",
+      "tags": [
+        "Agriculture"
+      ]
+    },
+    {
+      "name": "transport logistic",
+      "aliases": [
+        "transport logistic Munich"
+      ],
+      "nextEdition": "April 26-29, 2027",
+      "cycle": "Every 2 years",
+      "website": "https://transportlogistic.de/en/",
+      "summary": "World's leading trade fair for logistics, mobility, IT, and supply chain management. Target: logistics professionals, freight forwarders, supply chain managers. Key topics: digitalization, automation, sustainability in transport.",
+      "logo": "https://d2n1n6byqxibyi.cloudfront.net/asset/933560888063/image_qck2cnttgd0qpa5hl2gr0nu41f/transport-logistic-logo.svg?content-disposition=inline",
+      "tags": [
+        "Automation / Robotics",
+        "Automotive",
+        "Shipping / Maritime",
+        "Software / IT",
+        "Supply Chain",
+        "Sustainability",
+        "Transport"
+      ]
+    },
+    {
+      "name": "med.Logistica",
+      "aliases": [
+        "medLogistica"
+      ],
+      "nextEdition": "June 2-3, 2027",
+      "cycle": "Every 2 years",
+      "website": "https://www.medlogistica.de/",
+      "summary": "International congress and fair for hospital logistics. Held biennially in Leipzig.",
+      "logo": "https://www.medlogistica.de/files/med-logistica/media/logos/medlogistica-logo_16_9_l.jpg",
+      "tags": [
+        "Pharma / Healthcare",
+        "Potential customer event"
+      ]
+    },
+    {
+      "name": "Solids Rotterdam",
+      "nextEdition": "October 6-7, 2027",
+      "cycle": "Every 2 years (odd years)",
+      "website": "https://www.solids-rotterdam.nl/",
+      "summary": "Trade fair for powder, granulate and bulk materials. Held biennially in Rotterdam.",
+      "logo": null,
+      "tags": [
+        "Trade Fair"
+      ]
+    },
+    {
+      "name": "hypermotion",
+      "aliases": [
+        "Hypermotion Frankfurt"
+      ],
+      "nextEdition": "TBD",
+      "cycle": "Annual (currently paused)",
+      "website": "https://hypermotion-frankfurt.messefrankfurt.com/",
+      "summary": "Trade fair and conference for intelligent transport systems and future mobility. Currently not scheduled by Messe Frankfurt.",
+      "logo": "https://hypermotion-frankfurt.messefrankfurt.com/content/dam/messefrankfurt-redaktion/ebu23/logo/cubes/messefrankfurt-small.svg",
+      "tags": [
+        "Automotive",
+        "Potential customer event",
+        "Shipping / Maritime",
+        "Transport"
+      ]
+    }
+  ],
+  "cancelled": [
+    {
+      "name": "Bautec Berlin",
+      "note": "Permanently cancelled due to lack of profitability",
+      "summary": "Former international construction fair in Berlin. Discontinued.",
+      "website": "https://www.bautec.com/",
+      "logo": null,
+      "tags": [
+        "Construction / Machinery"
+      ]
+    },
+    {
+      "name": "Geneva International Motor Show",
+      "aliases": [
+        "GIMS",
+        "Geneva Motor Show"
+      ],
+      "note": "Cancelled in 2024 due to lack of manufacturer interest. Successor events: AutoXperience Geneva (March 5-8), Geneva Supercar Show (June 11-14)",
+      "summary": "Former iconic auto show discontinued. Alternative shows emerging under new management.",
+      "website": "https://www.gims.swiss/",
+      "logo": null,
+      "tags": [
+        "Automotive",
+        "Potential customer event"
+      ]
+    }
+  ]
+}
