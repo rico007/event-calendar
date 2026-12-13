@@ -72,7 +72,8 @@ The form in the header posts to `src/app/api/submit-event/route.ts`, which:
    | `SUBMISSION_NOTIFY_EMAIL` | no | `carl-friedrich@logivalue.com` |
 
    These are read at runtime, so they must exist in Vercel, not only in the local env file.
-   Email errors are logged and never block a submission.
+   Email errors are logged and never block a submission. The API reply includes
+   `notified: true` when Resend accepted the email, which makes it easy to test.
 
 ## Deploying
 

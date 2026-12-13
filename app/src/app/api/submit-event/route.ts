@@ -24,12 +24,13 @@ function escapeHtml(value: unknown): string {
  * Send a "new event submission" email through the Resend REST API.
  * Skips quietly when RESEND_API_KEY is not set and logs (but swallows)
  * delivery errors, so a mail problem never blocks a submission.
+ * Returns true when Resend accepted the email.
  */
-async function notifyByEmail(fields: Record<string, string | undefined | null>): Promise<void> {
+async function notifyByEmail(fields: Record<string, string | undefined | null>): Promise<boolean> {
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
     console.warn('RESEND_API_KEY not set; skipping submission email');
-    return;
+    return false;
   }
 
   const rows: [string, unknown][] = [
@@ -72,9 +73,13 @@ async function notifyByEmail(fields: Record<string, string | undefined | null>):
     });
     if (!res.ok) {
       console.error('Resend email failed:', res.status, await res.text());
+      return false;
     }
+    console.info('Resend email sent:', (await res.json()).id);
+    return true;
   } catch (err) {
     console.error('Resend email failed:', err);
+    return false;
   }
 }
 
@@ -144,7 +149,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Email notification via Resend (never fails the request)
-    await notifyByEmail({
+    const notified = await notifyByEmail({
       submitter_name,
       submitter_email,
       event_name,
@@ -158,7 +163,7 @@ export async function POST(request: NextRequest) {
       tags,
     });
 
-    return NextResponse.json({ success: true });
+    return NextResponse.json({ success: true, notified });
   } catch (error) {
     console.error('API error:', error);
     return NextResponse.json(
