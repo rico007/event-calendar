@@ -8,9 +8,11 @@ const fs = require('fs');
 const path = require('path');
 
 // Supabase config
+const { getSupabaseConfig } = require('./supabase-env');
+const { url: SUPABASE_URL, anonKey: SUPABASE_ANON_KEY } = getSupabaseConfig();
 const supabase = createClient(
-  'https://chdbssstiuvxlaqczjtr.supabase.co',
-  'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNoZGJzc3N0aXV2eGxhcWN6anRyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc3OTU0NjksImV4cCI6MjA4MzM3MTQ2OX0.scOdAhwk_khptZJe0nbPXdIVu9Q6ZT4UxNBH_LQtD2E'
+  SUPABASE_URL,
+  SUPABASE_ANON_KEY
 );
 
 // CSV file paths - both files
