@@ -3,6 +3,7 @@ import './globals.css';
 import { Header } from '@/components/layout/Header';
 import { TeamBanner } from '@/components/layout/TeamBanner';
 import { CalendarProvider } from '@/context/CalendarContext';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata: Metadata = {
   title: 'Real Estate Events 2027 | Conferences & Trade Fairs in Europe',
@@ -40,6 +41,8 @@ export default function RootLayout({
           </div>
           <main>{children}</main>
         </CalendarProvider>
+        {/* Vercel Web Analytics: cookieless page-view statistics. */}
+        <Analytics />
       </body>
     </html>
   );
