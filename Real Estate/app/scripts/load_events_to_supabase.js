@@ -2,13 +2,14 @@
  * Load Real Estate Events to Supabase
  * Run: node scripts/load_events_to_supabase.js
  *
- * Requires env vars: NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY
+ * Requires env vars: NEXT_PUBLIC_SUPABASE_URL, SUPABASE_SERVICE_KEY (writes)
  */
 
 const { createClient } = require('@supabase/supabase-js');
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+// Writes need the service role key since 2026-12-13; the anon key can only read.
+const supabaseKey = process.env.SUPABASE_SERVICE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 
 if (!supabaseUrl || !supabaseKey) {
   console.error('Missing NEXT_PUBLIC_SUPABASE_URL or NEXT_PUBLIC_SUPABASE_ANON_KEY');

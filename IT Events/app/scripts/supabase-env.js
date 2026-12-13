@@ -4,6 +4,11 @@
  * Reads NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY from the
  * environment, falling back to app/.env.local (the same file the Next.js app
  * uses). Keys are never hard-coded in the scripts.
+ *
+ * Writing to the event tables needs the service role key (since 2026-12-13 the
+ * anon key may only read them). Set SUPABASE_SERVICE_KEY in the shell for a
+ * run, e.g. SUPABASE_SERVICE_KEY="$(op read ...)" node scripts/<script>.js.
+ * It is read from the environment only, never from .env.local.
  */
 const fs = require('fs');
 const path = require('path');
@@ -24,8 +29,10 @@ function readEnvLocal() {
 }
 
 /**
- * Return the Supabase URL and anon key, or throw with setup instructions.
- * @returns {{ url: string, anonKey: string }}
+ * Return the Supabase URL and the key to use, or throw with setup instructions.
+ * The key is SUPABASE_SERVICE_KEY when set (needed for writes), else the anon
+ * key (read-only). The field keeps the name anonKey so existing scripts work.
+ * @returns {{ url: string, anonKey: string, isServiceKey: boolean }}
  */
 function getSupabaseConfig() {
   const local = readEnvLocal();
@@ -36,7 +43,11 @@ function getSupabaseConfig() {
       'Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY in the environment or in app/.env.local'
     );
   }
-  return { url, anonKey };
+  const serviceKey = process.env.SUPABASE_SERVICE_KEY;
+  if (!serviceKey) {
+    console.warn('SUPABASE_SERVICE_KEY not set: using the anon key, which can only read events.');
+  }
+  return { url, anonKey: serviceKey || anonKey, isServiceKey: Boolean(serviceKey) };
 }
 
 module.exports = { getSupabaseConfig };
