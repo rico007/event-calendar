@@ -53,6 +53,11 @@ export function EventGrid({ events, filters, onEventSelect }: EventGridProps) {
         if (!filters.timing.includes(event.timing)) return false;
       }
 
+      // Logistics focus filter (unclassified events are hidden once a level is picked)
+      if (filters.focus?.length) {
+        if (!event.focus || !filters.focus.includes(event.focus)) return false;
+      }
+
       return true;
     });
   }, [events, filters]);

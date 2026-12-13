@@ -1,0 +1,654 @@
+{
+ "results": 222,
+ "to_insert": 111,
+ "skipped": {
+  "not_announced": 48,
+  "not_held_2027": 41,
+  "needs_review": 20,
+  "duplicate_in_results": 2
+ },
+ "skipped_detail": [
+  {
+   "name": "Tendence",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 dates on an official source. tendence.messefrankfurt.com now 301-redirects to the Ambiente site and Messe Frankfurt's 2027 press materials only mention Ambiente/Christmasworld/Creativeworld (29 Jan - 2 Feb 2027). Only third-party cantonfair.net lists Tendence 29 Jan - 2 Feb 2027. Possibly merged or dropped; UNSURE."
+  },
+  {
+   "name": "DOMOTEX",
+   "reason": "not_held_2027",
+   "next_edition": "2028-01-17",
+   "notes": "Biennial. Next edition 17-20 January 2028 per official site, Hannover city listing and messen.de. Some aggregators list bogus 2027 dates."
+  },
+  {
+   "name": "Swissbau",
+   "reason": "not_held_2027",
+   "next_edition": "2028-01-18",
+   "notes": "Biennial. Official 2026 Facts & Figures sheet says next Swissbau 18-22 January 2028 (messen.de says end date 21 Jan). Homepage not fetched."
+  },
+  {
+   "name": "imm cologne",
+   "reason": "not_held_2027",
+   "next_edition": null,
+   "notes": "Koelnmesse announced on 9 Nov 2026 that imm cologne will not take place in January 2027 (imm-cologne.com homepage statement; trade press e.g. moebelmarkt.de, koelner.de). Earlier press release (19-22 Jan 2027) is superseded. No replacement date or next edition announced. Kept as not_held_2027 rather than discontinued."
+  },
+  {
+   "name": "LivingKitchen",
+   "reason": "not_held_2027",
+   "next_edition": null,
+   "notes": "UNSURE. LivingKitchen is co-located with imm cologne and is described as biennial; imm cologne 2027 was cancelled by Koelnmesse (Nov 2026). livingkitchen.de did not respond. Aggregators list 19-22 Jan 2027 but this is the imm cologne date and is not credible. No next edition found; could be 2029 under a biennial cycle."
+  },
+  {
+   "name": "Future Forum on Rural Development",
+   "reason": "needs_review",
+   "notes": "Dates from a secondary article (global-agriculture.com) and ruralpact.rural-vision.europa.eu; official ministry page not found. Venue not confirmed (2025 edition was at CityCube Berlin). Ministry now named BMLEH."
+  },
+  {
+   "name": "Carrier Innovation Day",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "SIRUM page shows only the 22 Jan 2026 edition; 2027 date to be requested from marketing@sirum.de. Original input URL was missing scheme; sirum.de/events/carrier-innovation-day resolves (with www)."
+  },
+  {
+   "name": "DVZ Future Conference Commerce & Logistics",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 date found; dvz.de not fetchable from tool. Past editions late January in Hamburg but not extrapolated. Duplicate of the next row."
+  },
+  {
+   "name": "DVZ Conference Future Commerce",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 date found; duplicate of previous row (same event, 29 Jan 2026)."
+  },
+  {
+   "name": "Log-hub & Miebach Meet & Connect 2026",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 edition listed on Miebach 2027 events page or in search. Prior editions 22 Jan 2025 and 2 Feb 2026 in Zürich. 2026 event URL path not re-verified."
+  },
+  {
+   "name": "Agrar Unternehmertage",
+   "reason": "not_held_2027",
+   "next_edition": "2028-02-01",
+   "notes": "Official site: next edition 1-4 February 2028 (editions 2024, 2026, 2028)."
+  },
+  {
+   "name": "GLUG Aarau",
+   "reason": "needs_review",
+   "notes": "Dates from messen.de listing (secondary); glug.swiss page content could not be read. Figures (about 110 exhibitors, 780 visitors) may be from the last event or averages."
+  },
+  {
+   "name": "E-Commerce Afterwork Meetup Hamburg",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Organiser site says 2027 dates will be published in December 2026; none listed yet. The Feb 2026 row maps to the first 2027 edition once published. Last 2026 event was a Glühwein Edition on 2 Dec 2026."
+  },
+  {
+   "name": "World Procurement Summit",
+   "reason": "needs_review",
+   "notes": "Dates and venue from third-party listings (Vendelux, Net Zero Compare) citing the 7th edition; organiser page returned 404 on fetch. Organiser appears to have dropped 'Digital' from the name (7th World Procurement Summit); old domain worlddigitalprocurementsummit.com not re-verified. Venue changed from Hotel Riu Plaza Berlin."
+  },
+  {
+   "name": "E-commerce Berlin Expo",
+   "reason": "duplicate_in_results"
+  },
+  {
+   "name": "AgriSIMA",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "The 22-25 Feb 2026 edition was cancelled (lack of manufacturer support, per Terre-net and Farmers Journal). Agra reported a postponement to 2027 or even 2028 but no dates found; official site could not be fetched (HTTP 522). 2026 row should likely be flagged as cancelled."
+  },
+  {
+   "name": "10th International Conference on Dynamics in Logistics",
+   "reason": "not_held_2027",
+   "next_edition": "2028 (expected, dates not announced)",
+   "notes": "Biennial (2024, 2026), so the 11th edition is expected in 2028; no dates published. Next edition inferred from biennial rhythm, not stated."
+  },
+  {
+   "name": "Vienna Interior Days",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 date found. messen.de says 'no current dates' and every 12 months; tradefairdates predicts Feb 2028 (biennial) and one listing claims 25-28 Feb 2027 at Arena Nova (unverified). Official domain did not resolve (ENOTFOUND) on fetch - website may have moved."
+  },
+  {
+   "name": "Forum Automobillogistik",
+   "reason": "needs_review",
+   "notes": "Dates and city from logistik-heute.de listing (third-party); specific venue not named; organiser page not verified."
+  },
+  {
+   "name": "RailTech Europe",
+   "reason": "needs_review",
+   "notes": "Date conflict: Raillynews (Dec 2026) says 2-4 Mar 2027; Railmarket, Showsbee, Globy list 3-4 Mar. Official site returned 403. Used 2-4 Mar; verify."
+  },
+  {
+   "name": "Light + Building",
+   "reason": "not_held_2027",
+   "next_edition": "2028-03-05",
+   "notes": "Official site lists next edition as 5-10 March 2028; no mention of a 2027 autumn edition."
+  },
+  {
+   "name": "Tavola",
+   "reason": "not_held_2027",
+   "next_edition": "2028-03-12",
+   "notes": "Biennial; next edition listed as 12-14 March 2028 at Kortrijk Xpo (Showsbee, Expobeds, uitholland.eu). No official 2028 page found."
+  },
+  {
+   "name": "Green Marine Transport",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Only a single aggregator (netzerocompare.com) lists 17-18 March 2027 in Rotterdam, organiser FORTES Media Group; no official page found. Old website greenmarinesummit.com does not resolve. 2026 edition was Amsterdam. Treat as unverified."
+  },
+  {
+   "name": "Tech.AD Europe",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Aggregators (cantonfair, vendelux, luminik) list 15-16 March 2027 at Titanic Chaussee Berlin, but the organiser listing still shows 'Coming soon' and no organiser page was found. tech-ad.eu no longer resolves; organiser site reportedly autonomous-driving-berlin.com (not verified)."
+  },
+  {
+   "name": "Holz-Handwerk",
+   "reason": "not_held_2027",
+   "next_edition": "2028-03-28",
+   "notes": "Biennial; next edition 28-31 March 2028 (messen.de, official site refers to 2028 exhibitor info). Official site not re-fetched (rate-limited)."
+  },
+  {
+   "name": "Divinum",
+   "reason": "needs_review",
+   "notes": "Dates/venue from Switzerland Tourism event listing (secondary source); one version shows only 17-18 March. Official site not re-verified (rate-limited). Edition number not verified (2026 was 8th per input)."
+  },
+  {
+   "name": "VeggieWorld",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "InStaff and Tradefest list 20-21 March 2027 at Areal Böhler, but messen.de marks it as estimated and no organiser confirmation found (organiser Wellfairs). Treat as unconfirmed."
+  },
+  {
+   "name": "analytica",
+   "reason": "not_held_2027",
+   "next_edition": "2028-04-25",
+   "notes": "Biennial; official site lists next Munich edition 25-28 April 2028 (conference 25-27 April at ICM). Only analytica Vietnam and USA in 2027."
+  },
+  {
+   "name": "agra",
+   "reason": "not_held_2027",
+   "next_edition": "2028-04-20",
+   "notes": "Biennial in even years since 2024; 2028 listed as 20-23 April 2028 by secondary portals, not yet officially confirmed (messen.de: estimated April 2028)."
+  },
+  {
+   "name": "MODEX 2026",
+   "reason": "not_held_2027",
+   "next_edition": "2028-04-03",
+   "notes": "Biennial; MHI announced MODEX 2028 for Atlanta (3-5 April 2028, Georgia World Congress Center) plus a Las Vegas show. MHI's 2027 show is ProMat (19-21 April 2027, Chicago), not MODEX. Name drops year suffix as the 2026 row was MODEX 2026."
+  },
+  {
+   "name": "Wire",
+   "reason": "not_held_2027",
+   "next_edition": "2028-04-03",
+   "notes": "Biennial. Organiser site states next edition 3-7 April 2028."
+  },
+  {
+   "name": "Tube",
+   "reason": "not_held_2027",
+   "next_edition": "2028-04-03",
+   "notes": "Biennial, co-located with wire. 2028 edition 3-7 April 2028 per wire organiser site and listings."
+  },
+  {
+   "name": "LogiNext Germany 2026",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Official site: date for 2027 'will be announced shortly'. 2026 edition was moved to 2-3 Sept 2026. Venue 2027 unconfirmed (location is 2026 venue)."
+  },
+  {
+   "name": "SCM-Infotag Stuttgart",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "ifm SCM-Infotage page (redirects to gib.world) lists no 2027 dates. Registration URL is the 2026 guestoo link."
+  },
+  {
+   "name": "CeMAT",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Official Hannover Messe 2027 page (5-8 Apr 2027) lists no CeMAT; only aggregator Blueprint Exhibits claims 20-24 Apr 2027, likely extrapolated. Unsure whether CeMAT Hannover still exists."
+  },
+  {
+   "name": "GREENTECH FESTIVAL",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Official site lists only international GTFN editions for 2027 (Manila, Jakarta, Bangkok, etc.), no Berlin 2027. Berlin editions listed through 2025; a berlin.de page says the trade fair no longer takes place. Unsure about Berlin future."
+  },
+  {
+   "name": "EuroCucina",
+   "reason": "not_held_2027",
+   "next_edition": "April 2028",
+   "notes": "Official 2027 exhibitions list (13-18 Apr 2027) shows Euroluce, Workplace 3.0, S.Project but not EuroCucina. 2028 dates not found."
+  },
+  {
+   "name": "Handelslogistik Kongress",
+   "reason": "needs_review",
+   "notes": "Dates from logistik-heute.de listing (third-party), organiser site not reachable; venue moved from Bonn to Cologne. messen.de only had an estimated April 2027 Bonn. Moderately uncertain."
+  },
+  {
+   "name": "interzum",
+   "reason": "needs_review",
+   "notes": "UNSURE: 2026 row was labelled 'Frankfurt'; the flagship interzum is in Cologne 11-14 May 2027 (venue Koelnmesse inferred from listings). Could be a different 2026 event, review mapping."
+  },
+  {
+   "name": "AWT-Seminar Erfurt",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Organiser site shows only 2026 (21-22 Apr, Messe Erfurt). messen.de estimates April 2027, unconfirmed."
+  },
+  {
+   "name": "Auto China",
+   "reason": "not_held_2027",
+   "next_edition": "2028 (dates not confirmed)",
+   "notes": "Biennial. Reports (CnEVPost) of a smaller themed Beijing exhibition in March 2027 (unconfirmed 27 Mar-5 Apr) and Auto Shanghai 23 Apr-2 May 2027. Unsure whether Beijing goes annual."
+  },
+  {
+   "name": "Chem Logistics & SCM Summit 2026",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 dates found. Input URL chem-logistics-scm-summit.com no longer resolves (DNS error); organiser we.CONECT lists the series on ti.to/weconect (ChemLogistics & SCM Summit 2025/2026). Website needs manual check."
+  },
+  {
+   "name": "World Retail Congress",
+   "reason": "needs_review",
+   "notes": "Official site states 10-12 May 2027 in Milan; venue given only as Marriott hotel (exact property not confirmed). Location changed from Berlin."
+  },
+  {
+   "name": "ITF Summit",
+   "reason": "needs_review",
+   "notes": "Official ITF events page lists 12-14 May 2027, Leipzig. Specific venue not seen in sources (likely Congress Center Leipzig, unverified)."
+  },
+  {
+   "name": "Interpack",
+   "reason": "not_held_2027",
+   "next_edition": "2029-06-10",
+   "notes": "Triennial. Messe Duesseldorf announced the next interpack for 10-15 June 2029 (new June slot). messen.de lists May 2029 as an estimate only."
+  },
+  {
+   "name": "Genuss Festival Vienna",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 date found. 2026 edition ran 8-10 May (BMLUK press release). Official site possibly festival.genussregionen.at; input URL not verified."
+  },
+  {
+   "name": "Pharmacogenomics & Clinical Trials Summit",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 listing found; website_url failed to load (TLS error) and could not be verified. Unrelated Berlin events found (EP PerMed 27-29 Apr 2027, World Pharma Tech Summit 8-9 Apr 2027) are not this event."
+  },
+  {
+   "name": "Tomorrow's Warehouse Event (Coventry)",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "2026 edition was 14 May 2026. No 2027 date found."
+  },
+  {
+   "name": "VieVinum",
+   "reason": "not_held_2027",
+   "next_edition": "2028-05-13",
+   "notes": "Biennial. Next edition 13-15 May 2028 per Meininger retrospective; messen.de also lists it as estimate."
+  },
+  {
+   "name": "Gartner Supply Chain Symposium/Xpo",
+   "reason": "needs_review",
+   "notes": "LOW CONFIDENCE: Gartner page (403 to fetch) is titled 2027 and venue CCIB, but dates 24-26 May 2027 come from third-party listings (Showsbee, Softeon, Canton Fair). Verify on gartner.com."
+  },
+  {
+   "name": "ICLESC",
+   "reason": "needs_review",
+   "notes": "LOW CONFIDENCE: Aggregator-only (conferenceindex.org, WASET-style series). Same series also listed for Tokyo 7-8 Jan 2027 and Miami 12-13 Feb 2027. No official organiser site; no specific venue."
+  },
+  {
+   "name": "Reuse Economy Expo 2026",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Only a single user-submitted listing (Net Zero Compare) gives 26-27 May 2027 at Paris Expo Porte de Versailles; not confirmed by organiser, so left not_announced. 2026 was 19-20 May at Porte de Versailles."
+  },
+  {
+   "name": "FESPA Global Print Expo",
+   "reason": "needs_review",
+   "notes": "FESPA media advisory (May 2026) confirms Munich 6-9 April 2027. Location changed from Barcelona (2026) to Munich."
+  },
+  {
+   "name": "CSC Live Conference",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Organiser has a \"CSC Live 2027\" page but no dates were visible in search snippets and fetch was rate-limited. Likely co-located with TOC Europe (25-27 May 2027) but not confirmed, so not extrapolated."
+  },
+  {
+   "name": "European AI and Software-Defined Vehicle Summit",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Only a bare Clocate listing for 2027 without dates or venue. 2026 was 19-20 May in Stuttgart. Organiser site ecv-events.com not reachable (fetch rate-limited)."
+  },
+  {
+   "name": "Swiss Corporate Fashion",
+   "reason": "not_held_2027",
+   "next_edition": "2028-05-17",
+   "notes": "Biennial. Next edition expected 17-18 May 2028 (Cantonfair, unconfirmed); messen.de says May 2028."
+  },
+  {
+   "name": "IFAT",
+   "reason": "not_held_2027",
+   "next_edition": "2028-05-29",
+   "notes": "Biennial. 2026 edition 4-7 May. Next IFAT 29 May - 1 June 2028 per messen.de and exhibitors; ifat.de says date to be announced."
+  },
+  {
+   "name": "ReTech Days Europe 2026",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 dates found; only the 2026 edition listed. Website not verified."
+  },
+  {
+   "name": "E-Commerce Afterwork Meetup Hamburg",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "e-com-meetup.de/termine returned 404 and no 2027 dates found in search. Website URL left as in 2026 row, unverified."
+  },
+  {
+   "name": "DELIVER Europe",
+   "reason": "needs_review",
+   "notes": "Organiser site lists 2+3 June 2027 at Taets Event Park. Site moved from delivereurope.com to deliver.events/europe (not verified that old domain redirects)."
+  },
+  {
+   "name": "Supply Chain Innovation Summit",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Official site fetch failed (SSL error) and searches found no 2027 listing; only an undated 2026 aggregator entry."
+  },
+  {
+   "name": "Xylexpo",
+   "reason": "not_held_2027",
+   "next_edition": "May 2028",
+   "notes": "Organiser page says next Milan edition is May 2028 (partnered with interzum guangzhou in March 2027 in China). Exact 2028 dates not yet published."
+  },
+  {
+   "name": "Plast",
+   "reason": "not_held_2027",
+   "next_edition": "2029-05-15",
+   "notes": "Plast 2026 was the 20th edition. Next edition 15-18 May 2029 per Interempresas report, not verified on plastonline.org."
+  },
+  {
+   "name": "e-Commerce Day",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Organiser site says 2026 edition is over and announces 'next year' without date or venue. Aggregators only estimate June 2027."
+  },
+  {
+   "name": "DLG Feldtage",
+   "reason": "not_held_2027",
+   "next_edition": "2028-06-20",
+   "notes": "Biennial. Official site reportedly gives 20-22 June 2028 in Hofgeismar near Kassel (messen.de says Bernburg, estimated); based on search snippet, official site fetch rate-limited."
+  },
+  {
+   "name": "Free From & Specialty Food Expo",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Official site shows only the 14th edition (16-17 June 2026, Vienna); no 2027 dates published."
+  },
+  {
+   "name": "Car.HMI Europe",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Domain carhmieurope.com no longer resolves (ENOTFOUND); no 2027 information found. Possibly discontinued, not proven."
+  },
+  {
+   "name": "K5 Future Retail Conference",
+   "reason": "needs_review",
+   "notes": "Dates confirmed on k5.de; visitor figure from listing site (onlinemarktplatz.de)."
+  },
+  {
+   "name": "24. Rostocker Logistik Forum 2026",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 date found; ro-lf.de could not be fetched (certificate error) and search budget ran out. 2027 would be the 25th edition if held."
+  },
+  {
+   "name": "Reuters Events Automotive Europe",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "A 2027 edition is mentioned in an Electrive listing but without date or venue; organiser page returned 403. 2025 was Stuttgart, 2026 Frankfurt, so venue changes yearly."
+  },
+  {
+   "name": "ECommerce Aperitivo Hamburg (July)",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 dates published on minubo events page."
+  },
+  {
+   "name": "European Forum Alpbach",
+   "reason": "needs_review",
+   "notes": "Dates 23 Aug - 3 Sep 2027 per official site as quoted in search; the full forum spans two weeks (input row had a single day). Edition number differs between sources (81st-83rd). Direct page fetch was rate-limited."
+  },
+  {
+   "name": "Sommerfest Hamburg Logistik",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 Sommerfest announcement found on hamburg-logistik.net; usually announced a few months ahead. Input website_url lacked https."
+  },
+  {
+   "name": "E-Commerce Afterwork Meetup Hamburg",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 dates found in search; site could not be verified."
+  },
+  {
+   "name": "Zukunftskongress Logistik",
+   "reason": "needs_review",
+   "notes": "Save-the-date from a single source (logistik-heute.de); not confirmed on organiser site. Venue not stated (2026: Dortmund Congress Center)."
+  },
+  {
+   "name": "Automechanika Frankfurt",
+   "reason": "not_held_2027",
+   "next_edition": "2028-09-05",
+   "notes": "Biennial; next Frankfurt edition 5-9 Sep 2028 per Messe Frankfurt."
+  },
+  {
+   "name": "IAA TRANSPORTATION 2026",
+   "reason": "not_held_2027",
+   "next_edition": "2028-09-19",
+   "notes": "Duplicate of IAA TRANSPORTATION row. Next edition 19-24 Sep 2028 at Hannover fairgrounds."
+  },
+  {
+   "name": "AMB",
+   "reason": "not_held_2027",
+   "next_edition": "September 2028",
+   "notes": "Biennial; exact 2028 dates not yet published (listing says September 2028)."
+  },
+  {
+   "name": "IAA TRANSPORTATION",
+   "reason": "not_held_2027",
+   "next_edition": "2028-09-19",
+   "notes": "Next edition 19-24 Sep 2028 (press day 18 Sep) per official site as quoted in search."
+  },
+  {
+   "name": "ECR iN MOTiON",
+   "reason": "needs_review",
+   "notes": "Dates only from third-party directories (cantonfair.net, exposale.net), not confirmed by GS1 Germany. Input website_url is the Austrian ECR site; the German organiser is GS1 Germany (events.gs1-germany.de), not verified."
+  },
+  {
+   "name": "InnoTrans",
+   "reason": "not_held_2027",
+   "next_edition": "2028-09-19",
+   "notes": "Next edition 19-22 Sep 2028 per third-party listings; official page not seen."
+  },
+  {
+   "name": "EMO Hannover",
+   "reason": "not_held_2027",
+   "next_edition": "2029",
+   "notes": "VDW decided Nov 2025: EMO 2027 in Milan (4-8/9 Oct 2027, Fiera Milano), Hannover again in 2029, Milan 2031. Some aggregators still list Hannover 2027 and are outdated. The 2026 date in the input row looks questionable."
+  },
+  {
+   "name": "Hamburg International Conference of Logistics",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "HICL ran 2024 (17th) and 2026 (18th), so a 2028 edition is likely, but no 2027 date or announcement found."
+  },
+  {
+   "name": "Tomorrow's Warehouse Event (Manchester)",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 edition found; site fetch was rate-limited and a venue search returned nothing relevant."
+  },
+  {
+   "name": "Motek",
+   "reason": "not_held_2027",
+   "next_edition": "2028",
+   "notes": "UNSURE: a trade-press article says Motek/Bondexpo moves to a two-year cycle from 2026 (3 days), implying 2028; exact 2028 dates not found and the clocate listing says Oct 2027. Verify on motek-messe.de."
+  },
+  {
+   "name": "ECommerce Aperitivo Hamburg (October)",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "minubo events page lists no 2027 date. Searched, nothing found."
+  },
+  {
+   "name": "Platformers Days",
+   "reason": "not_held_2027",
+   "next_edition": "2028-10-12",
+   "notes": "Official site lists next edition as 12-13 October 2028; no 2027 edition. Start/end null."
+  },
+  {
+   "name": "eTail Connect Germany",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Official site returned 403. Third-party listing (showsbee) shows 6-7 October 2027 Berlin but unverified and venue unconfirmed; not accepted. Do not confuse with eTail Germany (14-15 April 2027, Berlin)."
+  },
+  {
+   "name": "SIAL Paris",
+   "reason": "not_held_2027",
+   "next_edition": "2028-10-22",
+   "notes": "Biennial. Aggregators list 22-26 October 2028 (possibly Villepinte plus Le Bourget); official site returned 403 so unverified."
+  },
+  {
+   "name": "EuroBlech",
+   "reason": "not_held_2027",
+   "next_edition": "2028-10-24",
+   "notes": "Official site: 29th edition 24-27 October 2028."
+  },
+  {
+   "name": "GlobalData Automotive Europe Conference",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "No 2027 edition found. Input row listed 'Germany' only; 2026 listing indicated 14-15 Oct 2026 NH München Ost."
+  },
+  {
+   "name": "Paris Motor Show",
+   "reason": "not_held_2027",
+   "next_edition": "October 2028",
+   "notes": "Biennial; 2028 dates not yet published. Input date 2026-10-20 differs from official 12-18 Oct 2026. Name kept as 'Paris Motor Show' in practice."
+  },
+  {
+   "name": "Weinfestival Basel",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Annual, usually late October; 2027 dates not published (messen.de: October 2027 expected). Input URL weinfestival.ch is wrong (Nauer Weine); replaced with weinfestival-basel.ch."
+  },
+  {
+   "name": "ORGATEC",
+   "reason": "not_held_2027",
+   "next_edition": "2028-10-10",
+   "notes": "Official site: next ORGATEC 10-13 October 2028 (75th anniversary). 2026 had 40,000+ trade visitors."
+  },
+  {
+   "name": "LogiNext",
+   "reason": "duplicate_in_results"
+  },
+  {
+   "name": "Europäische Taximesse",
+   "reason": "not_held_2027",
+   "next_edition": "2028",
+   "notes": "Biennial (messen.de: every 24 months; 2022, 2024, 2026). Next dates not published; 2028 inferred from cycle."
+  },
+  {
+   "name": "Swiss Interior Expo",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Organiser press release (10 July 2026): the planned November 2026 edition was postponed to rework the format; site says 'Termin folgt'. No new date."
+  },
+  {
+   "name": "EuroTier 2026",
+   "reason": "not_held_2027",
+   "next_edition": "2028-11-14",
+   "notes": "Biennial. Official: 14-17 November 2028. Input website 'https://Loading...' fixed."
+  },
+  {
+   "name": "EIMA International",
+   "reason": "not_held_2027",
+   "next_edition": "November 2028",
+   "notes": "Biennial; 2028 dates not yet published (aggregators list TBD)."
+  },
+  {
+   "name": "EuroTier",
+   "reason": "not_held_2027",
+   "next_edition": "2028-11-14",
+   "notes": "Biennial. Official site and hannover.de state 14-17 Nov 2028 (one aggregator says 7-10 Nov, ignored)."
+  },
+  {
+   "name": "Digital Revolution in Connected Cars",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "2026 edition 10-11 Nov 2026 Munich; no 2027 edition found. World BI site fetch was rate-limited."
+  },
+  {
+   "name": "Supply Chain & Logistics Transformation Summit Munich",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "key-notion.com returned 403 and search budget ran out; no 2027 dates verified."
+  },
+  {
+   "name": "electronica",
+   "reason": "not_held_2027",
+   "next_edition": "2028-11-14",
+   "notes": "Biennial; official site states electronica 2028 on 14-17 Nov 2028."
+  },
+  {
+   "name": "Handelskongress Deutschland",
+   "reason": "needs_review",
+   "notes": "Site moved from handelskongress.de to handelskongress.org. Ticket sales start early 2027."
+  },
+  {
+   "name": "Slush",
+   "reason": "needs_review",
+   "notes": "Site states 1-2 December 2027 in Helsinki; venue not named on page (previously Messukeskus). Not verified further."
+  },
+  {
+   "name": "Digital Health Conference Berlin",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Site digitalhealthconference.de did not resolve. 2026 edition appears to have been 24 Nov 2026 (Kosmos, Berlin), not 20 Nov. No 2027 date found. DMEA moves to Munich in 2027; Smart Health Europe (Messe Berlin) is a different event."
+  },
+  {
+   "name": "PPM Summit Frankfurt",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Why Summits lists 2027 PPM summits in Basel (27-28 Jan) and San Francisco, but no Frankfurt edition found. ppmsummit.com fetch was rate-limited."
+  },
+  {
+   "name": "Bauma",
+   "reason": "not_held_2027",
+   "next_edition": "2028-04-03",
+   "notes": "Official site: next Munich bauma 3-9 April 2028. Only bauma NETWORK events abroad in 2027 (Riyadh, Sao Paulo)."
+  },
+  {
+   "name": "TransporterTage Berlin",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "Site shows only 26-29 Nov 2026. Visitberlin says several Messe Berlin fairs merged into 'THE MOBILITY TRADE FAIR'; 2027 standalone status unclear."
+  },
+  {
+   "name": "E-Commerce Afterwork Meetup Hamburg",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "e-com-meetup.de/termine/ returned 404 and no 2027 listing found; December edition not announced."
+  },
+  {
+   "name": "4th ConnectChains Conference",
+   "reason": "not_announced",
+   "next_edition": null,
+   "notes": "2026 page mentions no 2027 conference date/venue. Input country 'Österreich' normalised to Austria."
+  }
+ ]
+}

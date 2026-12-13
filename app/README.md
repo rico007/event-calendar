@@ -34,3 +34,32 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Event data notes
+
+Events live in the Supabase table `events`. Some legacy columns hold other data: `focus_area` is the logo URL, `target_group` holds comma-separated tags, `characteristic` holds aliases.
+
+### Logistics focus (`events.focus`)
+
+Each event has a `focus` level, shown as a badge on event cards and filterable under "Logistics focus" on `/events`:
+
+| Value | Label | Meaning |
+|---|---|---|
+| `core` | Core logistics | Logistics, supply chain, transport, warehouse automation, fulfilment or logistics real estate is the topic |
+| `adjacent` | Adjacent | Neighbouring field: packaging, general automation, procurement, e-commerce, commercial vehicles, rail technology |
+| `customer` | Customer industry | A fair for another industry (food, agriculture, automotive, fashion ...) where logistics providers meet customers |
+
+The column allows only these three values or null. Null events are hidden when a focus filter is active. Labels and badge colours are defined in `FOCUS_LEVELS` in `src/lib/types.ts`. The initial classification (2026-12-13) is in `data/focus/event_focus_review.csv`. New events need a `focus` value set when they are inserted.
+
+### Year and past/upcoming events
+
+The site title, header and submission form are set to the current calendar year (2027 since December 2026); update `CALENDAR_YEAR` in `src/lib/api.ts` (drives the home page figures), `src/app/layout.tsx`, `src/components/layout/Header.tsx` and the date limits in `EventSubmissionForm.tsx` at the next year change. Whether an event is past or upcoming is computed from its `end_date` in `src/lib/api.ts`; the stored `timing` column is not relied on.
+
+## Deploying
+
+The Vercel project has no environment variables; the Supabase URL and anon key come from `.env.local` at build time. Deploy with a local prebuilt build:
+
+```bash
+vercel build --prod
+vercel deploy --prebuilt --prod
+```

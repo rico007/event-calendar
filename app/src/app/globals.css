@@ -3,6 +3,10 @@
 
 @import "tailwindcss";
 
+/* Tie Tailwind's dark: variant to the site's theme toggle (.dark on <html>),
+   not to the operating system's colour scheme. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Design System Variables */
 :root {
   /* Colors - Light Mode */

@@ -207,7 +207,7 @@ export function EventSubmissionForm({ onClose }: EventSubmissionFormProps) {
                   value={formData.event_name}
                   onChange={handleChange}
                   required
-                  placeholder="e.g., LogiMAT 2026"
+                  placeholder="e.g., LogiMAT 2027"
                   className="w-full px-4 py-2 bg-background border border-border rounded-lg text-text-primary placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
                 />
               </div>
@@ -224,8 +224,8 @@ export function EventSubmissionForm({ onClose }: EventSubmissionFormProps) {
                     value={formData.start_date}
                     onChange={handleChange}
                     required
-                    min="2026-01-01"
-                    max="2026-12-31"
+                    min="2026-12-01"
+                    max="2028-12-31"
                     className="w-full px-4 py-2 bg-background border border-border rounded-lg text-text-primary focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
                   />
                 </div>
@@ -238,8 +238,8 @@ export function EventSubmissionForm({ onClose }: EventSubmissionFormProps) {
                     name="end_date"
                     value={formData.end_date}
                     onChange={handleChange}
-                    min={formData.start_date || '2026-01-01'}
-                    max="2026-12-31"
+                    min={formData.start_date || '2026-12-01'}
+                    max="2028-12-31"
                     className="w-full px-4 py-2 bg-background border border-border rounded-lg text-text-primary focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
                   />
                 </div>

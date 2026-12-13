@@ -57,7 +57,7 @@ export function Header() {
           >
             <Calendar className="w-6 h-6 text-primary" />
             <span className="font-heading font-semibold text-lg hidden sm:block">
-              Logistics Events 2026
+              Logistics Events 2027
             </span>
           </Link>
 

@@ -4,6 +4,7 @@ import { Calendar, MapPin, ExternalLink } from 'lucide-react';
 import Image from 'next/image';
 import { cn, formatDateRange, truncate } from '@/lib/utils';
 import { Event, getCategoryColor } from '@/lib/types';
+import { FocusBadge } from './FocusBadge';
 
 interface EventCardProps {
   event: Event;
@@ -84,6 +85,7 @@ export function EventCard({ event, onSelect, isSelected }: EventCardProps) {
 
           {/* Tags */}
           <div className="flex flex-wrap gap-1.5 mb-3">
+            <FocusBadge focus={event.focus} />
             {tags.slice(0, 3).map((tag) => (
               <span
                 key={tag}

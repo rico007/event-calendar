@@ -1,0 +1,542 @@
+[
+ {
+  "source_id": "980f372e-b6da-4d4c-86f9-9a2fc560b387",
+  "name": "Heimtextil",
+  "start_date": "2027-01-12",
+  "end_date": "2027-01-15",
+  "location": "Messe Frankfurt, Frankfurt",
+  "website_url": "https://heimtextil.messefrankfurt.com/",
+  "source_url": "https://heimtextil.messefrankfurt.com/frankfurt/en.html",
+  "notes": "Dates confirmed on official site and by US Commercial Service/messen.de; visitor figure not found."
+ },
+ {
+  "source_id": "d4305031-77fd-4aca-bf2a-36ad3f58c6d8",
+  "name": "Future Forum on Rural Development",
+  "start_date": "2027-01-20",
+  "end_date": "2027-01-21",
+  "location": "Berlin",
+  "website_url": "https://www.bmel.de/",
+  "source_url": "https://www.global-agriculture.com/agriculture-industry/grune-woche-2027-to-bring-global-agriculture-leaders-to-berlin-for-policy-and-innovation-dialogue/",
+  "notes": "Dates from a secondary article (global-agriculture.com) and ruralpact.rural-vision.europa.eu; official ministry page not found. Venue not confirmed (2025 edition was at CityCube Berlin). Ministry now named BMLEH."
+ },
+ {
+  "source_id": "301b79f5-e4bc-40cf-b7bd-77ec30b252ad",
+  "name": "Berlin Fashion Week",
+  "start_date": "2027-01-29",
+  "end_date": "2027-02-01",
+  "location": "Berlin",
+  "website_url": "https://fashionweek.berlin/",
+  "source_url": "https://fashionweek.berlin/",
+  "notes": "Site calls the AW27 calendar preliminary; venue not named. Dates also in organiser release and berlin.de listing."
+ },
+ {
+  "source_id": "b2ea27c8-e198-4ec9-a095-2726385e278c",
+  "name": "LINK: The Retail Supply Chain Conference",
+  "start_date": "2027-02-21",
+  "end_date": "2027-02-24",
+  "location": "Gaylord Palms Resort & Convention Center, Orlando",
+  "website_url": "https://www.rila.org/retail-supply-chain-conference",
+  "source_url": "https://www.rila.org/retail-supply-chain-conference",
+  "notes": "Dates from official RILA page. Venue (Gaylord Palms, Kissimmee/Orlando) from search snippet citing RILA sponsor terms, not verified on page. Event now branded LINK."
+ },
+ {
+  "source_id": "7e86a3d4-6f02-48d8-969c-a66dc6a1023a",
+  "name": "ISM Manufacturing",
+  "start_date": "2027-01-31",
+  "end_date": "2027-02-03",
+  "location": "Koelnmesse, Cologne",
+  "website_url": "https://www.ism-cologne.de/die-messe/ism-manufacturing/",
+  "source_url": "https://www.ism-cologne.com/",
+  "notes": "Renamed from ProSweets Cologne from 2027; prosweets.com 301-redirects to ism-cologne.de. Visitor figure is the expected total for all ISM fairs."
+ },
+ {
+  "source_id": "96e81b80-7424-4a81-9b1e-d87c72f76329",
+  "name": "The Delivery Conference 2027",
+  "start_date": "2027-02-09",
+  "end_date": "2027-02-10",
+  "location": "Royal Lancaster Hotel, London",
+  "website_url": "http://www.thedeliveryconference.com/",
+  "source_url": "http://www.thedeliveryconference.com/",
+  "notes": "Official site states 9-10 Feb 2027 (some third-party listings say 2-3 Feb; ignored). Site redirects to www.thedeliveryconference.com."
+ },
+ {
+  "source_id": "d7840682-664e-449c-a2b4-1de78d7be76d",
+  "name": "BME/VDV Forum Schienengüterverkehr",
+  "start_date": "2027-01-27",
+  "end_date": "2027-01-28",
+  "location": "Berlin",
+  "website_url": "https://www.bme.de/",
+  "source_url": "https://www.verkehrsrundschau.de/events/20-bme-vdv-forum-schienengueterverkehr-3917201",
+  "notes": "Dates confirmed on bme.de and verkehrsrundschau.de listing; specific venue not published."
+ },
+ {
+  "source_id": "9c24a151-a334-42b5-ac96-a99c4b73d342",
+  "name": "FRUIT LOGISTICA",
+  "start_date": "2027-02-03",
+  "end_date": "2027-02-05",
+  "location": "Messe Berlin, Berlin",
+  "website_url": "https://www.fruitlogistica.com/",
+  "source_url": "https://www.fruitlogistica.com/en/",
+  "notes": "Dates confirmed on official site. 2025 press release gives conflicting visitor figures (91,000 vs 67,000), so left blank."
+ },
+ {
+  "source_id": "cdea1810-c266-440f-8ad9-c82ef17aec76",
+  "name": "GLUG Aarau",
+  "start_date": "2027-02-11",
+  "end_date": "2027-02-12",
+  "location": "Alte Reithalle Aarau, Aarau",
+  "website_url": "https://www.glug.swiss/",
+  "source_url": "https://www.messen.de/de/22254/aarau/glug/info",
+  "notes": "Dates from messen.de listing (secondary); glug.swiss page content could not be read. Figures (about 110 exhibitors, 780 visitors) may be from the last event or averages."
+ },
+ {
+  "source_id": "06e0ead2-7ed9-4aa5-9f31-f852fea211da",
+  "name": "BIOFACH",
+  "start_date": "2027-02-16",
+  "end_date": "2027-02-19",
+  "location": "Messezentrum Nuremberg, Nuremberg",
+  "website_url": "https://www.biofach.de/",
+  "source_url": "https://www.biofach.de/",
+  "notes": "A third-party source (AHK) mentions BIOFACH profile being complemented with new future topics from 2027; details not verified."
+ },
+ {
+  "source_id": "1b8561c4-700a-4977-acb6-b808a1a80d37",
+  "name": "World Procurement Summit",
+  "start_date": "2027-03-04",
+  "end_date": "2027-03-05",
+  "location": "Eurostars Berlin Hotel, Berlin",
+  "website_url": "https://www.luxatiainternational.com/product/7th-world-procurement-summit",
+  "source_url": "https://www.luxatiainternational.com/product/7th-world-procurement-summit",
+  "notes": "Dates and venue from third-party listings (Vendelux, Net Zero Compare) citing the 7th edition; organiser page returned 404 on fetch. Organiser appears to have dropped 'Digital' from the name (7th World Procurement Summit); old domain worlddigitalprocurementsummit.com not re-verified. Venue changed from Hotel Riu Plaza Berlin."
+ },
+ {
+  "source_id": "1f1f15bb-c9e4-4298-b0c9-17a1285d39bc",
+  "name": "Berlin Fashion Film Festival",
+  "start_date": "2027-02-04",
+  "end_date": "2027-02-04",
+  "location": "Delphi Filmpalast, Berlin",
+  "website_url": "https://www.berlinfashionfilmfestival.net/",
+  "source_url": "https://www.berlinfashionfilmfestival.net/",
+  "notes": "Site lists next event as the 'Febuary Reveal' on 4 Feb 2027 at Delphi Filmpalast; full programme TBA, so this may be only part of the festival. Submissions close 28 Dec 2026."
+ },
+ {
+  "source_id": "66ea405f-6037-4923-b683-255605616f86",
+  "name": "EuroCIS",
+  "start_date": "2027-02-16",
+  "end_date": "2027-02-18",
+  "location": "Messe Düsseldorf, Düsseldorf",
+  "website_url": "https://www.eurocis.com/",
+  "source_url": "https://www.eurocis.com/",
+  "notes": "Official site confirms 16-18 Feb 2027; halls 1, 4, 5 per third-party listing. Visitors from 97 countries (edition not specified)."
+ },
+ {
+  "source_id": "9d1400f5-93f7-4367-ace6-7cf43c5117be",
+  "name": "didacta",
+  "start_date": "2027-02-23",
+  "end_date": "2027-02-27",
+  "location": "Hannover Exhibition Center, Hannover",
+  "website_url": "https://www.didacta-cologne.com/",
+  "source_url": "https://www.messe.de/en/newsroom/press-releases/deutsche-messe-ag/press-release_7680",
+  "notes": "Alternates between Stuttgart and Hannover (2027 Hannover; next Stuttgart 2029 per messen.de). Input website_url didacta-cologne.com looks outdated; organiser site not re-verified, check didacta-verband.de."
+ },
+ {
+  "source_id": "45d71432-dc05-410e-b60a-b840b52baccd",
+  "name": "Forum Automobillogistik",
+  "start_date": "2027-03-03",
+  "end_date": "2027-03-04",
+  "location": "Bonn",
+  "website_url": "https://www.bvl.de/",
+  "source_url": "https://logistik-heute.de/termine/forum-automobillogistik-2027-bonn-1742.html",
+  "notes": "Dates and city from logistik-heute.de listing (third-party); specific venue not named; organiser page not verified."
+ },
+ {
+  "source_id": "f785fbc9-f2d8-48f4-8f3c-d7f609fc5781",
+  "name": "RailTech Europe",
+  "start_date": "2027-03-02",
+  "end_date": "2027-03-04",
+  "location": "Jaarbeurs Utrecht, Utrecht",
+  "website_url": "https://www.railtech-europe.com/",
+  "source_url": "https://raillynews.com/2026/12/railtech-europe-2027-registration-now-open/",
+  "notes": "Date conflict: Raillynews (Dec 2026) says 2-4 Mar 2027; Railmarket, Showsbee, Globy list 3-4 Mar. Official site returned 403. Used 2-4 Mar; verify."
+ },
+ {
+  "source_id": "035d7d28-2b68-4742-b67a-c01a76319f00",
+  "name": "StocExpo Europe",
+  "start_date": "2027-03-09",
+  "end_date": "2027-03-10",
+  "location": "Rotterdam Ahoy, Rotterdam",
+  "website_url": "https://www.stocexpo.com/",
+  "source_url": "https://www.stocexpo.com/",
+  "notes": "Official FAQ: 9-10 Mar 2027 at Rotterdam Ahoy. Page also shows a conflicting NEC Birmingham event 4-5 Nov 2026 (separate). Attendance figures on site inconsistent (1,000 vs 3,500+)."
+ },
+ {
+  "source_id": "caaabe7b-9bdc-406e-a379-58a8f059b760",
+  "name": "Wohnen & Interieur",
+  "start_date": "2027-03-10",
+  "end_date": "2027-03-14",
+  "location": "VIECON Messe Wien, Halls A and B, Vienna",
+  "website_url": "https://www.messe.at/",
+  "source_url": "https://www.news.at/corporate/wohnen-interieur-und-bauen-exterieur-2027-erstmals-gemeinsam-in-wien",
+  "notes": "Dates/venue from organiser press release on news.at, confirmed by messen.de. Venue renamed VIECON Messe Wien (formerly Reed Messe Wien). website_url not re-verified (fetch rate-limited); old messecongress.at redirects to vieconcenter.at. Organiser: Austrian Exhibition Experts."
+ },
+ {
+  "source_id": "d51db9a3-c3f7-42a1-a534-1154f9ea63e6",
+  "name": "Circular Valley Convention",
+  "start_date": "2027-05-04",
+  "end_date": "2027-05-05",
+  "location": "Areal Böhler, Düsseldorf",
+  "website_url": "https://cvc-duesseldorf.com/",
+  "source_url": "https://cvc-duesseldorf.com/",
+  "notes": "Official site states 4-5 May 2027 at Areal Böhler. Moved from March to May. Some listings give Meerbusch address for the same site."
+ },
+ {
+  "source_id": "548f8dfd-c927-46e3-bd36-3453dc48d012",
+  "name": "ProWein",
+  "start_date": "2027-03-07",
+  "end_date": "2027-03-09",
+  "location": "Messe Düsseldorf, Düsseldorf",
+  "website_url": "https://www.prowein.com/",
+  "source_url": "https://www.prowein.com/en/Media_News/Press/Press_Releases/ProWein_2027_%E2%80%9CThe_Industry_Needs_Positive_Signals%E2%80%9D",
+  "notes": "Organiser press release states 7-9 March 2027 in Düsseldorf; venue Messe Düsseldorf per listings."
+ },
+ {
+  "source_id": "4d557ee5-0796-4e03-8b57-70135367753d",
+  "name": "IntraLogisteX",
+  "start_date": "2027-03-17",
+  "end_date": "2027-03-18",
+  "location": "NEC Birmingham, Halls 6 & 7, Birmingham",
+  "website_url": "https://intralogistex.co.uk",
+  "source_url": "https://intralogistex.co.uk",
+  "notes": "Official site states 17-18 March 2027, NEC Birmingham Halls 6 and 7. Exhibitor count lower than 2026 listing (350+)."
+ },
+ {
+  "source_id": "48fd2526-cd00-4c64-9c39-8b9bee771b79",
+  "name": "XPONENTIAL Europe",
+  "start_date": "2027-03-16",
+  "end_date": "2027-03-18",
+  "location": "Messe Düsseldorf, Düsseldorf",
+  "website_url": "https://www.xponential-europe.com/",
+  "source_url": "https://www.xponential-europe.com/",
+  "notes": "Official site states 16-18 March 2027 and an additional hall; venue Messe Düsseldorf per organiser listings (2026 was CCD Congress Center)."
+ },
+ {
+  "source_id": "077f5261-61ff-476a-919e-ec899d753b4a",
+  "name": "IDS",
+  "start_date": "2027-03-16",
+  "end_date": "2027-03-20",
+  "location": "Koelnmesse, Cologne",
+  "website_url": "https://www.ids-cologne.de/",
+  "source_url": "https://www.english.ids-cologne.de/for-exhibitors/become-an-exhibitor/exhibitor-application",
+  "notes": "Biennial; 16-20 March 2027 per official IDS site and messen.de; next after that 13-17 March 2029. 2026 listing row (March 2026) appears to be an error as IDS is held in odd years; 2025 edition was 25-29 March 2025."
+ },
+ {
+  "source_id": "45a889f9-6f0a-40ec-97b0-907076090504",
+  "name": "OTM WMS User Conference EMEA",
+  "start_date": "2027-03-17",
+  "end_date": "2027-03-19",
+  "location": "Amsterdam",
+  "website_url": "https://www.oatug.org/otmwmsconference",
+  "source_url": "https://www.oatug.org/otmsig",
+  "notes": "OATUG OTM SIG page lists EMEA 17-19 March 2027, Amsterdam. Venue not yet confirmed (2026 was Marriott Amsterdam). Previous website_url (oracle.com) was generic; OATUG is the organiser. OATUG fetch was rate-limited, taken from search snippet."
+ },
+ {
+  "source_id": "a626dc24-ba6c-4614-84a5-c00bef0b1667",
+  "name": "Divinum",
+  "start_date": "2027-03-17",
+  "end_date": "2027-03-22",
+  "location": "Parc des Sports, Morges",
+  "website_url": "https://www.divinum.ch/",
+  "source_url": "https://www.myswitzerland.com/en/experiences/events/divinum/",
+  "notes": "Dates/venue from Switzerland Tourism event listing (secondary source); one version shows only 17-18 March. Official site not re-verified (rate-limited). Edition number not verified (2026 was 8th per input)."
+ },
+ {
+  "source_id": "2e770967-f535-41a3-940f-13e1dc42bfb7",
+  "name": "SITL",
+  "start_date": "2027-03-23",
+  "end_date": "2027-03-25",
+  "location": "Paris Expo Porte de Versailles, Pavilion 1, Paris",
+  "website_url": "https://www.sitl.eu",
+  "source_url": "https://www.sitl.eu/en-gb/useful-info/faq.html",
+  "notes": "Official FAQ states 23-25 March 2027 at Paris Expo Porte de Versailles. Venue change from Villepinte; some listings still show Villepinte (outdated). 2027 theme not found, so 2026 theme dropped from name."
+ },
+ {
+  "source_id": "5eaddf8f-e880-4a49-bb81-0bfeaa94ffeb",
+  "name": "Vehicle-to-Grid Conference",
+  "start_date": "2027-04-07",
+  "end_date": "2027-04-08",
+  "location": "Eurogress Aachen, Aachen",
+  "website_url": "https://www.vehicle-2-grid.eu/",
+  "source_url": "https://www.vehicle-2-grid.eu/",
+  "notes": "Venue changed from Münster to Eurogress Aachen. Organiser page lists Eurogress as venue; Charged EVs listing agrees."
+ },
+ {
+  "source_id": "b77399ac-0658-4f0e-8bf2-2d6823f814dd",
+  "name": "Handelslogistik Kongress",
+  "start_date": "2027-06-08",
+  "end_date": "2027-06-09",
+  "location": "RheinEnergieSTADION, Köln",
+  "website_url": "https://www.bvl.de/",
+  "source_url": "https://logistik-heute.de/termine/log-2022-28-handelslogistik-kongress-koeln-1821.html",
+  "notes": "Dates from logistik-heute.de listing (third-party), organiser site not reachable; venue moved from Bonn to Cologne. messen.de only had an estimated April 2027 Bonn. Moderately uncertain."
+ },
+ {
+  "source_id": "d51842a9-4274-4961-a598-2793c9ecaf9a",
+  "name": "interzum",
+  "start_date": "2027-05-11",
+  "end_date": "2027-05-14",
+  "location": "Koelnmesse, Cologne",
+  "website_url": "https://www.interzum.com/",
+  "source_url": "https://www.interzum.com/en/trade-fair/interzum/",
+  "notes": "UNSURE: 2026 row was labelled 'Frankfurt'; the flagship interzum is in Cologne 11-14 May 2027 (venue Koelnmesse inferred from listings). Could be a different 2026 event, review mapping."
+ },
+ {
+  "source_id": "d11e28bb-0f55-4af0-bbb6-68b3c4f80a36",
+  "name": "World Retail Congress",
+  "start_date": "2027-05-10",
+  "end_date": "2027-05-12",
+  "location": "Marriott, Milan",
+  "website_url": "https://www.worldretailcongress.com/",
+  "source_url": "https://www.worldretailcongress.com/",
+  "notes": "Official site states 10-12 May 2027 in Milan; venue given only as Marriott hotel (exact property not confirmed). Location changed from Berlin."
+ },
+ {
+  "source_id": "d6fc74c8-430a-4daf-8337-c1b0f3213937",
+  "name": "ITF Summit",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-14",
+  "location": "Leipzig",
+  "website_url": "https://www.itf-oecd.org/",
+  "source_url": "https://itf-oecd.org/summit-events/2027",
+  "notes": "Official ITF events page lists 12-14 May 2027, Leipzig. Specific venue not seen in sources (likely Congress Center Leipzig, unverified)."
+ },
+ {
+  "source_id": "ed72328e-596f-4361-a21b-ee69a46528a7",
+  "name": "Gartner Supply Chain Symposium/Xpo",
+  "start_date": "2027-05-24",
+  "end_date": "2027-05-26",
+  "location": "CCIB Barcelona, Barcelona",
+  "website_url": "https://www.gartner.com/en/conferences/emea/supply-chain-spain",
+  "source_url": "https://www.gartner.com/en/conferences/emea/supply-chain-spain",
+  "notes": "LOW CONFIDENCE: Gartner page (403 to fetch) is titled 2027 and venue CCIB, but dates 24-26 May 2027 come from third-party listings (Showsbee, Softeon, Canton Fair). Verify on gartner.com."
+ },
+ {
+  "source_id": "39d535ff-409f-4216-b0a3-93bacde19e5f",
+  "name": "ICLESC",
+  "start_date": "2027-05-20",
+  "end_date": "2027-05-21",
+  "location": "Berlin",
+  "website_url": "https://conferenceindex.org/",
+  "source_url": "https://conferenceindex.org/event/international-conference-on-logistics-engineering-and-supply-chain-iclesc-2027-may-berlin-de",
+  "notes": "LOW CONFIDENCE: Aggregator-only (conferenceindex.org, WASET-style series). Same series also listed for Tokyo 7-8 Jan 2027 and Miami 12-13 Feb 2027. No official organiser site; no specific venue."
+ },
+ {
+  "source_id": "e12bb42c-66b2-4fec-823e-70b290a2985e",
+  "name": "TOC Europe",
+  "start_date": "2027-05-25",
+  "end_date": "2027-05-27",
+  "location": "Hamburg Messe, Hamburg",
+  "website_url": "https://www.tocevents-europe.com/",
+  "source_url": "https://www.tocevents-europe.com/",
+  "notes": "Dates 25-27 May 2027 from multiple aggregators (tradefairdates, cantonfair, expobeds); organiser page (fetch rate-limited) not directly checked. Verify."
+ },
+ {
+  "source_id": "e234d1e4-5aaa-4516-aa83-9807c3d7fcfe",
+  "name": "ITM Industry Europe",
+  "start_date": "2027-09-07",
+  "end_date": "2027-09-09",
+  "location": "Poznan International Fair, Poznan",
+  "website_url": "https://www.itm-europe.pl/en/",
+  "source_url": "https://www.itm-europe.pl/en/",
+  "notes": "Dates 7-9 Sept 2027 reported from the official ITM homepage via search and aggregators (expobeds, expomap). Moved from May (2026) to September."
+ },
+ {
+  "source_id": "3953ef21-a286-4f8b-b690-d3a5820c8856",
+  "name": "Food 4 Future - Expo FoodTech",
+  "start_date": "2027-05-26",
+  "end_date": "2027-05-27",
+  "location": "BEC Bilbao Exhibition Centre, Barakaldo",
+  "website_url": "https://www.expofoodtech.com/",
+  "source_url": "https://bilbaoexhibitioncentre.com/en/eventos/food-4-future-2027/",
+  "notes": "Venue pages (Spanish/English) and expofoodtech.com header show 26-27 May 2027; the Basque page of the venue shows 27-28 May. Verify. Venue is BEC in Barakaldo near Bilbao."
+ },
+ {
+  "source_id": "67ff2a39-593a-45c5-a0f4-7fdb36faecbb",
+  "name": "EMPACK Hamburg",
+  "start_date": "2027-06-01",
+  "end_date": "2027-06-02",
+  "location": "Messe Hamburg, Hamburg",
+  "website_url": "https://www.empack-messen.de/",
+  "source_url": "https://www.empack-messen.de/",
+  "notes": "LOW CONFIDENCE: 1-2 June 2027 from aggregators (Expomap etc.); messen.de calls it an estimate and Showsbee says TBD. Organiser site not directly checked. Input URL lacked https scheme."
+ },
+ {
+  "source_id": "9db1bb71-c7c0-49ab-8a49-c5c63307ff24",
+  "name": "SIL Barcelona",
+  "start_date": "2027-06-09",
+  "end_date": "2027-06-11",
+  "location": "Barcelona",
+  "website_url": "https://www.silbcn.com/en/",
+  "source_url": "https://www.interempresas.net/Logistica/634294-SIL-cierra-edicion-mas-internacional-transformara-Salon-Innovacion-Logistica-2027.html",
+  "notes": "Dates 9-11 June 2027 from organiser press release as reported by Interempresas and Spanish media; organiser site did not show dates in fetch. Rebrand to Salon de la Innovacion Logistica from 2027, reported move to Gran Via venue not confirmed, so venue left as Barcelona."
+ },
+ {
+  "source_id": "8bb9cb82-74b8-48af-90f9-311dfa0d9861",
+  "name": "LOGISTICS & AUTOMATION",
+  "start_date": "2027-06-01",
+  "end_date": "2027-06-02",
+  "location": "Hamburg Messe, Hamburg",
+  "website_url": "https://www.intralogistik-messen.de/welcome/",
+  "source_url": "https://www.intralogistik-messen.de/welcome/",
+  "notes": "Old domain logistics-automation.de is now parked/for sale (GoDaddy); use intralogistik-messen.de. Visitor figure is for the 2026 Hamburg co-located event per all about automation site."
+ },
+ {
+  "source_id": "f575ce9a-cd40-438c-8260-aa2828a84afb",
+  "name": "DELIVER Europe",
+  "start_date": "2027-06-02",
+  "end_date": "2027-06-03",
+  "location": "Taets Art and Event Park, Amsterdam",
+  "website_url": "https://www.deliver.events/europe",
+  "source_url": "https://www.deliver.events/europe",
+  "notes": "Organiser site lists 2+3 June 2027 at Taets Event Park. Site moved from delivereurope.com to deliver.events/europe (not verified that old domain redirects)."
+ },
+ {
+  "source_id": "6d30b145-ddd9-42e7-8004-fd714f6deb82",
+  "name": "IFBA",
+  "start_date": "2027-06-03",
+  "end_date": "2027-06-05",
+  "location": "Messe Kassel, Kassel",
+  "website_url": "https://www.ifba.eu/",
+  "source_url": "https://www.ifba.eu/",
+  "notes": "Organiser site states 03.-05. Juni 2027 in Kassel; hall not named, venue Messe Kassel per aggregators."
+ },
+ {
+  "source_id": "f5058b55-e983-4591-8719-dd848eb29e9a",
+  "name": "K5 Future Retail Conference",
+  "start_date": "2027-06-22",
+  "end_date": "2027-06-23",
+  "location": "Estrel Berlin, Berlin",
+  "website_url": "https://www.k5.de/",
+  "source_url": "https://www.k5.de/",
+  "notes": "Dates confirmed on k5.de; visitor figure from listing site (onlinemarktplatz.de)."
+ },
+ {
+  "source_id": "474e873c-71d6-40a1-a2c8-6030f8709ee9",
+  "name": "Vehicle Tech Week Europe",
+  "start_date": "2027-06-02",
+  "end_date": "2027-06-03",
+  "location": "Messe Stuttgart, Stuttgart",
+  "website_url": "https://testingexpo-europe.com/",
+  "source_url": "https://testingexpo-europe.com/",
+  "notes": "Organiser site shows 2027 as 2 days (2-3 June), shorter than 2026. Website_url changed from autonomousvehicletechnologyexpo.com to testingexpo-europe.com; line-up now Automotive Testing Expo, Intelligent Vehicle Expo, Automotive Design & In-Cabin Expo, Advanced Chassis & Powertrain Showcase. One third-party listing mentions June 2028 for next edition, unverified."
+ },
+ {
+  "source_id": "c3caa06e-17d0-4685-aa86-b835ee2e16a2",
+  "name": "IFA Berlin",
+  "start_date": "2027-09-03",
+  "end_date": "2027-09-07",
+  "location": "Messe Berlin, Berlin",
+  "website_url": "https://www.ifa-berlin.com/",
+  "source_url": "https://www.ifa-berlin.com/faq",
+  "notes": "IFA FAQ and berlin.de listing both state 3-7 Sep 2027."
+ },
+ {
+  "source_id": "e218277d-409a-4070-8fd3-2802a0a03254",
+  "name": "Zukunftskongress Logistik",
+  "start_date": "2027-09-14",
+  "end_date": "2027-09-15",
+  "location": "Dortmund",
+  "website_url": "https://www.iml.fraunhofer.de/",
+  "source_url": "https://logistik-heute.de/termine/zukunftskongress-logistik-45-dortmunder-gespraeche-dortmund-34133.html",
+  "notes": "Save-the-date from a single source (logistik-heute.de); not confirmed on organiser site. Venue not stated (2026: Dortmund Congress Center)."
+ },
+ {
+  "source_id": "8d6ab448-c452-4a48-8c45-f1a9c19d073d",
+  "name": "ECR iN MOTiON",
+  "start_date": "2027-09-29",
+  "end_date": "2027-09-30",
+  "location": "World Conference Center Bonn, Bonn",
+  "website_url": "https://www.ecr-austria.at/",
+  "source_url": "https://www.cantonfair.net/event/44590-ecr-in-motion",
+  "notes": "Dates only from third-party directories (cantonfair.net, exposale.net), not confirmed by GS1 Germany. Input website_url is the Austrian ECR site; the German organiser is GS1 Germany (events.gs1-germany.de), not verified."
+ },
+ {
+  "source_id": "ca72ea1f-cd86-49ea-a0eb-71a41b2ff840",
+  "name": "PARCEL+POST EXPO",
+  "start_date": "2027-09-29",
+  "end_date": "2027-09-30",
+  "location": "Paris",
+  "website_url": "https://www.parcelandpostexpo.com/",
+  "source_url": "https://www.parcelandpostexpo.com",
+  "notes": "Official site headline gives 29-30 Sep 2027 and Paris; venue not found. Other listings say ExCeL London or RAI Amsterdam, which appear to be carry-overs. Direct page fetch was rate-limited."
+ },
+ {
+  "source_id": "56f3815c-c42f-4c3f-b0a7-a5e02c576fa8",
+  "name": "Logistics Summit",
+  "start_date": "2027-10-06",
+  "end_date": "2027-10-07",
+  "location": "Duesseldorf",
+  "website_url": "https://logisticssummit.net/",
+  "source_url": "https://logisticssummit.net/",
+  "notes": "Dates confirmed on logisticssummit.net. Venue not named on the main page; messen.de lists Areal Boehler, tradefairdates lists Messe Duesseldorf."
+ },
+ {
+  "source_id": "7196a47c-f675-44c1-a048-52ae777785ff",
+  "name": "Mobile Robotics Summit",
+  "start_date": "2027-10-06",
+  "end_date": "2027-10-07",
+  "location": "Areal Böhler, Düsseldorf",
+  "website_url": "https://mobileroboticssummit.com/",
+  "source_url": "https://mobileroboticssummit.com/",
+  "notes": "Venue Areal Böhler from messen.de (organiser page names only Düsseldorf). Visitor figure is the combined summit figure on the organiser site. Input website logisticssummit.net is the sister event; mobileroboticssummit.com used."
+ },
+ {
+  "source_id": "491bd87c-45fa-4cd8-8795-7d6225e62f43",
+  "name": "A+A",
+  "start_date": "2027-10-19",
+  "end_date": "2027-10-22",
+  "location": "Messe Düsseldorf, Düsseldorf",
+  "website_url": "https://www.aplusa-online.com/",
+  "source_url": "https://www.aplusa-online.com/en/Visit/What_to_expect/Reasons_to_attend",
+  "notes": "Official page header was stale (2025) but body and messen.de say 19-22 Oct 2027. Input row had a single day 2026-10-20 (data oddity; A+A is biennial and 2026 may not have been a main edition)."
+ },
+ {
+  "source_id": "67cf4e15-8e36-496e-908a-a5177b659316",
+  "name": "14th International Transport & Logistics Exhibition (TransLogistica Poland)",
+  "start_date": "2027-11-03",
+  "end_date": "2027-11-05",
+  "location": "EXPO XXI Warsaw, Warsaw",
+  "website_url": "https://translogistica.pl/en/home-english/",
+  "source_url": "https://www.cantonfair.net/event/34098-translogistica-poland",
+  "notes": "UNSURE: dates from third-party listings (cantonfair, expobeds, exposale); official site returned 403; showsbee says TBD and eventseye marks '(?)'."
+ },
+ {
+  "source_id": "56b1d741-74d2-4324-99f9-1313a2d96463",
+  "name": "Smart City Expo World Congress",
+  "start_date": "2027-11-02",
+  "end_date": "2027-11-04",
+  "location": "Fira Barcelona Gran Via, Barcelona",
+  "website_url": "https://www.smartcityexpo.com",
+  "source_url": "https://www.smartcityexpo.com",
+  "notes": "Dates from organiser site; venue (Fira Barcelona Gran Via) assumed from prior editions and aggregators, not stated on site. Site visitor figures looked unreliable so omitted."
+ },
+ {
+  "source_id": "df1f4fc4-eb29-4ff1-bcac-057baea3ae8c",
+  "name": "productronica",
+  "start_date": "2027-11-16",
+  "end_date": "2027-11-19",
+  "location": "Messe Munich, Munich",
+  "website_url": "https://www.productronica.com/",
+  "source_url": "https://productronica.com/en",
+  "notes": "Official site states 16-19 Nov 2027 (visitor days may end 18 Nov per one listing)."
+ },
+ {
+  "source_id": "70e00495-ea6a-4d8b-b0d3-3063cf41f4c9",
+  "name": "Slush",
+  "start_date": "2027-12-01",
+  "end_date": "2027-12-02",
+  "location": "Helsinki",
+  "website_url": "https://www.slush.org/",
+  "source_url": "https://www.slush.org/",
+  "notes": "Site states 1-2 December 2027 in Helsinki; venue not named on page (previously Messukeskus). Not verified further."
+ }
+]

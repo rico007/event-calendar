@@ -22,9 +22,26 @@ export interface Event {
   cost_participants: string | null;
   cost_booth: string | null;
   comment: string | null;
+  /** Logistics focus level; null when not yet classified. */
+  focus: EventFocus | null;
   created_at: string;
   updated_at: string;
 }
+
+/**
+ * How central logistics is to an event.
+ * - core: logistics, supply chain, warehouse automation, fulfilment or logistics real estate is the topic
+ * - adjacent: a neighbouring field (packaging, general automation, procurement, e-commerce, vehicles)
+ * - customer: a fair for another industry where logistics providers meet potential customers
+ */
+export type EventFocus = 'core' | 'adjacent' | 'customer';
+
+/** Display order, labels and badge styles for each focus level. */
+export const FOCUS_LEVELS: { value: EventFocus; label: string; badgeClass: string }[] = [
+  { value: 'core', label: 'Core logistics', badgeClass: 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300' },
+  { value: 'adjacent', label: 'Adjacent', badgeClass: 'bg-violet-100 text-violet-700 dark:bg-violet-900/30 dark:text-violet-300' },
+  { value: 'customer', label: 'Customer industry', badgeClass: 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400' },
+];
 
 export interface PersonalCalendar {
   id: string;
@@ -75,6 +92,8 @@ export interface EventFilters {
   countries?: Country[];
   industries?: string[];
   timing?: ('Past' | 'Future')[];
+  /** Show only events with one of these focus levels. */
+  focus?: EventFocus[];
   startDate?: string;
   endDate?: string;
 }

@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { Search, Filter, X, ChevronDown, ChevronUp } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { EventFilters as FilterType } from '@/lib/types';
+import { EventFilters as FilterType, FOCUS_LEVELS } from '@/lib/types';
 
 interface EventFiltersProps {
   filters: FilterType;
@@ -23,6 +23,7 @@ export function EventFilters({
   className,
 }: EventFiltersProps) {
   const [expandedSections, setExpandedSections] = useState({
+    focus: true,
     country: true,
     tags: true,
     timing: true,
@@ -37,7 +38,7 @@ export function EventFilters({
   };
 
   const toggleArrayFilter = (
-    key: 'countries' | 'industries' | 'timing',
+    key: 'countries' | 'industries' | 'timing' | 'focus',
     value: string
   ) => {
     const current = (filters[key] || []) as string[];
@@ -55,7 +56,8 @@ export function EventFilters({
     filters.search ||
     filters.countries?.length ||
     filters.industries?.length ||
-    filters.timing?.length;
+    filters.timing?.length ||
+    filters.focus?.length;
 
   return (
     <aside className={cn('bg-surface rounded-xl border border-border p-5', className)}>
@@ -93,6 +95,32 @@ export function EventFilters({
           </button>
         )}
       </div>
+
+      {/* Logistics Focus Filter */}
+      <FilterSection
+        title="Logistics focus"
+        isExpanded={expandedSections.focus}
+        onToggle={() => toggleSection('focus')}
+      >
+        <div className="space-y-2">
+          {FOCUS_LEVELS.map((level) => (
+            <label
+              key={level.value}
+              className="flex items-center gap-2 cursor-pointer group"
+            >
+              <input
+                type="checkbox"
+                checked={filters.focus?.includes(level.value) || false}
+                onChange={() => toggleArrayFilter('focus', level.value)}
+                className="w-4 h-4 rounded border-border text-primary focus:ring-primary focus:ring-offset-0 cursor-pointer"
+              />
+              <span className={cn('inline-flex items-center px-2 py-0.5 rounded text-xs font-medium', level.badgeClass)}>
+                {level.label}
+              </span>
+            </label>
+          ))}
+        </div>
+      </FilterSection>
 
       {/* Country Filter */}
       <FilterSection

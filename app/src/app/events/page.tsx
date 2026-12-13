@@ -12,7 +12,8 @@ export default function EventsPage() {
   const [industries, setIndustries] = useState<string[]>([]);
   const [tags, setTags] = useState<string[]>([]);
   const [countries, setCountries] = useState<string[]>([]);
-  const [filters, setFilters] = useState<FilterType>({});
+  // Start on upcoming events; "Clear all" or unticking shows past events too.
+  const [filters, setFilters] = useState<FilterType>({ timing: ['Future'] });
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {

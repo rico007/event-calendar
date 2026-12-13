@@ -45,6 +45,7 @@ export type Database = {
           cost_participants: string | null;
           cost_booth: string | null;
           comment: string | null;
+          focus: 'core' | 'adjacent' | 'customer' | null;
           created_at: string;
           updated_at: string;
         };

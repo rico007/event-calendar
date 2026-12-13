@@ -5,6 +5,7 @@ import { Calendar, MapPin, Users, ExternalLink, Plus, Check, Loader2 } from 'luc
 import { cn, formatDateRange, formatVisitorCount, truncate } from '@/lib/utils';
 import { Event, getCategoryColor } from '@/lib/types';
 import { useCalendar } from '@/context/CalendarContext';
+import { FocusBadge } from './FocusBadge';
 
 interface EventCardWithCalendarProps {
   event: Event;
@@ -103,6 +104,7 @@ export function EventCardWithCalendar({ event, onSelect, isSelected }: EventCard
             >
               {event.industry}
             </span>
+            <FocusBadge focus={event.focus} />
             {event.characteristic && (
               <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-border text-text-muted">
                 {event.characteristic}

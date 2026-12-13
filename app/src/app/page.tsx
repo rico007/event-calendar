@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { Calendar, Filter, ArrowRight, TrendingUp, Globe, Users } from 'lucide-react';
 import { EventCard } from '@/components/events/EventCard';
 import { Event } from '@/lib/types';
-import { getUpcomingEvents, getEventStats } from '@/lib/api';
+import { getUpcomingEvents, getEventStats, CALENDAR_YEAR } from '@/lib/api';
 
 export default function Home() {
   const [events, setEvents] = useState<Event[]>([]);
@@ -26,8 +26,16 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-primary/5 via-background to-background py-20 lg:py-32">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+      <section className="relative overflow-hidden py-20 lg:py-32">
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: "url('/hero-bg.png')" }}
+        />
+        {/* White overlay at 50% opacity */}
+        <div className="absolute inset-0 bg-white/75" />
+
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-3xl mx-auto">
             <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-text-primary mb-6">
               Discover Logistics Events in{' '}
@@ -47,7 +55,7 @@ export default function Home() {
               </Link>
               <Link
                 href="/calendar"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-surface hover:bg-border/50 text-text-primary font-medium rounded-lg border border-border transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white hover:bg-white/80 text-text-primary font-medium rounded-lg border border-border transition-colors cursor-pointer"
               >
                 <Calendar className="w-5 h-5" />
                 My Calendar
@@ -55,17 +63,13 @@ export default function Home() {
             </div>
           </div>
         </div>
-
-        {/* Background decoration */}
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-cta/10 rounded-full blur-3xl" />
       </section>
 
       {/* Stats Section */}
       <section className="py-12 bg-surface border-y border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            <StatCard icon={<Calendar />} value={`${stats.totalEvents}+`} label="Events" />
+            <StatCard icon={<Calendar />} value={`${stats.totalEvents}`} label={`Events in ${CALENDAR_YEAR}`} />
             <StatCard icon={<Globe />} value={`${stats.totalCountries}`} label="Countries" />
             <StatCard icon={<Filter />} value={`${stats.totalIndustries}+`} label="Industries" />
             <StatCard icon={<Users />} value="1M+" label="Visitors" />

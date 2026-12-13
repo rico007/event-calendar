@@ -1,0 +1,933 @@
+[
+ {
+  "source_id": "becfbfe6-3c85-48a1-81ef-8185240271f8",
+  "name": "Grüne Woche",
+  "start_date": "2027-01-15",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "980f372e-b6da-4d4c-86f9-9a2fc560b387",
+  "name": "Heimtextil",
+  "start_date": "2027-01-12",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "d4305031-77fd-4aca-bf2a-36ad3f58c6d8",
+  "name": "Future Forum on Rural Development",
+  "start_date": "2027-01-20",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "ad378915-97c9-4364-b46a-5658dc8496a7",
+  "name": "Munich Fabric Start",
+  "start_date": "2027-01-20",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "ca5970ae-6f8d-4fa8-8046-0c9a9eaec09e",
+  "name": "IPM Essen",
+  "start_date": "2027-01-26",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "6a4c2634-d2e2-4742-b3e5-1e8f2f617bd4",
+  "name": "LOGISTICS & AUTOMATION Zürich",
+  "start_date": "2027-01-27",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "301b79f5-e4bc-40cf-b7bd-77ec30b252ad",
+  "name": "Berlin Fashion Week",
+  "start_date": "2027-01-29",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "b2ea27c8-e198-4ec9-a095-2726385e278c",
+  "name": "LINK: The Retail Supply Chain Conference",
+  "start_date": "2027-02-21",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "7e86a3d4-6f02-48d8-969c-a66dc6a1023a",
+  "name": "ISM Manufacturing",
+  "start_date": "2027-01-31",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "807c7f32-bbb8-4728-8787-ef3c4217793c",
+  "name": "ISM Cologne",
+  "start_date": "2027-01-31",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "96e81b80-7424-4a81-9b1e-d87c72f76329",
+  "name": "The Delivery Conference 2027",
+  "start_date": "2027-02-09",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "d7840682-664e-449c-a2b4-1de78d7be76d",
+  "name": "BME/VDV Forum Schienengüterverkehr",
+  "start_date": "2027-01-27",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "9c24a151-a334-42b5-ac96-a99c4b73d342",
+  "name": "FRUIT LOGISTICA",
+  "start_date": "2027-02-03",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "22dc5159-e266-44cf-a2b2-5880bea7af19",
+  "name": "Supply Chain Forum Südwest",
+  "start_date": "2027-02-04",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "cdea1810-c266-440f-8ad9-c82ef17aec76",
+  "name": "GLUG Aarau",
+  "start_date": "2027-02-11",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "af4667a6-e108-4b4a-882e-a932efae7791",
+  "name": "Ambiente",
+  "start_date": "2027-01-29",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "3c2011dd-2024-457f-b3a9-6b6b7bcc1b44",
+  "name": "Manifest",
+  "start_date": "2027-02-08",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "06e0ead2-7ed9-4aa5-9f31-f852fea211da",
+  "name": "BIOFACH",
+  "start_date": "2027-02-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "40576d1a-43b5-4958-ae26-41cea1d4fcc8",
+  "name": "Zurich Fashion Week",
+  "start_date": "2027-02-10",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "1b8561c4-700a-4977-acb6-b808a1a80d37",
+  "name": "World Procurement Summit",
+  "start_date": "2027-03-04",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "d592b29f-9944-4f0c-8904-e888344b9ed0",
+  "name": "E-commerce Berlin Expo",
+  "start_date": "2027-02-17",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "6f2532e8-ad1e-4251-a93e-4e35207e1eef",
+  "name": "E-commerce Berlin Expo",
+  "start_date": "2027-02-17",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "1f1f15bb-c9e4-4298-b0c9-17a1285d39bc",
+  "name": "Berlin Fashion Film Festival",
+  "start_date": "2027-02-04",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "66ea405f-6037-4923-b683-255605616f86",
+  "name": "EuroCIS",
+  "start_date": "2027-02-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "5e8216e5-3c22-4371-b0da-5c04b3398c94",
+  "name": "Retouren-Summit",
+  "start_date": "2027-02-23",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "9d1400f5-93f7-4367-ace6-7cf43c5117be",
+  "name": "didacta",
+  "start_date": "2027-02-23",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "5c4b9f16-3f96-46db-8423-1db99baa85a3",
+  "name": "EMPACK Dortmund",
+  "start_date": "2027-02-24",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "41f2d28d-60c7-4688-8717-b3a1d97a26ed",
+  "name": "LOGISTICS & AUTOMATION Dortmund",
+  "start_date": "2027-02-24",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "36cd466e-7602-4c1e-91ad-adab04cdee7b",
+  "name": "Intec",
+  "start_date": "2027-03-02",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "45d71432-dc05-410e-b60a-b840b52baccd",
+  "name": "Forum Automobillogistik",
+  "start_date": "2027-03-03",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "30ae1b48-a802-4859-a6ff-1768d694c37d",
+  "name": "Tire Technology Expo",
+  "start_date": "2027-03-02",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f785fbc9-f2d8-48f4-8f3c-d7f609fc5781",
+  "name": "RailTech Europe",
+  "start_date": "2027-03-02",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f0b57407-7bcb-4d65-a20d-94a178b75a65",
+  "name": "LogisticsConnect Bremen",
+  "start_date": "2027-03-04",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "035d7d28-2b68-4742-b67a-c01a76319f00",
+  "name": "StocExpo Europe",
+  "start_date": "2027-03-09",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "da89866e-7257-4e6f-a183-d09e38d58f84",
+  "name": "embedded world",
+  "start_date": "2027-03-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "ea2a0401-2f5a-43f9-87f9-dfb719f7e5ad",
+  "name": "LOG.NET",
+  "start_date": "2027-04-21",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "caaabe7b-9bdc-406e-a379-58a8f059b760",
+  "name": "Wohnen & Interieur",
+  "start_date": "2027-03-10",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "d51db9a3-c3f7-42a1-a534-1154f9ea63e6",
+  "name": "Circular Valley Convention",
+  "start_date": "2027-05-04",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f7952c31-c451-4e39-8587-d30ff8988533",
+  "name": "Internorga",
+  "start_date": "2027-03-12",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "5a7a22d4-7974-49e5-86bb-435ae75de461",
+  "name": "AGROTECH",
+  "start_date": "2027-03-12",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "548f8dfd-c927-46e3-bd36-3453dc48d012",
+  "name": "ProWein",
+  "start_date": "2027-03-07",
+  "verified": true,
+  "via": "website"
+ },
+ {
+  "source_id": "c6472118-fa4f-440f-a6d7-32aac45a6516",
+  "name": "Leaders in Logistics Summit",
+  "start_date": "2027-03-09",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "a3d03bec-2e5e-419b-8b9d-1f8f54176b0e",
+  "name": "Automotive Logistics & Supply Chain Europe",
+  "start_date": "2027-03-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "4d557ee5-0796-4e03-8b57-70135367753d",
+  "name": "IntraLogisteX",
+  "start_date": "2027-03-17",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f7cd910c-dfd2-4846-adcd-36bfd02d904f",
+  "name": "SOLIDS & RECYCLING-TECHNIK Dortmund",
+  "start_date": "2027-12-01",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "97507a55-679d-42d2-a8c1-231ec70fbdd0",
+  "name": "LogiMAT",
+  "start_date": "2027-03-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "48fd2526-cd00-4c64-9c39-8b9bee771b79",
+  "name": "XPONENTIAL Europe",
+  "start_date": "2027-03-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "077f5261-61ff-476a-919e-ec899d753b4a",
+  "name": "IDS",
+  "start_date": "2027-03-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "45a889f9-6f0a-40ec-97b0-907076090504",
+  "name": "OTM WMS User Conference EMEA",
+  "start_date": "2027-03-17",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "a626dc24-ba6c-4614-84a5-c00bef0b1667",
+  "name": "Divinum",
+  "start_date": "2027-03-17",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "2e770967-f535-41a3-940f-13e1dc42bfb7",
+  "name": "SITL",
+  "start_date": "2027-03-23",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "d450fee2-3839-4902-a55c-38313983bccd",
+  "name": "14th International Logistics Congress",
+  "start_date": "2027-04-07",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "49a11cc5-b788-45eb-b2e1-4ed20a0b5f16",
+  "name": "Test Camp Intralogistics",
+  "start_date": "2027-01-26",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "dd51f9f8-7cd7-4d4d-ac60-650c2df339f7",
+  "name": "MT TSL Warsaw",
+  "start_date": "2027-04-20",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "4eafcc89-d99d-462c-8eb2-4e8a5219a5ff",
+  "name": "Deutscher Materialfluss-Kongress",
+  "start_date": "2027-01-26",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "5eaddf8f-e880-4a49-bb81-0bfeaa94ffeb",
+  "name": "Vehicle-to-Grid Conference",
+  "start_date": "2027-04-07",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "06d9bc88-ddf6-41e5-8f66-27f3e0a65f51",
+  "name": "ECommerce Aperitivo Hamburg",
+  "start_date": "2027-03-18",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "53e4c9ca-a01d-4c21-87fe-2fb7eb5ab367",
+  "name": "Tag der Logistik",
+  "start_date": "2027-04-15",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "23a1e45f-902b-4d3c-a392-80e6e6efb443",
+  "name": "Agrarschau Allgäu",
+  "start_date": "2027-04-15",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "580484d2-262b-4435-98aa-168c4ac52105",
+  "name": "Global Supply Chain and Logistics Summit",
+  "start_date": "2027-05-12",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "0e6e92b7-e834-4d70-8ca9-d2091fbd58d4",
+  "name": "Hannover Messe",
+  "start_date": "2027-04-05",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f24dac52-7712-46f1-a80e-3109fd1dc18c",
+  "name": "BME European Procurement & Supply Chain Excellence Summit",
+  "start_date": "2027-04-19",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "b77399ac-0658-4f0e-8bf2-2d6823f814dd",
+  "name": "Handelslogistik Kongress",
+  "start_date": "2027-06-08",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "4879e17a-9f83-4320-af4c-cec66d80b41a",
+  "name": "Salone del Mobile.Milano",
+  "start_date": "2027-04-13",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "43b02cb1-bbed-4fc4-8d15-e773b51afe2f",
+  "name": "DMEA",
+  "start_date": "2027-04-13",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "35d1300b-f524-4eb7-a288-b2bb8cd52512",
+  "name": "Commercial Vehicle Show",
+  "start_date": "2027-04-20",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "d51842a9-4274-4961-a598-2793c9ecaf9a",
+  "name": "interzum",
+  "start_date": "2027-05-11",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "dfb6a5f4-69c6-4a45-bdc4-c50b2adbb0e1",
+  "name": "BahnCongress Bayern",
+  "start_date": "2027-04-15",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "d11e28bb-0f55-4af0-bbb6-68b3c4f80a36",
+  "name": "World Retail Congress",
+  "start_date": "2027-05-10",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "90d016b2-619b-4867-b1b2-86be4473577e",
+  "name": "OMR Festival",
+  "start_date": "2027-05-03",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "d6fc74c8-430a-4daf-8337-c1b0f3213937",
+  "name": "ITF Summit",
+  "start_date": "2027-05-12",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "2f7099fc-3156-42c1-8555-ef5b798fccdb",
+  "name": "EEHE Conference",
+  "start_date": "2027-03-03",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "ed72328e-596f-4361-a21b-ee69a46528a7",
+  "name": "Gartner Supply Chain Symposium/Xpo",
+  "start_date": "2027-05-24",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "39d535ff-409f-4216-b0a3-93bacde19e5f",
+  "name": "ICLESC",
+  "start_date": "2027-05-20",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "e12bb42c-66b2-4fec-823e-70b290a2985e",
+  "name": "TOC Europe",
+  "start_date": "2027-05-25",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "85290f08-6f64-405d-9b9a-d88e3f55c9c3",
+  "name": "FESPA Global Print Expo",
+  "start_date": "2027-04-06",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "e234d1e4-5aaa-4516-aa83-9807c3d7fcfe",
+  "name": "ITM Industry Europe",
+  "start_date": "2027-09-07",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "3953ef21-a286-4f8b-b690-d3a5820c8856",
+  "name": "Food 4 Future - Expo FoodTech",
+  "start_date": "2027-05-26",
+  "verified": true,
+  "via": "website"
+ },
+ {
+  "source_id": "9f7a69ac-bab0-4ecb-9a13-18d950d4ec76",
+  "name": "Design District",
+  "start_date": "2027-05-26",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "efb30cba-d6e2-47c7-a404-30ffacf76cec",
+  "name": "Swiss Classic World",
+  "start_date": "2027-05-28",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "67ff2a39-593a-45c5-a0f4-7fdb36faecbb",
+  "name": "EMPACK Hamburg",
+  "start_date": "2027-06-01",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "9db1bb71-c7c0-49ab-8a49-c5c63307ff24",
+  "name": "SIL Barcelona",
+  "start_date": "2027-06-09",
+  "verified": true,
+  "via": "website"
+ },
+ {
+  "source_id": "8bb9cb82-74b8-48af-90f9-311dfa0d9861",
+  "name": "LOGISTICS & AUTOMATION",
+  "start_date": "2027-06-01",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f575ce9a-cd40-438c-8260-aa2828a84afb",
+  "name": "DELIVER Europe",
+  "start_date": "2027-06-02",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "a1f03acf-1722-4e69-ad8e-ccc0170c32c0",
+  "name": "Veganmania Vienna",
+  "start_date": "2027-05-27",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "b42c3326-f5db-4d81-9add-91f9dfd04913",
+  "name": "Electric & Hybrid Vehicle Technology Expo Europe",
+  "start_date": "2027-06-22",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "63e7a08f-3ca0-4654-b800-652be1810d0e",
+  "name": "Shopware Community Day",
+  "start_date": "2027-06-01",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "1722840c-7217-40d9-835b-06f80d3578c0",
+  "name": "iVT Expo",
+  "start_date": "2027-06-09",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "6d30b145-ddd9-42e7-8004-fd714f6deb82",
+  "name": "IFBA",
+  "start_date": "2027-06-03",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "4ce33748-5a46-48f2-ad48-1f83f4243d74",
+  "name": "MedTech Summit",
+  "start_date": "2027-06-07",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "99b7b23a-8d24-413c-a59b-8f0dd5f8c2b8",
+  "name": "European Healthcare Design",
+  "start_date": "2027-06-14",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "8d33d62d-489f-40d5-badb-21b69e7bdc1d",
+  "name": "Breakbulk Europe",
+  "start_date": "2027-05-11",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f24a465c-c1fe-4ab6-8e8b-52b4ca286677",
+  "name": "Logistics Plus",
+  "start_date": "2027-06-17",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f1dcec91-9673-4acf-9f9c-75dc05c4263e",
+  "name": "IAMO Forum",
+  "start_date": "2027-06-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "4350cd31-4a33-47ee-9ba8-62dc7c94b598",
+  "name": "Art Basel",
+  "start_date": "2027-06-17",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "403ad694-19ad-463e-b785-09b0a6334eec",
+  "name": "Forum Ersatzteillogistik",
+  "start_date": "2027-06-22",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "216f160d-b759-4ddb-90d9-6fc446ddac06",
+  "name": "European Maritime & Shipping Forum",
+  "start_date": "2027-06-21",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "2b554112-6ad3-4a12-8fcf-222aa9dacc43",
+  "name": "Power2Drive Europe",
+  "start_date": "2027-06-08",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "f5058b55-e983-4591-8719-dd848eb29e9a",
+  "name": "K5 Future Retail Conference",
+  "start_date": "2027-06-22",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "474e873c-71d6-40a1-a2c8-6030f8709ee9",
+  "name": "Vehicle Tech Week Europe",
+  "start_date": "2027-06-02",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "d9c2a9dc-4fcf-4fab-b37d-6275dade54e5",
+  "name": "TRANS4LOG Kongress - Logistics as a Service",
+  "start_date": "2027-06-24",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "bb190bb5-03b6-43a3-ba55-4303be631cfe",
+  "name": "Medical Technology Germany",
+  "start_date": "2027-10-06",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "dab36d8d-76d5-4d25-9e85-7d3da3941d3b",
+  "name": "European Forum Alpbach",
+  "start_date": "2027-08-23",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "c3caa06e-17d0-4685-aa86-b835ee2e16a2",
+  "name": "IFA Berlin",
+  "start_date": "2027-09-03",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "e218277d-409a-4070-8fd3-2802a0a03254",
+  "name": "Zukunftskongress Logistik",
+  "start_date": "2027-09-14",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "8d6ab448-c452-4a48-8c45-f1a9c19d073d",
+  "name": "ECR iN MOTiON",
+  "start_date": "2027-09-29",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "ca72ea1f-cd86-49ea-a0eb-71a41b2ff840",
+  "name": "PARCEL+POST EXPO",
+  "start_date": "2027-09-29",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "fd9fc886-ef02-4d88-9da7-1331edbe5156",
+  "name": "Bits & Pretzels",
+  "start_date": "2027-09-27",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "56f3815c-c42f-4c3f-b0a7-a5e02c576fa8",
+  "name": "Logistics Summit",
+  "start_date": "2027-10-06",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "7196a47c-f675-44c1-a048-52ae777785ff",
+  "name": "Mobile Robotics Summit",
+  "start_date": "2027-10-06",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "a885bc61-e461-4b34-92df-8f660d59815b",
+  "name": "OLMA",
+  "start_date": "2027-10-14",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "40a70ef5-1017-4d49-87f3-6dde4007450b",
+  "name": "World Health Summit",
+  "start_date": "2027-10-10",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "5b6dc390-b4ab-4a5a-b6e4-7011ce2ea17f",
+  "name": "Fakuma",
+  "start_date": "2027-10-11",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "52f5798f-b05d-4e5a-9f10-def30ca1865e",
+  "name": "Bar Convent Berlin",
+  "start_date": "2027-10-04",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "491bd87c-45fa-4cd8-8795-7d6225e62f43",
+  "name": "A+A",
+  "start_date": "2027-10-19",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "faa48004-6f67-42ae-9c18-9d0e07597287",
+  "name": "BVL Supply Chain CX",
+  "start_date": "2027-10-20",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "67cf4e15-8e36-496e-908a-a5177b659316",
+  "name": "14th International Transport & Logistics Exhibition (TransLogistica Poland)",
+  "start_date": "2027-11-03",
+  "verified": true,
+  "via": "website"
+ },
+ {
+  "source_id": "bc5f14d0-8f46-49bf-ae39-646cca931d9d",
+  "name": "Logistik & Transport",
+  "start_date": "2027-11-09",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "56b1d741-74d2-4324-99f9-1313a2d96463",
+  "name": "Smart City Expo World Congress",
+  "start_date": "2027-11-02",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "fdde54ff-3b92-4754-853b-50838740c80c",
+  "name": "LogiNext",
+  "start_date": "2027-11-02",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "e72f8a78-9fdb-4f10-a2c4-00e0d36b9db8",
+  "name": "LogiNext",
+  "start_date": "2027-11-02",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "43ae0b37-d70c-4e79-aa1b-492244669324",
+  "name": "Intermodal Europe",
+  "start_date": "2027-11-09",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "551fd655-db53-4b28-a496-5b267112fc44",
+  "name": "NextTruck",
+  "start_date": "2027-11-03",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "fc6f9f7d-f264-4314-8030-991e84c40f32",
+  "name": "COMPAMED",
+  "start_date": "2027-11-15",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "15a1b940-b94d-4fbe-92e2-31c0e4d96548",
+  "name": "MEDICA",
+  "start_date": "2027-11-15",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "df1f4fc4-eb29-4ff1-bcac-057baea3ae8c",
+  "name": "productronica",
+  "start_date": "2027-11-16",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "b502dcd7-84d5-4893-8e57-fdf804258b57",
+  "name": "BUILDINX",
+  "start_date": "2027-11-23",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "a3569ed6-cba3-4f93-92ce-868c41570b22",
+  "name": "Handelskongress Deutschland",
+  "start_date": "2027-11-17",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "70e00495-ea6a-4d8b-b0d3-3063cf41f4c9",
+  "name": "Slush",
+  "start_date": "2027-12-01",
+  "verified": false,
+  "via": null
+ },
+ {
+  "source_id": "a582d4d3-9087-4a62-ad16-b250ca9bd96c",
+  "name": "TEAMLogistikforum",
+  "start_date": "2027-11-23",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "6fc87038-b8bc-447d-b0db-ecd7e4d67fed",
+  "name": "SPS",
+  "start_date": "2027-11-23",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "87a41245-de65-447e-8cd4-0a64d58fa01e",
+  "name": "ISPO",
+  "start_date": "2027-11-03",
+  "verified": true,
+  "via": "source"
+ },
+ {
+  "source_id": "192ae01a-3b61-4303-9ba4-ccce4df3618c",
+  "name": "AVIATION FORUM",
+  "start_date": "2027-12-08",
+  "verified": true,
+  "via": "source"
+ }
+]
