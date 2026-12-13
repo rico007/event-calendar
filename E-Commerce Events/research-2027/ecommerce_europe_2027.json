@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Retail Technology Show",
+    "start_date": "2027-04-21",
+    "end_date": "2027-04-22",
+    "location": "ExCeL London, London",
+    "country": "UK",
+    "website_url": "https://www.retailtechnologyshow.com/",
+    "description": "UK retail technology exhibition and conference covering e-commerce, omnichannel, payments and fulfilment technology. The 2027 edition runs 21-22 April at ExCeL London.",
+    "industry": "Expo",
+    "tags": "retail tech, omnichannel, e-commerce, payments, fulfilment",
+    "visitor_count": "15,000 (2026 edition)",
+    "source_url": "https://www.retailtechnologyshow.com/",
+    "why_relevant": "Retailers, brands and technology buyers evaluate e-commerce platforms, payments and fulfilment solutions in one place.",
+    "notes": "Confirmed on organiser site (Nineteen Group), fetched directly. Venue is ExCeL, not Olympia."
+  },
+  {
+    "name": "Shoptalk Europe",
+    "start_date": "2027-06-01",
+    "end_date": "2027-06-03",
+    "location": "Fira Barcelona Gran Via, Barcelona",
+    "country": "Spain",
+    "website_url": "https://europe.shoptalk.com/",
+    "description": "Large European retail and e-commerce conference with keynotes, startup showcases and pre-booked meetings. The 2027 edition takes place 1-3 June in Barcelona.",
+    "industry": "Conference",
+    "tags": "retail, e-commerce, D2C, innovation, networking",
+    "visitor_count": "4,500+ (per organiser)",
+    "source_url": "https://europe.shoptalk.com/",
+    "why_relevant": "Senior retail, brand and e-commerce leaders meet technology vendors and startups across Europe.",
+    "notes": "Dates confirmed on organiser site fetched directly. Venue Fira Gran Via taken from official europe.shoptalk.com page snippets (the fetched page text did not name the venue)."
+  },
+  {
+    "name": "eCommerce Expo",
+    "start_date": "2027-09-22",
+    "end_date": "2027-09-23",
+    "location": "ExCeL London, London",
+    "country": "UK",
+    "website_url": "https://www.ecommerceexpo.co.uk/",
+    "description": "UK exhibition and seminar programme for online sellers, covering platforms, marketing, payments and logistics. The 2027 edition runs 22-23 September at ExCeL London.",
+    "industry": "Expo",
+    "tags": "e-commerce, online retail, marketing, payments, logistics",
+    "visitor_count": "10,000+ (organiser figure)",
+    "source_url": "https://www.ecommerceexpo.co.uk/",
+    "why_relevant": "Core UK show for shop operators and brands looking for e-commerce solution providers.",
+    "notes": "Confirmed on organiser site (CloserStill Media), fetched directly."
+  },
+  {
+    "name": "E-Show Madrid",
+    "start_date": "2027-10-27",
+    "end_date": "2027-10-28",
+    "location": "IFEMA Madrid, Pavilions 7 and 9, Madrid",
+    "country": "Spain",
+    "website_url": "https://techshowmadrid.es/e-show-madrid",
+    "description": "Spanish trade fair for e-commerce, digital marketing and omnichannel solutions, held within Tech Show Madrid. The 2027 edition takes place 27-28 October at IFEMA Madrid.",
+    "industry": "Trade Fair",
+    "tags": "e-commerce, digital marketing, omnichannel, Spain, IFEMA",
+    "visitor_count": "10,500+ (per organiser site, unclear which edition)",
+    "source_url": "https://techshowmadrid.es/e-show-madrid",
+    "why_relevant": "Main Spanish meeting point for online retailers and e-commerce service providers.",
+    "notes": "Confirmed on organiser page fetched directly. Visitor figure ambiguous on the page."
+  }
+]
