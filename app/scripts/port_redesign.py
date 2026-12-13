@@ -176,6 +176,9 @@ def team_banner(site_src: Path, c: dict) -> str:
     text = sub_exact(text, "{/* Powered by Logivalue */}", f"{{/* Powered by {p['name']} */}}", "TeamBanner")
     if not p.get("invert_in_dark", True):
         text = text.replace("h-[15px] w-auto dark:invert", "h-[15px] w-auto")
+    if p.get("dark_hue_rotate"):
+        # invert + 180deg hue turn flips brightness but keeps the logo's colours
+        text = text.replace("h-[15px] w-auto dark:invert", "h-[15px] w-auto dark:invert dark:hue-rotate-180")
     if p.get("logo_height"):
         text = text.replace("h-[15px] w-auto", f"{p['logo_height']} w-auto")
     return text

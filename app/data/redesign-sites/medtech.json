@@ -1,0 +1,21 @@
+{
+  "dir": "MedTech",
+  "name": "MedTech Events",
+  "short": "medtech",
+  "table": "medtech_events",
+  "submissions_table": "medtech_event_submissions",
+  "primary": "#0891B2",
+  "primary_hover": "#0E7490",
+  "primary_dark": "#22D3EE",
+  "primary_dark_hover": "#67E8F9",
+  "gradient": "linear-gradient(90deg, #0891B2 0%, #2563EB 55%, #7C3AED 100%)",
+  "eyebrow": "The {CALENDAR_YEAR} medtech calendar",
+  "headline": "Every medtech event.",
+  "intro": "The trade fairs, congresses and summits that matter for medical technology, digital health,\n            diagnostics and life sciences in Germany and Europe. Build your personal calendar, no registration required.",
+  "visitors": "1M+",
+  "sectors_label": "Sectors",
+  "events_subtitle": "Medical technology, digital health and life science events across Europe.",
+  "privacy_url": "https://the-strategists-network.com/privacy-policy/",
+  "imprint_url": "https://the-strategists-network.com/imprint/",
+  "partner": {"name": "The Strategists Network", "url": "https://the-strategists-network.com/", "logo": "/strategists-network-logo.png", "invert_in_dark": true, "dark_hue_rotate": true, "logo_height": "h-7"}
+}
