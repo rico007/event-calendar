@@ -55,6 +55,25 @@ The column allows only these three values or null. Null events are hidden when a
 
 The site title, header and submission form are set to the current calendar year (2027 since December 2026); update `CALENDAR_YEAR` in `src/lib/api.ts` (drives the home page figures), `src/app/layout.tsx`, `src/components/layout/Header.tsx` and the date limits in `EventSubmissionForm.tsx` at the next year change. Whether an event is past or upcoming is computed from its `end_date` in `src/lib/api.ts`; the stored `timing` column is not relied on.
 
+## Event submissions ("Missing an event?")
+
+The form in the header posts to `src/app/api/submit-event/route.ts`, which:
+
+1. Stores the submission in the Supabase table `event_submissions` with status `pending`.
+   The table accepts public inserts only; there is no public read policy (migration
+   `004_event_submissions_no_public_read.sql`), because rows contain submitter names and
+   email addresses. Review submissions in the Supabase dashboard.
+2. Emails a notification through Resend. Set these on the Vercel project (Production):
+
+   | Variable | Required | Default |
+   |---|---|---|
+   | `RESEND_API_KEY` | yes, otherwise no email is sent | - |
+   | `RESEND_FROM` | recommended, an address on a domain verified in Resend | `Logistics Events <onboarding@resend.dev>` (Resend test sender, only delivers to the Resend account owner) |
+   | `SUBMISSION_NOTIFY_EMAIL` | no | `carl-friedrich@logivalue.com` |
+
+   These are read at runtime, so they must exist in Vercel, not only in the local env file.
+   Email errors are logged and never block a submission.
+
 ## Deploying
 
 The Vercel project has no environment variables; the Supabase URL and anon key come from `.env.local` at build time. Deploy with a local prebuilt build:

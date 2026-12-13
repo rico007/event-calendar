@@ -6,6 +6,82 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
+/** Recipient and sender for submission emails; both can be overridden per environment. */
+const NOTIFY_TO = process.env.SUBMISSION_NOTIFY_EMAIL || 'carl-friedrich@logivalue.com';
+const NOTIFY_FROM = process.env.RESEND_FROM || 'Logistics Events <onboarding@resend.dev>';
+
+/** Escape user-supplied text before placing it in the email HTML. */
+function escapeHtml(value: unknown): string {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+/**
+ * Send a "new event submission" email through the Resend REST API.
+ * Skips quietly when RESEND_API_KEY is not set and logs (but swallows)
+ * delivery errors, so a mail problem never blocks a submission.
+ */
+async function notifyByEmail(fields: Record<string, string | undefined | null>): Promise<void> {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    console.warn('RESEND_API_KEY not set; skipping submission email');
+    return;
+  }
+
+  const rows: [string, unknown][] = [
+    ['Event', fields.event_name],
+    ['Date', fields.end_date ? `${fields.start_date} - ${fields.end_date}` : fields.start_date],
+    ['Location', `${fields.location}, ${fields.country}`],
+    ['Venue', fields.venue],
+    ['Website', fields.website_url],
+    ['Tags', fields.tags],
+    ['Description', fields.description],
+    ['Submitted by', `${fields.submitter_name} <${fields.submitter_email}>`],
+  ];
+  const html =
+    '<h2 style="font-family:sans-serif">New event submission</h2>' +
+    '<table style="font-family:sans-serif;font-size:14px;border-collapse:collapse">' +
+    rows
+      .filter(([, v]) => v)
+      .map(
+        ([k, v]) =>
+          `<tr><td style="padding:4px 12px 4px 0;color:#6e6e73;vertical-align:top">${k}</td>` +
+          `<td style="padding:4px 0">${escapeHtml(v).replace(/\n/g, '<br>')}</td></tr>`
+      )
+      .join('') +
+    '</table><p style="font-family:sans-serif;font-size:13px;color:#6e6e73">' +
+    'Saved as pending in the event_submissions table in Supabase.</p>';
+  const text = rows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
+
+  try {
+    const res = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        from: NOTIFY_FROM,
+        to: [NOTIFY_TO],
+        reply_to: fields.submitter_email || undefined,
+        subject: `New event submission: ${fields.event_name}`,
+        html,
+        text,
+      }),
+    });
+    if (!res.ok) {
+      console.error('Resend email failed:', res.status, await res.text());
+    }
+  } catch (err) {
+    console.error('Resend email failed:', err);
+  }
+}
+
+/**
+ * Accept a "missing event" submission from the site form, store it as
+ * pending in event_submissions and email a notification.
+ */
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
@@ -42,7 +118,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Insert into database
-    const { data, error } = await supabase
+    const { error } = await supabase
       .from('event_submissions')
       .insert({
         submitter_name,
@@ -57,9 +133,7 @@ export async function POST(request: NextRequest) {
         description: description || null,
         tags: tags || null,
         status: 'pending',
-      })
-      .select()
-      .single();
+      });
 
     if (error) {
       console.error('Supabase error:', error);
@@ -69,25 +143,22 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Send Google Chat notification
-    const webhookUrl = process.env.GOOGLE_CHAT_WEBHOOK_URL;
-    if (webhookUrl) {
-      try {
-        const chatMessage = {
-          text: `📅 *New Event Submission*\n\n*Event:* ${event_name}\n*Date:* ${start_date}${end_date ? ` - ${end_date}` : ''}\n*Location:* ${location}, ${country}\n*Submitted by:* ${submitter_name} (${submitter_email})${website_url ? `\n*Website:* ${website_url}` : ''}${description ? `\n*Description:* ${description}` : ''}`
-        };
-        await fetch(webhookUrl, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(chatMessage),
-        });
-      } catch (chatError) {
-        console.error('Google Chat notification failed:', chatError);
-        // Don't fail the request if notification fails
-      }
-    }
+    // Email notification via Resend (never fails the request)
+    await notifyByEmail({
+      submitter_name,
+      submitter_email,
+      event_name,
+      start_date,
+      end_date,
+      location,
+      country,
+      venue,
+      website_url,
+      description,
+      tags,
+    });
 
-    return NextResponse.json({ success: true, id: data.id });
+    return NextResponse.json({ success: true });
   } catch (error) {
     console.error('API error:', error);
     return NextResponse.json(

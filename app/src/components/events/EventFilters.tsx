@@ -60,7 +60,7 @@ export function EventFilters({
     filters.focus?.length;
 
   return (
-    <aside className={cn('bg-surface rounded-xl border border-border p-5', className)}>
+    <aside className={cn('bg-surface rounded-[22px] p-5 shadow-sm ring-1 ring-black/[0.04] dark:ring-white/[0.06]', className)}>
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-2">
           <Filter className="w-5 h-5 text-text-muted" />
@@ -84,7 +84,7 @@ export function EventFilters({
           placeholder="Search events..."
           value={filters.search || ''}
           onChange={(e) => updateFilter('search', e.target.value || undefined)}
-          className="w-full pl-10 pr-4 py-2 bg-background border border-border rounded-lg text-text-primary placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+          className="w-full pl-10 pr-4 py-2 bg-background border border-transparent rounded-full text-text-primary placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
         />
         {filters.search && (
           <button

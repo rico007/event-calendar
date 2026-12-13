@@ -49,7 +49,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-background text-text-primary antialiased">
         <CalendarProvider>
           <Header />
-          <div className="pt-24">
+          <div className="pt-[52px]">
             <TeamBanner />
           </div>
           <main>{children}</main>

@@ -1,10 +1,10 @@
 'use client';
 
 import { Calendar, MapPin, ExternalLink } from 'lucide-react';
-import Image from 'next/image';
 import { cn, formatDateRange, truncate } from '@/lib/utils';
 import { Event, getCategoryColor } from '@/lib/types';
 import { FocusBadge } from './FocusBadge';
+import { DateTile } from './DateTile';
 
 interface EventCardProps {
   event: Event;
@@ -25,55 +25,17 @@ export function EventCard({ event, onSelect, isSelected }: EventCardProps) {
     <article
       onClick={() => onSelect?.(event)}
       className={cn(
-        'group relative bg-surface rounded-xl border border-border p-5 cursor-pointer',
-        'hover:shadow-lg hover:border-border-hover transition-all duration-200 ease-out',
-        isSelected && 'ring-2 ring-primary border-primary'
+        'lift group relative bg-surface rounded-[22px] p-6 cursor-pointer shadow-sm ring-1 ring-black/[0.04] dark:ring-white/[0.06]',
+        isSelected && 'ring-2 ring-primary'
       )}
-      style={{
-        borderLeftWidth: '4px',
-        borderLeftColor: categoryColor,
-      }}
     >
       {/* Header with Logo */}
       <div className="flex items-start gap-4">
-        {/* Logo or Date Badge */}
-        <div className="flex-shrink-0">
-          {logoUrl ? (
-            <div className="w-14 h-14 rounded-lg bg-white border border-border flex items-center justify-center overflow-hidden">
-              <img
-                src={logoUrl}
-                alt={`${event.name} logo`}
-                className="w-12 h-12 object-contain"
-                onError={(e) => {
-                  // Fallback to date badge on error
-                  e.currentTarget.style.display = 'none';
-                  e.currentTarget.parentElement!.innerHTML = `
-                    <div class="w-14 h-14 rounded-lg flex flex-col items-center justify-center text-white font-heading" style="background-color: ${categoryColor}">
-                      <span class="text-xs uppercase opacity-90">${new Date(event.start_date).toLocaleDateString('en-US', { month: 'short' })}</span>
-                      <span class="text-lg font-bold leading-tight">${new Date(event.start_date).getDate()}</span>
-                    </div>
-                  `;
-                }}
-              />
-            </div>
-          ) : (
-            <div
-              className="w-14 h-14 rounded-lg flex flex-col items-center justify-center text-white font-heading"
-              style={{ backgroundColor: categoryColor }}
-            >
-              <span className="text-xs uppercase opacity-90">
-                {new Date(event.start_date).toLocaleDateString('en-US', { month: 'short' })}
-              </span>
-              <span className="text-lg font-bold leading-tight">
-                {new Date(event.start_date).getDate()}
-              </span>
-            </div>
-          )}
-        </div>
+        <DateTile startDate={event.start_date} logoUrl={logoUrl} alt={`${event.name} logo`} />
 
         {/* Content */}
         <div className="flex-1 min-w-0">
-          <h3 className="font-heading font-semibold text-text-primary text-lg leading-tight mb-1 group-hover:text-primary transition-colors">
+          <h3 className="font-heading font-semibold text-text-primary text-[17px] leading-snug tracking-tight mb-1 pr-14 group-hover:text-primary transition-colors">
             {event.name}
           </h3>
 
@@ -90,17 +52,17 @@ export function EventCard({ event, onSelect, isSelected }: EventCardProps) {
               <span
                 key={tag}
                 className={cn(
-                  "inline-flex items-center px-2 py-0.5 rounded text-xs font-medium",
+                  "inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium",
                   tag === 'Potential customer event'
                     ? 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400'
-                    : 'bg-border text-text-muted'
+                    : 'bg-background text-text-muted'
                 )}
               >
                 {tag}
               </span>
             ))}
             {tags.length > 3 && (
-              <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-border text-text-muted">
+              <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-background text-text-muted">
                 +{tags.length - 3}
               </span>
             )}
@@ -139,7 +101,7 @@ export function EventCard({ event, onSelect, isSelected }: EventCardProps) {
       {/* Timing Badge */}
       <div
         className={cn(
-          'absolute top-3 right-3 px-2 py-0.5 rounded text-xs font-medium',
+          'absolute top-5 right-5 px-2 py-0.5 rounded-full text-[11px] font-medium',
           event.timing === 'Future'
             ? 'bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400'
             : 'bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400'

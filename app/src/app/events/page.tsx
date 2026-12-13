@@ -53,13 +53,11 @@ export default function EventsPage() {
   return (
     <div className="min-h-screen pb-16">
       {/* Page Header */}
-      <div className="bg-surface border-b border-border py-8">
+      <div className="pt-14 pb-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <h1 className="font-heading text-3xl font-bold text-text-primary mb-2">
-            Browse Events
-          </h1>
-          <p className="text-text-muted">
-            Discover logistics and supply chain events across Europe
+          <h1 className="display text-5xl sm:text-6xl text-text-primary">Events.</h1>
+          <p className="mt-3 text-lg text-text-muted">
+            Logistics and supply chain events across Europe.
           </p>
         </div>
       </div>
