@@ -69,8 +69,8 @@ The form in the header posts to `src/app/api/submit-event/route.ts`, which:
    |---|---|---|
    | `RESEND_API_KEY` | yes, otherwise no email is sent | - |
    | `RESEND_FROM` | recommended, an address on a domain verified in Resend | `Logistics Events <onboarding@resend.dev>` (Resend test sender, only delivers to the Resend account owner) |
-   | `SUBMISSION_NOTIFY_EMAIL` | no | `carl-friedrich@logivalue.com` |
 
+   Submissions are always emailed to carl-friedrich@logivalue.com (fixed in the route).
    These are read at runtime, so they must exist in Vercel, not only in the local env file.
    Email errors are logged and never block a submission. The API reply includes
    `notified: true` when Resend accepted the email, which makes it easy to test.

@@ -12,7 +12,7 @@ Live at https://realestate-events-app.vercel.app.
 - **Personal calendars** use `realestate_calendar_events` / `realestate_personal_calendars` (no login).
 - **"Missing an event?"** posts to `src/app/api/submit-event/route.ts`, which stores
   the entry in `realestate_event_submissions` (status `pending`) and emails a notification
-  through Resend. The table allows public inserts only, there is no public read policy,
+  through Resend, always to carl-friedrich@logivalue.com. The table allows public inserts only, there is no public read policy,
   so review submissions in the Supabase dashboard
   (table created in Supabase; it has an insert-only policy).
 - The design is shared with the Logistics calendar and was ported with
@@ -25,7 +25,6 @@ Live at https://realestate-events-app.vercel.app.
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Vercel + local | Supabase client |
 | `RESEND_API_KEY` | Vercel (secret) | Submission emails; without it submissions are still saved and the API returns `notified: false` |
 | `RESEND_FROM` | Vercel | Sender, `Real Estate Events <events@logivalue.com>` |
-| `SUBMISSION_NOTIFY_EMAIL` | optional | Recipient, defaults to carl-friedrich@logivalue.com |
 
 Event names carry the edition year (for example "MIPIM 2027"), like the existing rows.
 

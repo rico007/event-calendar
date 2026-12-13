@@ -12,7 +12,7 @@ Live at https://energy-events-app.vercel.app.
 - **Personal calendars** use `calendar_events` / `personal_calendars` (no login).
 - **"Missing an event?"** posts to `src/app/api/submit-event/route.ts`, which stores
   the entry in `energy_event_submissions` (status `pending`) and emails a notification
-  through Resend. The table allows public inserts only, there is no public read policy,
+  through Resend, always to carl-friedrich@logivalue.com. The table allows public inserts only, there is no public read policy,
   so review submissions in the Supabase dashboard
   (migration `supabase/migrations/004_energy_event_submissions.sql`).
 - The design is shared with the Logistics calendar and was ported with
@@ -25,7 +25,6 @@ Live at https://energy-events-app.vercel.app.
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Vercel + local | Supabase client |
 | `RESEND_API_KEY` | Vercel (secret) | Submission emails; without it submissions are still saved and the API returns `notified: false` |
 | `RESEND_FROM` | Vercel | Sender, `Energy Events <events@logivalue.com>` |
-| `SUBMISSION_NOTIFY_EMAIL` | optional | Recipient, defaults to carl-friedrich@logivalue.com |
 
 Maintenance scripts in `scripts/` read the Supabase values through
 `scripts/supabase-env.js` (environment or `.env.local`); keys are never hard-coded.

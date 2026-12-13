@@ -6,8 +6,9 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-/** Recipient and sender for submission emails; both can be overridden per environment. */
-const NOTIFY_TO = process.env.SUBMISSION_NOTIFY_EMAIL || 'carl-friedrich@logivalue.com';
+/** Submission emails always go to this fixed recipient (not configurable). */
+const NOTIFY_TO = 'carl-friedrich@logivalue.com';
+/** Sender; can be set per environment with RESEND_FROM. */
 const NOTIFY_FROM = process.env.RESEND_FROM || 'Logistics Events <onboarding@resend.dev>';
 
 /** Escape user-supplied text before placing it in the email HTML. */
