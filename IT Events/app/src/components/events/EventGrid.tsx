@@ -39,7 +39,7 @@ export function EventGrid({ events, filters, onEventSelect }: EventGridProps) {
         if (!filters.countries.includes(event.country)) return false;
       }
 
-      // Segment filter
+      // Segment filter (IT / Security)
       if (filters.segments?.length) {
         if (!event.segment || !filters.segments.includes(event.segment)) return false;
       }
@@ -86,7 +86,7 @@ export function EventGrid({ events, filters, onEventSelect }: EventGridProps) {
         </div>
 
         {/* View Mode Toggle */}
-        <div className="flex items-center gap-1 bg-background rounded-lg p-1 border border-border">
+        <div className="flex items-center gap-0.5 bg-black/[0.05] dark:bg-white/10 rounded-full p-1">
           <ViewModeButton
             icon={<LayoutGrid className="w-4 h-4" />}
             isActive={viewMode === 'grid'}
@@ -163,10 +163,10 @@ function ViewModeButton({ icon, isActive, onClick, label }: ViewModeButtonProps)
     <button
       onClick={onClick}
       className={cn(
-        'p-2 rounded-md transition-colors cursor-pointer',
+        'px-3 py-1.5 rounded-full transition-all duration-200 cursor-pointer',
         isActive
-          ? 'bg-primary text-white'
-          : 'text-text-muted hover:text-text-primary hover:bg-border/50'
+          ? 'bg-surface text-text-primary shadow-sm'
+          : 'text-text-muted hover:text-text-primary'
       )}
       aria-label={label}
       aria-pressed={isActive}

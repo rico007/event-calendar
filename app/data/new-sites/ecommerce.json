@@ -1,0 +1,50 @@
+{
+  "dir": "E-Commerce Events",
+  "name": "E-Commerce Events",
+  "short": "ecommerce",
+  "label": "e-commerce",
+  "label_title": "E-Commerce",
+  "site_url": "https://ecommerce-events-app.vercel.app",
+  "intro": "The trade fairs, conferences and summits that matter for online retail, marketplaces, D2C\n            and digital commerce in Germany and Europe. Build your personal calendar, no registration required.",
+  "events_subtitle": "Online retail, marketplace, D2C and retail tech events across Europe.",
+  "privacy_url": "https://logivalue.com/data-security",
+  "imprint_url": "https://logivalue.com/imprint",
+  "colors": {
+    "primary": "#EA580C",
+    "primary_hover": "#C2410C",
+    "primary_dark": "#FB923C",
+    "primary_dark_hover": "#FDBA74",
+    "gradient": "linear-gradient(90deg, #EA580C 0%, #E11D48 50%, #9333EA 100%)"
+  },
+  "categories": {
+    "Conference": "#0A84FF",
+    "Summit": "#BF5AF2",
+    "Trade Fair": "#FF9F0A",
+    "Expo": "#FF9F0A",
+    "Forum": "#30B0C7",
+    "Congress": "#34C759"
+  },
+  "tags": [
+    "Online Retail",
+    "Marketplaces",
+    "D2C",
+    "Performance Marketing",
+    "SEO & SEA",
+    "Payments",
+    "Fulfilment & Logistics",
+    "Retail Tech",
+    "Shop Systems",
+    "Omnichannel",
+    "B2B Commerce",
+    "Social Commerce",
+    "AI in Commerce"
+  ],
+  "partner": {
+    "name": "Logivalue",
+    "url": "https://logivalue.com",
+    "logo": "/logivalue-logo.png",
+    "logo_source": "app/public/logivalue-logo.png",
+    "logo_class": "h-5 w-auto dark:invert"
+  },
+  "metadata_ts": "export const metadata: Metadata = {\n  title: 'E-Commerce Events 2027 | Online Retail Conferences & Trade Fairs in Europe',\n  description:\n    'Discover and subscribe to e-commerce, online retail and marketplace events in Germany and Europe for 2027.',\n  keywords: [\n    'e-commerce events 2027',\n    'online retail conferences',\n    'e-commerce trade fairs Europe',\n    'D2C events',\n    'marketplace conferences',\n    'E-Commerce Messe 2027',\n    'retail tech events',\n  ],\n  openGraph: {\n    title: 'E-Commerce Events 2027',\n    description: 'Discover and subscribe to e-commerce, online retail and marketplace events in Germany and Europe for 2027.',\n    type: 'website',\n  },\n};"
+}

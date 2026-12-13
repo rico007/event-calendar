@@ -10,8 +10,9 @@ interface EventFiltersProps {
   onFiltersChange: (filters: FilterType) => void;
   industries: string[];
   tags?: string[];
-  segments?: string[];
   countries: string[];
+  /** IT/Security segments (IT calendar only). */
+  segments?: string[];
   className?: string;
 }
 
@@ -20,13 +21,13 @@ export function EventFilters({
   onFiltersChange,
   industries,
   tags = [],
-  segments = [],
   countries,
+  segments = [],
   className,
 }: EventFiltersProps) {
   const [expandedSections, setExpandedSections] = useState({
-    segment: true,
     country: true,
+    segment: true,
     tags: true,
     timing: true,
   });
@@ -57,12 +58,12 @@ export function EventFilters({
   const hasActiveFilters =
     filters.search ||
     filters.countries?.length ||
-    filters.industries?.length ||
     filters.segments?.length ||
+    filters.industries?.length ||
     filters.timing?.length;
 
   return (
-    <aside className={cn('bg-surface rounded-xl border border-border p-5', className)}>
+    <aside className={cn('bg-surface rounded-[22px] p-5 shadow-sm ring-1 ring-black/[0.04] dark:ring-white/[0.06]', className)}>
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-2">
           <Filter className="w-5 h-5 text-text-muted" />
@@ -86,7 +87,7 @@ export function EventFilters({
           placeholder="Search events..."
           value={filters.search || ''}
           onChange={(e) => updateFilter('search', e.target.value || undefined)}
-          className="w-full pl-10 pr-4 py-2 bg-background border border-border rounded-lg text-text-primary placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+          className="w-full pl-10 pr-4 py-2 bg-background border border-transparent rounded-full text-text-primary placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
         />
         {filters.search && (
           <button
@@ -97,39 +98,6 @@ export function EventFilters({
           </button>
         )}
       </div>
-
-      {/* Segment Filter */}
-      {segments.length > 0 && (
-        <FilterSection
-          title="Segment"
-          isExpanded={expandedSections.segment}
-          onToggle={() => toggleSection('segment')}
-        >
-          <div className="space-y-2">
-            {segments.map((segment) => (
-              <label
-                key={segment}
-                className="flex items-center gap-2 cursor-pointer group"
-              >
-                <input
-                  type="checkbox"
-                  checked={filters.segments?.includes(segment) || false}
-                  onChange={() => toggleArrayFilter('segments', segment)}
-                  className="w-4 h-4 rounded border-border text-primary focus:ring-primary focus:ring-offset-0 cursor-pointer"
-                />
-                <span className={cn(
-                  "text-sm group-hover:text-text-primary transition-colors",
-                  segment === 'Security'
-                    ? 'text-red-600 dark:text-red-400 font-medium'
-                    : 'text-text-muted'
-                )}>
-                  {segment}
-                </span>
-              </label>
-            ))}
-          </div>
-        </FilterSection>
-      )}
 
       {/* Country Filter */}
       <FilterSection
@@ -157,33 +125,61 @@ export function EventFilters({
         </div>
       </FilterSection>
 
-      {/* Tags Filter */}
-      {tags.length > 0 && (
+      {/* Segment Filter (IT / Security) */}
+      {segments.length > 0 && (
         <FilterSection
-          title="Tags"
-          isExpanded={expandedSections.tags}
-          onToggle={() => toggleSection('tags')}
+          title="Segment"
+          isExpanded={expandedSections.segment}
+          onToggle={() => toggleSection('segment')}
         >
-          <div className="space-y-2 max-h-64 overflow-y-auto">
-            {tags.map((tag) => (
-              <label
-                key={tag}
-                className="flex items-center gap-2 cursor-pointer group"
-              >
+          <div className="space-y-2">
+            {segments.map((segment) => (
+              <label key={segment} className="flex items-center gap-2 cursor-pointer group">
                 <input
                   type="checkbox"
-                  checked={filters.industries?.includes(tag) || false}
-                  onChange={() => toggleArrayFilter('industries', tag)}
+                  checked={filters.segments?.includes(segment) || false}
+                  onChange={() => toggleArrayFilter('segments', segment)}
                   className="w-4 h-4 rounded border-border text-primary focus:ring-primary focus:ring-offset-0 cursor-pointer"
                 />
-                <span className="text-sm text-text-muted group-hover:text-text-primary transition-colors truncate">
-                  {tag}
+                <span className="text-sm text-text-muted group-hover:text-text-primary transition-colors">
+                  {segment}
                 </span>
               </label>
             ))}
           </div>
         </FilterSection>
       )}
+
+      {/* Tags Filter */}
+      <FilterSection
+        title="Tags"
+        isExpanded={expandedSections.tags}
+        onToggle={() => toggleSection('tags')}
+      >
+        <div className="space-y-2 max-h-64 overflow-y-auto">
+          {tags.map((tag) => (
+            <label
+              key={tag}
+              className="flex items-center gap-2 cursor-pointer group"
+            >
+              <input
+                type="checkbox"
+                checked={filters.industries?.includes(tag) || false}
+                onChange={() => toggleArrayFilter('industries', tag)}
+                className="w-4 h-4 rounded border-border text-primary focus:ring-primary focus:ring-offset-0 cursor-pointer"
+              />
+              <span className={cn(
+                "text-sm group-hover:text-text-primary transition-colors truncate",
+                tag === 'Potential customer event'
+                  ? 'text-amber-600 dark:text-amber-400 font-medium'
+                  : 'text-text-muted'
+              )}>
+                {tag}
+              </span>
+            </label>
+          ))}
+        </div>
+      </FilterSection>
 
       {/* Timing Filter */}
       <FilterSection

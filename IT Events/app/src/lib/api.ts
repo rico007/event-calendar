@@ -5,6 +5,23 @@
 import { supabase } from './supabase';
 import { Event } from './types';
 
+/** The calendar year the site presents (home page figures, title). Update at each year change. */
+export const CALENDAR_YEAR = 2027;
+
+/** Today's date as YYYY-MM-DD (local time), used to tell past from upcoming events. */
+function todayIso(): string {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+/**
+ * Set `timing` from the event's end date instead of trusting the stored value,
+ * which goes stale as events pass.
+ */
+function withTiming(event: Event): Event {
+  return { ...event, timing: event.end_date < todayIso() ? 'Past' : 'Future' };
+}
+
 /**
  * Fetch all events from the database
  */
@@ -19,17 +36,17 @@ export async function getEvents(): Promise<Event[]> {
     return [];
   }
 
-  return data || [];
+  return (data || []).map(withTiming);
 }
 
 /**
- * Fetch upcoming events (future events)
+ * Fetch upcoming events: those that have not ended yet, soonest first.
  */
 export async function getUpcomingEvents(limit?: number): Promise<Event[]> {
   let query = supabase
     .from('it_events')
     .select('*')
-    .eq('timing', 'Future')
+    .gte('end_date', todayIso())
     .order('start_date', { ascending: true });
 
   if (limit) {
@@ -43,7 +60,7 @@ export async function getUpcomingEvents(limit?: number): Promise<Event[]> {
     return [];
   }
 
-  return data || [];
+  return (data || []).map(withTiming);
 }
 
 /**
@@ -61,7 +78,7 @@ export async function getEventById(id: string): Promise<Event | null> {
     return null;
   }
 
-  return data;
+  return data ? withTiming(data) : null;
 }
 
 /**
@@ -107,23 +124,6 @@ export async function getTags(): Promise<string[]> {
 }
 
 /**
- * Get unique segments from all events
- */
-export async function getSegments(): Promise<string[]> {
-  const { data, error } = await supabase
-    .from('it_events')
-    .select('segment');
-
-  if (error) {
-    console.error('Error fetching segments:', error);
-    return [];
-  }
-
-  const segments = [...new Set(data?.map((e) => e.segment).filter(Boolean))];
-  return segments.sort();
-}
-
-/**
  * Get unique countries from all events
  */
 export async function getCountries(): Promise<string[]> {
@@ -141,23 +141,30 @@ export async function getCountries(): Promise<string[]> {
 }
 
 /**
- * Get event statistics
+ * Home page figures: number of events, countries and industries for events
+ * starting in CALENDAR_YEAR.
  */
 export async function getEventStats(): Promise<{
   totalEvents: number;
   totalCountries: number;
   totalIndustries: number;
 }> {
-  const { count } = await supabase
+  // Only events starting in the presented calendar year count towards the figures.
+  const { data, error } = await supabase
     .from('it_events')
-    .select('*', { count: 'exact', head: true });
+    .select('country, industry')
+    .gte('start_date', `${CALENDAR_YEAR}-01-01`)
+    .lte('start_date', `${CALENDAR_YEAR}-12-31`);
 
-  const industries = await getIndustries();
-  const countries = await getCountries();
+  if (error) {
+    console.error('Error fetching event stats:', error);
+    return { totalEvents: 0, totalCountries: 0, totalIndustries: 0 };
+  }
 
+  const rows = data || [];
   return {
-    totalEvents: count || 0,
-    totalCountries: countries.length,
-    totalIndustries: industries.length,
+    totalEvents: rows.length,
+    totalCountries: new Set(rows.map((r) => r.country).filter(Boolean)).size,
+    totalIndustries: new Set(rows.map((r) => r.industry).filter(Boolean)).size,
   };
 }

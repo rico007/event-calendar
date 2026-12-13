@@ -1,61 +1,75 @@
-/* Import Google Fonts - must come before Tailwind */
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+/* Fallback font for non-Apple devices (Apple devices render SF Pro via -apple-system).
+   Must come before Tailwind. */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap');
 
 @import "tailwindcss";
 
+/* Tie Tailwind's dark: variant to the site's theme toggle (.dark on <html>),
+   not to the operating system's colour scheme. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Design System Variables */
 :root {
-  /* Colors - Light Mode - IT Blue Theme */
-  --primary: #2563EB;
-  --primary-hover: #1D4ED8;
+  /* Colors - Light Mode */
+  /* Apple-inspired neutrals around the brand blue */
+  --primary: #4F46E5;
+  --primary-hover: #4338CA;
   --secondary: #0F172A;
-  --cta: #F59E0B;
-  --cta-hover: #D97706;
-  --background: #F8FAFC;
+  --cta: #F97316;
+  --cta-hover: #EA580C;
+  --background: #F5F5F7;
   --surface: #FFFFFF;
-  --text-primary: #1E293B;
-  --text-muted: #475569;
-  --border: #E2E8F0;
-  --border-hover: #CBD5E1;
+  --text-primary: #1D1D1F;
+  --text-muted: #6E6E73;
+  --border: #E3E3E8;
+  --border-hover: #D2D2D7;
+  --surface-elevated: #FFFFFF;
+  --nav-bg: rgba(251, 251, 253, 0.72);
 
-  /* Event Category Colors - IT & Security Sectors */
-  --category-cloud: #0EA5E9;
-  --category-ai: #8B5CF6;
-  --category-security: #EF4444;
-  --category-data: #10B981;
-  --category-devops: #6366F1;
-  --category-network: #EC4899;
-  --category-software: #14B8A6;
-  --category-hardware: #64748B;
-  --category-conference: #2563EB;
-  --category-tradefair: #0284C7;
-  --category-seminar: #7C3AED;
-  --category-default: #2563EB;
+  /* Event Category Colors */
+  --category-transport: #007BFF;
+  --category-rail: #FFC107;
+  --category-ecommerce: #FF7F50;
+  --category-supplychain: #007BFF;
+  --category-healthcare: #8E44AD;
+  --category-machinery: #8E44AD;
+  --category-food: #28A745;
+  --category-fashion: #17A2B8;
+  --category-agriculture: #8E44AD;
+  --category-automotive: #FFC107;
+  --category-technology: #17A2B8;
+  --category-special: #28A745;
 
   /* Shadows */
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  /* Soft, wide shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.04);
+  --shadow: 0 2px 8px -2px rgb(0 0 0 / 0.06);
+  --shadow-md: 0 4px 16px -4px rgb(0 0 0 / 0.08);
+  --shadow-lg: 0 12px 32px -8px rgb(0 0 0 / 0.12);
+  --shadow-xl: 0 24px 60px -16px rgb(0 0 0 / 0.18);
 
   /* Spacing */
-  --header-height: 72px;
+  --header-height: 52px;
   --sidebar-width: 280px;
 }
 
 /* Dark Mode */
 .dark {
-  --background: #0F172A;
-  --surface: #1E293B;
-  --text-primary: #F8FAFC;
-  --text-muted: #94A3B8;
-  --border: #334155;
-  --border-hover: #475569;
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
-  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+  --primary: #818CF8;
+  --primary-hover: #A5B4FC;
+  --background: #000000;
+  --surface: #1C1C1E;
+  --text-primary: #F5F5F7;
+  --text-muted: #A1A1A6;
+  --border: #2C2C2E;
+  --border-hover: #3A3A3C;
+  --surface-elevated: #2C2C2E;
+  --nav-bg: rgba(22, 22, 23, 0.72);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.4);
+  --shadow: 0 2px 8px -2px rgb(0 0 0 / 0.5);
+  --shadow-md: 0 4px 16px -4px rgb(0 0 0 / 0.6);
+  --shadow-lg: 0 12px 32px -8px rgb(0 0 0 / 0.7);
+  --shadow-xl: 0 24px 60px -16px rgb(0 0 0 / 0.8);
 }
 
 /* Tailwind Theme Configuration */
@@ -72,24 +86,31 @@
   --color-text-muted: var(--text-muted);
   --color-border: var(--border);
   --color-border-hover: var(--border-hover);
+  --color-surface-elevated: var(--surface-elevated);
 
-  /* Category Colors - IT & Security Sectors */
-  --color-category-cloud: var(--category-cloud);
-  --color-category-ai: var(--category-ai);
-  --color-category-security: var(--category-security);
-  --color-category-data: var(--category-data);
-  --color-category-devops: var(--category-devops);
-  --color-category-network: var(--category-network);
-  --color-category-software: var(--category-software);
-  --color-category-hardware: var(--category-hardware);
-  --color-category-conference: var(--category-conference);
-  --color-category-tradefair: var(--category-tradefair);
-  --color-category-seminar: var(--category-seminar);
-  --color-category-default: var(--category-default);
+  /* Category Colors */
+  --color-category-transport: var(--category-transport);
+  --color-category-rail: var(--category-rail);
+  --color-category-ecommerce: var(--category-ecommerce);
+  --color-category-supplychain: var(--category-supplychain);
+  --color-category-healthcare: var(--category-healthcare);
+  --color-category-machinery: var(--category-machinery);
+  --color-category-food: var(--category-food);
+  --color-category-fashion: var(--category-fashion);
+  --color-category-agriculture: var(--category-agriculture);
+  --color-category-automotive: var(--category-automotive);
+  --color-category-technology: var(--category-technology);
+  --color-category-special: var(--category-special);
 
   /* Typography */
-  --font-heading: 'Poppins', sans-serif;
-  --font-body: 'Open Sans', sans-serif;
+  --font-heading: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Instrument Sans', 'Helvetica Neue', sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Instrument Sans', 'Helvetica Neue', sans-serif;
+
+  /* Rounder corners everywhere (existing rounded-lg/xl/2xl classes pick these up) */
+  --radius-lg: 0.75rem;
+  --radius-xl: 1.125rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
 
   /* Shadows */
   --shadow-sm: var(--shadow-sm);
@@ -108,7 +129,9 @@ body {
   background: var(--background);
   color: var(--text-primary);
   font-family: var(--font-body);
-  line-height: 1.6;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  font-feature-settings: 'kern';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -116,7 +139,8 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   font-weight: 600;
-  line-height: 1.3;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
 }
 
 /* Accessibility - Reduced Motion */
@@ -158,11 +182,42 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Utility Classes */
 .glass {
-  background: rgba(255, 255, 255, 0.8);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: var(--nav-bg);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
 }
 
-.dark .glass {
-  background: rgba(15, 23, 42, 0.8);
+/* Large display headline: tight tracking, optical weight */
+.display {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+}
+
+/* Gradient text accent used sparingly in headlines */
+.text-gradient {
+  background: linear-gradient(90deg, #4F46E5 0%, #7C3AED 55%, #DB2777 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Staggered entrance: add .reveal and an inline animation-delay */
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+.reveal {
+  opacity: 0;
+  animation: reveal-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Card lift on hover */
+.lift {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lift:hover {
+  transform: translateY(-3px) scale(1.005);
+  box-shadow: var(--shadow-lg);
 }

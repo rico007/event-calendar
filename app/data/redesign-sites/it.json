@@ -1,0 +1,28 @@
+{
+  "dir": "IT Events",
+  "name": "IT & Security Events",
+  "short": "it",
+  "table": "it_events",
+  "submissions_table": "it_event_submissions",
+  "primary": "#4F46E5",
+  "primary_hover": "#4338CA",
+  "primary_dark": "#818CF8",
+  "primary_dark_hover": "#A5B4FC",
+  "gradient": "linear-gradient(90deg, #4F46E5 0%, #7C3AED 55%, #DB2777 100%)",
+  "eyebrow": "The {CALENDAR_YEAR} IT & security calendar",
+  "headline": "Every IT & security event.",
+  "intro": "The conferences and trade fairs that matter for IT, cybersecurity, cloud, data and AI\n            in Germany and Europe. Build your personal calendar, no registration required.",
+  "visitors": "1M+",
+  "sectors_label": "Segments",
+  "events_subtitle": "IT, cybersecurity, cloud and AI events across Europe.",
+  "privacy_url": "https://www.agiondis.com/datenschutzerklaerung/",
+  "imprint_url": "https://www.agiondis.com/impressum/",
+  "partner": {
+    "name": "Agiondis",
+    "url": "https://www.agiondis.com",
+    "logo": "/agiondis-logo.jpg",
+    "invert_in_dark": false,
+    "logo_height": "h-5"
+  },
+  "force_shared": true
+}

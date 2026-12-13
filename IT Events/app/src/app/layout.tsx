@@ -6,11 +6,11 @@ import { CalendarProvider } from '@/context/CalendarContext';
 import { Analytics } from '@vercel/analytics/next';
 
 export const metadata: Metadata = {
-  title: 'IT & Security Events 2026 | Tech Conferences & Trade Fairs in Europe',
+  title: 'IT & Security Events 2027 | Tech Conferences & Trade Fairs in Europe',
   description:
-    'Discover and subscribe to IT, cybersecurity, and technology events in Germany and Europe for 2026. Cloud, AI, security, data conferences and trade fairs.',
+    'Discover and subscribe to IT, cybersecurity, and technology events in Germany and Europe for 2027. Cloud, AI, security, data conferences and trade fairs.',
   keywords: [
-    'IT events 2026',
+    'IT events 2027',
     'technology conferences',
     'cybersecurity events',
     'cloud computing conferences',
@@ -19,8 +19,8 @@ export const metadata: Metadata = {
     'tech trade fairs',
   ],
   openGraph: {
-    title: 'IT & Security Events 2026',
-    description: 'Discover IT and cybersecurity events in Germany & Europe for 2026',
+    title: 'IT & Security Events 2027',
+    description: 'Discover IT and cybersecurity events in Germany & Europe for 2027',
     type: 'website',
   },
 };
@@ -38,7 +38,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-background text-text-primary antialiased">
         <CalendarProvider>
           <Header />
-          <div className="pt-24">
+          <div className="pt-[52px]">
             <TeamBanner />
           </div>
           <main>{children}</main>

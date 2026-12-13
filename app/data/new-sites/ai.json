@@ -1,0 +1,51 @@
+{
+  "dir": "AI Events",
+  "name": "AI Events",
+  "short": "ai",
+  "label": "AI",
+  "label_title": "AI",
+  "site_url": "https://ai-events-app.vercel.app",
+  "intro": "The conferences, summits and expos that matter for artificial intelligence, machine learning\n            and data in Germany and Europe. Build your personal calendar, no registration required.",
+  "events_subtitle": "Artificial intelligence, machine learning and data events across Europe.",
+  "privacy_url": "https://logivalue.com/data-security",
+  "imprint_url": "https://logivalue.com/imprint",
+  "colors": {
+    "primary": "#7C3AED",
+    "primary_hover": "#6D28D9",
+    "primary_dark": "#A78BFA",
+    "primary_dark_hover": "#C4B5FD",
+    "gradient": "linear-gradient(90deg, #7C3AED 0%, #2563EB 50%, #06B6D4 100%)"
+  },
+  "categories": {
+    "Conference": "#0A84FF",
+    "Summit": "#BF5AF2",
+    "Trade Fair": "#FF9F0A",
+    "Expo": "#FF9F0A",
+    "Forum": "#30B0C7",
+    "Congress": "#34C759"
+  },
+  "tags": [
+    "Generative AI",
+    "Machine Learning",
+    "Data Science",
+    "AI Engineering",
+    "AI Agents",
+    "AI Regulation",
+    "AI in Industry",
+    "Computer Vision",
+    "NLP",
+    "Robotics",
+    "AI Infrastructure",
+    "Responsible AI",
+    "Startups & Investors",
+    "Research"
+  ],
+  "partner": {
+    "name": "Logivalue",
+    "url": "https://logivalue.com",
+    "logo": "/logivalue-logo.png",
+    "logo_source": "app/public/logivalue-logo.png",
+    "logo_class": "h-5 w-auto dark:invert"
+  },
+  "metadata_ts": "export const metadata: Metadata = {\n  title: 'AI Events 2027 | Artificial Intelligence Conferences in Europe',\n  description:\n    'Discover and subscribe to artificial intelligence, machine learning and data conferences in Germany and Europe for 2027.',\n  keywords: [\n    'AI events 2027',\n    'AI conferences Europe',\n    'machine learning conferences',\n    'generative AI summit',\n    'data science events',\n    'KI Konferenz 2027',\n    'AI events Germany',\n  ],\n  openGraph: {\n    title: 'AI Events 2027',\n    description: 'Discover and subscribe to artificial intelligence, machine learning and data conferences in Germany and Europe for 2027.',\n    type: 'website',\n  },\n};"
+}
