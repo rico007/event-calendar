@@ -1,0 +1,27 @@
+{
+  "dir": "Real Estate",
+  "name": "Real Estate Events",
+  "short": "real estate",
+  "table": "realestate_events",
+  "submissions_table": "realestate_event_submissions",
+  "primary": "#047857",
+  "primary_hover": "#065F46",
+  "primary_dark": "#10B981",
+  "primary_dark_hover": "#34D399",
+  "gradient": "linear-gradient(90deg, #047857 0%, #0D9488 50%, #D97706 100%)",
+  "eyebrow": "The {CALENDAR_YEAR} real estate calendar",
+  "headline": "Every real estate event.",
+  "intro": "The expos, summits and investor forums that matter for commercial and residential property,\n            PropTech and real estate investment in Germany and Europe. Build your personal calendar, no registration required.",
+  "visitors": "500K+",
+  "sectors_label": "Sectors",
+  "events_subtitle": "Commercial, residential, PropTech and investment events across Europe.",
+  "privacy_url": "https://the-strategists-network.com/privacy-policy/",
+  "imprint_url": "https://the-strategists-network.com/imprint/",
+  "partner": {
+    "name": "Logivalue",
+    "url": "https://logivalue.com",
+    "logo": "/logivalue-logo.png",
+    "invert_in_dark": true
+  },
+  "force_shared": true
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "name": "BAU 2027",
+    "start_date": "2027-01-11",
+    "end_date": "2027-01-15",
+    "location": "Messe Muenchen, Munich",
+    "country": "Germany",
+    "website_url": "https://bau-muenchen.com/en/",
+    "description": "BAU is the biennial world's leading trade fair for architecture, materials and building systems. It covers construction, building products, digital construction and sustainability topics for architects, developers and planners.",
+    "visitor_count": null,
+    "industry": "Construction & Development",
+    "tags": [
+      "Construction",
+      "Architecture",
+      "Developers",
+      "Building Materials"
+    ],
+    "source_url": "https://bau-muenchen.com/en/",
+    "confidence": "high",
+    "notes": "Dates confirmed on official page; venue (Messe Muenchen) per organizer listings; no visitor figure on page."
+  },
+  {
+    "name": "Die Logistik-Immobilie 2027",
+    "start_date": "2027-02-02",
+    "end_date": "2027-02-03",
+    "location": "Handelsblatt Townhall, Duesseldorf",
+    "country": "Germany",
+    "website_url": "https://live.handelsblatt.com/event/die-logistik-immobilie/",
+    "description": "Annual Euroforum conference on logistics real estate under the theme resilience as the new return. Topics include market data, investment criteria for 2027, power availability and AI in operations, with a site visit to a Mercedes-Benz plant.",
+    "visitor_count": null,
+    "industry": "Industrial & Logistics RE",
+    "tags": [
+      "Logistics",
+      "Industrial",
+      "Investment",
+      "Conference"
+    ],
+    "source_url": "https://live.handelsblatt.com/event/die-logistik-immobilie/",
+    "confidence": "high",
+    "notes": "Organizer Euroforum / Handelsblatt Media Group. Distinct from ZIA Tag der Logistikimmobilie."
+  },
+  {
+    "name": "Immobilienforum Hamburg 2027",
+    "start_date": "2027-02-18",
+    "end_date": "2027-02-18",
+    "location": "Hamburg (venue not stated)",
+    "country": "Germany",
+    "website_url": "https://www.managementcircle.de/thema/immobilienforum-hamburg.html",
+    "description": "13th edition of the Management Circle conference on the Hamburg real estate market. It covers housing construction, urban development, financing, offices and existing stock, plus senior living and AI.",
+    "visitor_count": null,
+    "industry": "Commercial Real Estate",
+    "tags": [
+      "Market Outlook",
+      "Urban Development",
+      "Investment",
+      "Hamburg"
+    ],
+    "source_url": "https://www.managementcircle.de/thema/immobilienforum-hamburg.html",
+    "confidence": "high",
+    "notes": "Venue not visible on fetched page."
+  },
+  {
+    "name": "Construction Summit 2027",
+    "start_date": "2027-04-14",
+    "end_date": "2027-04-15",
+    "location": "Hamburg (venue not stated)",
+    "country": "Germany",
+    "website_url": "https://constructionsummit.eu",
+    "description": "Two-day trade fair and conference on digitalization, sustainability and innovation in construction. Topics include AI, BIM, lean construction and green building, with exhibitors, start-ups and C-level decision makers.",
+    "visitor_count": null,
+    "industry": "Construction & Development",
+    "tags": [
+      "Construction",
+      "BIM",
+      "Digitalization",
+      "Sustainability"
+    ],
+    "source_url": "https://constructionsummit.eu",
+    "confidence": "high",
+    "notes": "Organizer Trailblazer Summits GmbH. Runs on the same dates as PropTech Summit Hamburg per tradefairdates listing, probably co-located; check before merging."
+  },
+  {
+    "name": "19. Hotelimmobilien-Kongress (Hotel Real Estate Congress) 2027",
+    "start_date": "2027-05-31",
+    "end_date": "2027-06-01",
+    "location": "Atlantic Hotel, Frankfurt am Main",
+    "country": "Germany",
+    "website_url": "https://www.heuer-dialog.de/veranstaltungen/11743/19-hotelimmobilien-kongress",
+    "description": "Annual congress for the hotel and real estate industry organized by Heuer Dialog. It brings together hotel operators, investors and developers to discuss hotel investment and operations.",
+    "visitor_count": null,
+    "industry": "Hospitality & Hotel",
+    "tags": [
+      "Hotel Real Estate",
+      "Investment",
+      "Operators",
+      "Conference"
+    ],
+    "source_url": "https://www.deka-immobilien.de/en/about-us/events/",
+    "confidence": "medium",
+    "notes": "Dates and venue taken from the Deka Immobilien events page; the Heuer Dialog page itself shows only an early-bird deadline of 2027-02-21."
+  },
+  {
+    "name": "Konferenz Real Estate Investment und Asset Management 2027",
+    "start_date": "2027-05-11",
+    "end_date": "2027-05-11",
+    "location": "HSLU Campus Zug-Rotkreuz, Rotkreuz",
+    "country": "Switzerland",
+    "website_url": "https://www.hslu.ch/en/lucerne-school-of-business/calendar/events/2027/05/11/konferenz-real-estate-investment-und-asset-management",
+    "description": "Conference of the Lucerne University of Applied Sciences and Arts (IFZ) on direct and indirect real estate and infrastructure investment. It presents an annual study on institutional investors' real estate activities and targets pension funds, insurers and asset managers.",
+    "visitor_count": null,
+    "industry": "Real Estate Investment",
+    "tags": [
+      "Investors",
+      "Asset Management",
+      "Pension Funds",
+      "Switzerland"
+    ],
+    "source_url": "https://www.hslu.ch/en/lucerne-school-of-business/calendar/events/2027/05/11/konferenz-real-estate-investment-und-asset-management",
+    "confidence": "high",
+    "notes": "University-run but practitioner-oriented; programme not yet announced."
+  },
+  {
+    "name": "4th Frankfurt School Real Estate Day 2027",
+    "start_date": "2027-09-07",
+    "end_date": "2027-09-07",
+    "location": "Frankfurt (venue not stated)",
+    "country": "Germany",
+    "website_url": "https://www.frankfurt-school.de/en/events/fourth-frankfurt-school-real-estate-day",
+    "description": "One-day conference of the Frankfurt School of Finance & Management on real estate finance, capital markets and investment strategies. It brings together experts, investors, lenders and academics, with sessions in German and English.",
+    "visitor_count": null,
+    "industry": "Real Estate Finance",
+    "tags": [
+      "Finance",
+      "Capital Markets",
+      "Investors",
+      "Academia"
+    ],
+    "source_url": "https://www.frankfurt-school.de/en/events/fourth-frankfurt-school-real-estate-day",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "name": "Deutscher Verwaltertag 2027",
+    "start_date": "2027-09-16",
+    "end_date": "2027-09-17",
+    "location": "Estrel Berlin, Berlin",
+    "country": "Germany",
+    "website_url": "https://vdiv.de/veranstaltung/kongress-2227",
+    "description": "Central annual congress of the German property management industry run by VDIV. It covers regulatory changes, economic challenges and digital transformation, with a trade fair of over 150 companies on more than 3,000 sqm.",
+    "visitor_count": null,
+    "industry": "Property Management",
+    "tags": [
+      "Property Management",
+      "Residential",
+      "Regulation",
+      "Trade Fair"
+    ],
+    "source_url": "https://vdiv.de/veranstaltung/kongress-2227",
+    "confidence": "high",
+    "notes": "No visitor figure on the page."
+  },
+  {
+    "name": "24. Muensteraner Verwalterkonferenz 2027",
+    "start_date": "2027-01-21",
+    "end_date": "2027-01-22",
+    "location": "Moevenpick Hotel Muenster, Muenster",
+    "country": "Germany",
+    "website_url": "https://bvi-verwalter.de/veranstaltungen/2027/muensteraner-verwalterkonferenz-2027/",
+    "description": "Annual conference of the BVI federation of property managers focused on condominium and tenancy law and recent BGH rulings. It includes an exhibition and the BVI Golden Awards Night.",
+    "visitor_count": null,
+    "industry": "Property Management",
+    "tags": [
+      "Property Management",
+      "Law",
+      "Residential",
+      "Conference"
+    ],
+    "source_url": "https://bvi-verwalter.de/veranstaltungen/2027/muensteraner-verwalterkonferenz-2027/",
+    "confidence": "high",
+    "notes": "Mostly member-oriented training event."
+  },
+  {
+    "name": "VDIV Wintertagung 2027",
+    "start_date": "2027-01-24",
+    "end_date": "2027-01-28",
+    "location": "Hotel Salzburger Hof, Leogang",
+    "country": "Austria",
+    "website_url": "https://vdiv.de/wintertagung",
+    "description": "Continuing-education event of the German property managers association VDIV combining legal and technical lectures with networking in an alpine setting. Topics include maintenance measures, tenancy law and condominium law.",
+    "visitor_count": null,
+    "industry": "Property Management",
+    "tags": [
+      "Property Management",
+      "Training",
+      "Law",
+      "Networking"
+    ],
+    "source_url": "https://vdiv.de/wintertagung",
+    "confidence": "high",
+    "notes": "Program runs 24 to 28 January, 29 January is departure day. Held in Austria but aimed at German managers."
+  },
+  {
+    "name": "WIM Wiener Immobilien Messe 2027",
+    "start_date": "2027-03-13",
+    "end_date": "2027-03-14",
+    "location": "VIECON - Vienna Congress & Convention Center, Vienna",
+    "country": "Austria",
+    "website_url": null,
+    "description": "Consumer property fair in Vienna for people looking to buy or rent homes and for sellers and landlords. Exhibitors cover property listings, construction services, financing, subsidies and legal and tax advice, with expert talks.",
+    "visitor_count": null,
+    "industry": "Residential Real Estate",
+    "tags": [
+      "Residential",
+      "Consumer Fair",
+      "Austria",
+      "Brokers"
+    ],
+    "source_url": "https://www.messen.de/de/16134/wien/wim/info",
+    "confidence": "medium",
+    "notes": "No official website found; messen.de lists VIECON as venue while another listing names Messe Wien. Organizer Austrian Exhibition Experts GmbH. WIM 2026 was reportedly postponed to 2027."
+  },
+  {
+    "name": "MIM Muenchner Immobilien Messe 2027",
+    "start_date": "2027-03-12",
+    "end_date": "2027-03-14",
+    "location": "Munich (venue unconfirmed)",
+    "country": "Germany",
+    "website_url": null,
+    "description": "Regional consumer property fair in Munich covering buying, selling, financing and building of residential property. Exhibitors include brokers, developers and financing providers.",
+    "visitor_count": null,
+    "industry": "Residential Real Estate",
+    "tags": [
+      "Residential",
+      "Consumer Fair",
+      "Brokers",
+      "Munich"
+    ],
+    "source_url": "https://www.messen.de/de/1096/branche/immobilien?page=2",
+    "confidence": "medium",
+    "notes": "Dates from messen.de listing; no official page fetched and venue differs between sources."
+  },
+  {
+    "name": "JIB 2027 Jahreskongress Immobilienbewertung",
+    "start_date": "2027-01-28",
+    "end_date": "2027-01-29",
+    "location": "Bonn",
+    "country": "Germany",
+    "website_url": "https://shop.sprengnetter.de/JIB2027",
+    "description": "Annual congress on real estate valuation organized by Sprengnetter. It addresses valuation practice, market data and methods for appraisers and valuers.",
+    "visitor_count": null,
+    "industry": "Property Valuation",
+    "tags": [
+      "Valuation",
+      "Appraisal",
+      "Conference"
+    ],
+    "source_url": "https://www.haufe.de/immobilien/wirtschaft-politik/immobilien-veranstaltungen-und-events_84342_431772.html",
+    "confidence": "medium",
+    "notes": "Official Sprengnetter page returned 403; dates and city seen on the Haufe events calendar. Description kept generic."
+  }
+]

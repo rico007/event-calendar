@@ -18,6 +18,8 @@ Usage:
     python3 app/scripts/port_redesign.py <site-config.json> [--dry-run]
 
 The config file describes one site; see data/redesign-sites/*.json.
+Set "force_shared": true in a config to copy the shared components even when the
+site's copy differs from the template (only after checking the diff by hand).
 """
 from __future__ import annotations
 
@@ -151,8 +153,20 @@ def team_banner(site_src: Path, c: dict) -> str:
     """Logistics TeamBanner layout with the site's own curators and partner logo."""
     logi = (LOGI / "components/layout/TeamBanner.tsx").read_text()
     own = (site_src / "components/layout/TeamBanner.tsx").read_text()
-    members = re.search(r"const TEAM_MEMBERS = \[.*?\n\];", own, re.S).group(0)
-    text = re.sub(r"const TEAM_MEMBERS = \[.*?\n\];", lambda _: members, logi, flags=re.S)
+    found = re.search(r"const TEAM_MEMBERS = \[.*?\n\];", own, re.S)
+    if found:
+        text = re.sub(r"const TEAM_MEMBERS = \[.*?\n\];", lambda _: found.group(0), logi, flags=re.S)
+    else:
+        # Site has no curators: keep only the "powered by" mark.
+        text = re.sub(r"const TEAM_MEMBERS = \[.*?\n\];\n\n", "", logi, flags=re.S)
+        text = re.sub(r"/\*\*\n \* Round team photo.*?\n}\n\n", "", text, flags=re.S)
+        text = re.sub(r"\s*\{/\* Curators \*/\}.*?aria-hidden=\"true\" />\n", "\n", text, flags=re.S)
+        text = text.replace(" * Slim credit line under the navigation: overlapping curator photos,\n"
+                            " * curator names linking to LinkedIn (job title shown on hover), and the\n"
+                            " * \"powered by logivalue\" mark.",
+                            " * Slim credit line under the navigation with the \"powered by\" mark.")
+        if "TEAM_MEMBERS" in text or "TeamPhoto" in text:
+            sys.exit("TeamBanner: could not remove the curator block cleanly")
     p = c["partner"]
     text = sub_exact(text, 'href="https://logivalue.com"', f'href="{p["url"]}"', "TeamBanner")
     text = sub_exact(text, 'src="/logivalue-logo.png"', f'src="{p["logo"]}"', "TeamBanner")
@@ -184,7 +198,8 @@ def main() -> None:
 
     for rel in SHARED:
         orig, mine = original(rel), (site_src / rel).read_text()
-        if orig is not None and mine == orig:
+        # force_shared: the site's edits were reviewed by hand and are safe to replace.
+        if c.get("force_shared") or (orig is not None and mine == orig):
             out[rel] = strip_focus(rel, (LOGI / rel).read_text())
         else:
             print(f"  MANUAL: {rel} is customised on this site; not copied")

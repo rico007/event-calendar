@@ -1,0 +1,136 @@
+'use client';
+
+import { useState } from 'react';
+import { Calendar, MapPin, Users, ExternalLink, Plus, Check, Loader2 } from 'lucide-react';
+import { cn, formatDateRange, formatVisitorCount, truncate } from '@/lib/utils';
+import { Event, getCategoryColor } from '@/lib/types';
+import { useCalendar } from '@/context/CalendarContext';
+import { DateTile } from './DateTile';
+
+interface EventCardWithCalendarProps {
+  event: Event;
+  onSelect?: (event: Event) => void;
+  isSelected?: boolean;
+}
+
+export function EventCardWithCalendar({ event, onSelect, isSelected }: EventCardWithCalendarProps) {
+  const { isEventInCalendar, addEvent, removeEvent } = useCalendar();
+  const [isUpdating, setIsUpdating] = useState(false);
+
+  const categoryColor = getCategoryColor(event.industry);
+  const visitorCount = formatVisitorCount(event.visitor_count);
+  const dateRange = formatDateRange(event.start_date, event.end_date);
+  const inCalendar = isEventInCalendar(event.id);
+
+  const handleCalendarToggle = async (e: React.MouseEvent) => {
+    e.stopPropagation();
+    setIsUpdating(true);
+
+    if (inCalendar) {
+      await removeEvent(event.id);
+    } else {
+      await addEvent(event.id);
+    }
+
+    setIsUpdating(false);
+  };
+
+  return (
+    <article
+      onClick={() => onSelect?.(event)}
+      className={cn(
+        'lift group relative bg-surface rounded-[22px] p-5 cursor-pointer shadow-sm ring-1 ring-black/[0.04] dark:ring-white/[0.06]',
+        isSelected && 'ring-2 ring-primary'
+      )}
+    >
+      {/* Logo or Date Tile */}
+      <div className="flex items-start gap-4">
+        <DateTile startDate={event.start_date} logoUrl={event.focus_area} alt={`${event.name} logo`} />
+
+        {/* Content */}
+        <div className="flex-1 min-w-0">
+          <h3 className="font-heading font-semibold text-text-primary text-[17px] leading-snug tracking-tight mb-1 pr-8 group-hover:text-primary transition-colors">
+            {event.name}
+          </h3>
+
+          {/* Location */}
+          <div className="flex items-center gap-1.5 text-text-muted text-sm mb-2">
+            <MapPin className="w-4 h-4 flex-shrink-0" />
+            <span className="truncate">{event.location}</span>
+          </div>
+
+          {/* Tags */}
+          <div className="flex flex-wrap gap-2 mb-3">
+            <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-medium bg-background text-text-muted">
+              <span className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: categoryColor }} />
+              {event.industry}
+            </span>
+            {event.characteristic && (
+              <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-background text-text-muted">
+                {event.characteristic}
+              </span>
+            )}
+          </div>
+
+          {/* Description */}
+          {event.description && (
+            <p className="text-text-muted text-sm line-clamp-2 mb-3">
+              {truncate(event.description, 150)}
+            </p>
+          )}
+
+          {/* Footer */}
+          <div className="flex items-center justify-between text-sm">
+            <div className="flex items-center gap-1 text-text-muted">
+              <Calendar className="w-4 h-4" />
+              <span>{dateRange}</span>
+            </div>
+
+            <div className="flex items-center gap-3">
+              {visitorCount && (
+                <div className="flex items-center gap-1 text-text-muted">
+                  <Users className="w-4 h-4" />
+                  <span>{visitorCount}</span>
+                </div>
+              )}
+
+              {event.website_url && (
+                <a
+                  href={event.website_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="text-primary hover:text-primary-hover transition-colors cursor-pointer"
+                  aria-label={`Visit ${event.name} website`}
+                >
+                  <ExternalLink className="w-4 h-4" />
+                </a>
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Add to Calendar Button */}
+      <button
+        onClick={handleCalendarToggle}
+        disabled={isUpdating}
+        className={cn(
+          'absolute top-4 right-4 w-8 h-8 inline-flex items-center justify-center rounded-full transition-all duration-200 cursor-pointer',
+          inCalendar
+            ? 'bg-green-500 text-white hover:bg-green-600'
+            : 'bg-background text-text-muted hover:bg-primary hover:text-white hover:scale-110'
+        )}
+        aria-label={inCalendar ? 'Remove from calendar' : 'Add to calendar'}
+      >
+        {isUpdating ? (
+          <Loader2 className="w-4 h-4 animate-spin" />
+        ) : inCalendar ? (
+          <Check className="w-4 h-4" />
+        ) : (
+          <Plus className="w-4 h-4" />
+        )}
+      </button>
+    </article>
+  );
+}
