@@ -6,8 +6,8 @@
 const { createClient } = require('@supabase/supabase-js');
 
 // Supabase configuration
-const supabaseUrl = 'https://chdbssstiuvxlaqczjtr.supabase.co';
-const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNoZGJzc3N0aXV2eGxhcWN6anRyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc3OTU0NjksImV4cCI6MjA4MzM3MTQ2OX0.scOdAhwk_khptZJe0nbPXdIVu9Q6ZT4UxNBH_LQtD2E';
+const { getSupabaseConfig } = require('./supabase-env');
+const { url: supabaseUrl, anonKey: supabaseKey } = getSupabaseConfig();
 
 const supabase = createClient(supabaseUrl, supabaseKey);
 
@@ -28,11 +28,51 @@ const logoMappings = [
   { pattern: /windenergy.*hamburg/i, logo: 'https://www.windenergyhamburg.com/fileadmin/_processed_/5/1/csm_we_header-start_neu_02f4d20818.jpg' },
 
   // Hydrogen events
+  { pattern: /hydrogen.*technology.*expo/i, logo: 'https://www.hydrogen-worldexpo.com/wp-content/themes/hydrogen/logo.svg' },
   { pattern: /hydrogen.*dialogue/i, logo: 'https://www.ees-europe.com/wc/website/logo' },
   { pattern: /hydrogen.*fuel.*cell/i, logo: 'https://www.h2fc-fair.com/hfc2026/images/H2FC-logo.png' },
   { pattern: /hydrogen.*summit/i, logo: 'https://www.world-hydrogen-summit.com/wp-content/themes/whs/img/logo.svg' },
   { pattern: /hydrogen.*week/i, logo: 'https://www.world-hydrogen-summit.com/wp-content/themes/whs/img/logo.svg' },
   { pattern: /wasserstoff/i, logo: 'https://www.world-hydrogen-summit.com/wp-content/themes/whs/img/logo.svg' },
+
+  // NEW EVENTS - Wind
+  { pattern: /windeurope.*annual/i, logo: 'https://windeurope.org/wp-content/themes/flavor/img/logo-windeurope.svg' },
+  { pattern: /fowt.*floating/i, logo: 'https://fowt-conferences.com/wp-content/uploads/2023/06/logo-fowt.png' },
+  { pattern: /floating.*offshore.*wind/i, logo: 'https://www.renewableuk.com/images/RenewableUK-logo.svg' },
+
+  // NEW EVENTS - Heat Pump & District Heating
+  { pattern: /chillventa/i, logo: 'https://www.chillventa.de/img/chillventa-logo.svg' },
+  { pattern: /heat.*pump.*summit/i, logo: 'https://www.hp-summit.de/img/hp-summit-logo.svg' },
+  { pattern: /heatexpo/i, logo: 'https://www.heat-expo.de/img/heatexpo-logo.svg' },
+  { pattern: /euroheat.*power/i, logo: 'https://www.euroheat.org/wp-content/themes/flavor/img/euroheat-logo.svg' },
+  { pattern: /iea.*heat.*pump/i, logo: 'https://hpc2026.org/wp-content/uploads/2024/hpc2026-logo.png' },
+  { pattern: /hthp.*symposium/i, logo: 'https://hthp-symposium.org/wp-content/uploads/2023/hthp-logo.png' },
+
+  // NEW EVENTS - Biogas & Biomass
+  { pattern: /biogas.*convention/i, logo: 'https://www.biogas.org/logo/fachverband-biogas-logo.svg' },
+  { pattern: /eubce|european.*biomass/i, logo: 'https://www.eubce.com/wp-content/uploads/2024/eubce-logo.png' },
+
+  // NEW EVENTS - Carbon Capture
+  { pattern: /carbon.*capture.*summit/i, logo: 'https://www.carboncaptureeuropesummit.com/logo.svg' },
+  { pattern: /carbon.*capture.*expo/i, logo: 'https://www.carboncapture-expo.com/img/logo.svg' },
+
+  // NEW EVENTS - Smart Grid & Utilities
+  { pattern: /future.*utilities/i, logo: 'https://futureofutilities.com/wp-content/themes/fou/logo.svg' },
+  { pattern: /futuregrid.*innovation/i, logo: 'https://www.edsoforsmartgrids.eu/logo/edso-logo.svg' },
+  { pattern: /future.*grid.*ai.*data/i, logo: 'https://www.fgdc-europe.com/logo.svg' },
+  { pattern: /vehicle.*grid/i, logo: 'https://www.vehicle-2-grid.eu/logo/v2g-logo.svg' },
+
+  // NEW EVENTS - General Energy
+  { pattern: /greentech.*festival/i, logo: 'https://greentechfestival.com/wp-content/themes/gtf/logo.svg' },
+  { pattern: /handelsblatt.*energy|handelsblatt.*energie/i, logo: 'https://www.handelsblatt.com/images/handelsblatt-logo.svg' },
+
+  // NEW EVENTS - Switzerland
+  { pattern: /new.*energy.*investor/i, logo: 'https://investorsummit.ch/logo/neis-logo.svg' },
+  { pattern: /innovation.*forum.*energy|innovationsforum.*energie/i, logo: 'https://www.innovationsforum-energie.ch/logo.svg' },
+  { pattern: /powertage/i, logo: 'https://www.powertage.ch/logo/powertage-logo.svg' },
+
+  // NEW EVENTS - E-Mobility
+  { pattern: /electric.*hybrid.*vehicle/i, logo: 'https://www.evtechexpo.eu/img/ev-tech-logo.svg' },
 
   // Other major events
   { pattern: /husum.*wind/i, logo: 'https://messehusum.de/wp-content/uploads/2023/03/logo-husum-wind.svg' },

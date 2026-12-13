@@ -1,0 +1,21 @@
+{
+  "dir": "Energy",
+  "name": "Energy Events",
+  "short": "energy",
+  "table": "energy_events",
+  "submissions_table": "energy_event_submissions",
+  "primary": "#059669",
+  "primary_hover": "#047857",
+  "primary_dark": "#10B981",
+  "primary_dark_hover": "#34D399",
+  "gradient": "linear-gradient(90deg, #059669 0%, #0EA5E9 55%, #6366F1 100%)",
+  "eyebrow": "The {CALENDAR_YEAR} energy calendar",
+  "headline": "Every energy event.",
+  "intro": "The fairs, congresses and summits that matter for renewables, grids, storage and hydrogen in\n            Germany and Europe. Build your personal calendar, no registration required.",
+  "visitors": "500K+",
+  "sectors_label": "Sectors",
+  "events_subtitle": "Renewable energy, grid, storage and hydrogen events across Europe.",
+  "privacy_url": "https://www.agiondis.com/datenschutzerklaerung/",
+  "imprint_url": "https://www.agiondis.com/impressum/",
+  "partner": {"name": "Agiondis", "url": "https://www.agiondis.com", "logo": "/agiondis-logo.jpg", "invert_in_dark": false, "logo_height": "h-5"}
+}
