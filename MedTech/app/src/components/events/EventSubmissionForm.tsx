@@ -81,6 +81,9 @@ export function EventSubmissionForm({ onClose }: EventSubmissionFormProps) {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    // Hidden spam-trap field; people leave it empty.
+    const trap = (e.currentTarget as HTMLFormElement).elements.namedItem('company_url') as HTMLInputElement | null;
+    const honeypot = trap?.value ?? '';
     setIsSubmitting(true);
     setError(null);
 
@@ -90,6 +93,7 @@ export function EventSubmissionForm({ onClose }: EventSubmissionFormProps) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...formData,
+          company_url: honeypot,
           tags: selectedTags.join(', '),
         }),
       });
@@ -158,6 +162,13 @@ export function EventSubmissionForm({ onClose }: EventSubmissionFormProps) {
 
         {/* Form */}
         <form onSubmit={handleSubmit} className="flex-1 overflow-y-auto p-6">
+          {/* Spam trap: hidden from people, bots tend to fill it in. */}
+          <div aria-hidden="true" style={{ position: 'absolute', left: '-10000px', width: 1, height: 1, overflow: 'hidden' }}>
+            <label>
+              Company website
+              <input type="text" name="company_url" tabIndex={-1} autoComplete="off" defaultValue="" />
+            </label>
+          </div>
           <div className="space-y-6">
             {/* Submitter Info Section */}
             <div className="space-y-4">

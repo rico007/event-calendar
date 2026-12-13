@@ -5,7 +5,6 @@
 
 import { supabase } from './supabase';
 import { Event } from './types';
-import { generateToken } from './utils';
 
 export interface PersonalCalendar {
   id: string;
@@ -16,141 +15,126 @@ export interface PersonalCalendar {
 }
 
 /**
- * Create a new personal calendar
+ * Site key the database uses to pick this site's calendar tables.
+ * All access goes through token-checked database functions (cal_*), so a
+ * visitor can only read or change the calendar whose secret token they hold.
+ */
+const CALENDAR_SITE = 'it';
+
+/**
+ * Create a new personal calendar. The database generates the secret token.
  */
 export async function createPersonalCalendar(name?: string): Promise<PersonalCalendar | null> {
-  const token = generateToken(12);
+  const { data, error } = await supabase.rpc('cal_create', {
+    p_site: CALENDAR_SITE,
+    p_name: name ?? null,
+  });
 
-  const { data, error } = await supabase
-    .from('it_personal_calendars')
-    .insert({ token, name: name || null })
-    .select()
-    .single();
-
-  if (error) {
+  if (error || !data) {
     console.error('Error creating calendar:', error);
     return null;
   }
 
-  return data;
+  return data as PersonalCalendar;
 }
 
 /**
- * Get a personal calendar by token
+ * Get a personal calendar by token, or null if the token is unknown.
  */
 export async function getCalendarByToken(token: string): Promise<PersonalCalendar | null> {
-  const { data, error } = await supabase
-    .from('it_personal_calendars')
-    .select('*')
-    .eq('token', token)
-    .single();
+  const { data, error } = await supabase.rpc('cal_get', { p_site: CALENDAR_SITE, p_token: token });
 
   if (error) {
     console.error('Error fetching calendar:', error);
     return null;
   }
 
-  return data;
+  return (data as PersonalCalendar | null) ?? null;
 }
 
 /**
  * Update calendar name
  */
 export async function updateCalendarName(token: string, name: string): Promise<boolean> {
-  const { error } = await supabase
-    .from('it_personal_calendars')
-    .update({ name })
-    .eq('token', token);
+  const { data, error } = await supabase.rpc('cal_rename', {
+    p_site: CALENDAR_SITE,
+    p_token: token,
+    p_name: name,
+  });
 
   if (error) {
     console.error('Error updating calendar:', error);
     return false;
   }
 
-  return true;
+  return data === true;
 }
 
 /**
- * Add an event to a personal calendar
+ * Add an event to a personal calendar (adding it twice is fine).
  */
 export async function addEventToCalendar(calendarToken: string, eventId: string): Promise<boolean> {
-  // First get the calendar ID
-  const calendar = await getCalendarByToken(calendarToken);
-  if (!calendar) return false;
-
-  const { error } = await supabase
-    .from('it_calendar_events')
-    .insert({ calendar_id: calendar.id, event_id: eventId });
+  const { data, error } = await supabase.rpc('cal_add_event', {
+    p_site: CALENDAR_SITE,
+    p_token: calendarToken,
+    p_event_id: eventId,
+  });
 
   if (error) {
-    // Ignore duplicate errors
-    if (error.code === '23505') return true;
     console.error('Error adding event to calendar:', error);
     return false;
   }
 
-  return true;
+  return data === true;
 }
 
 /**
  * Remove an event from a personal calendar
  */
 export async function removeEventFromCalendar(calendarToken: string, eventId: string): Promise<boolean> {
-  const calendar = await getCalendarByToken(calendarToken);
-  if (!calendar) return false;
-
-  const { error } = await supabase
-    .from('it_calendar_events')
-    .delete()
-    .eq('calendar_id', calendar.id)
-    .eq('event_id', eventId);
+  const { data, error } = await supabase.rpc('cal_remove_event', {
+    p_site: CALENDAR_SITE,
+    p_token: calendarToken,
+    p_event_id: eventId,
+  });
 
   if (error) {
     console.error('Error removing event from calendar:', error);
     return false;
   }
 
-  return true;
+  return data === true;
 }
 
 /**
- * Get all events in a personal calendar
+ * Get all events in a personal calendar, sorted by start date.
  */
 export async function getCalendarEvents(calendarToken: string): Promise<Event[]> {
-  const calendar = await getCalendarByToken(calendarToken);
-  if (!calendar) return [];
-
-  const { data, error } = await supabase
-    .from('it_calendar_events')
-    .select('event_id, it_events(*)')
-    .eq('calendar_id', calendar.id);
+  const { data, error } = await supabase.rpc('cal_events', {
+    p_site: CALENDAR_SITE,
+    p_token: calendarToken,
+  });
 
   if (error) {
     console.error('Error fetching calendar events:', error);
     return [];
   }
 
-  // Extract events from the joined data
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  return data?.map((item: any) => item.it_events as Event).filter(Boolean) || [];
+  return Array.isArray(data) ? (data as Event[]) : [];
 }
 
 /**
  * Check if an event is in a personal calendar
  */
 export async function isEventInCalendar(calendarToken: string, eventId: string): Promise<boolean> {
-  const calendar = await getCalendarByToken(calendarToken);
-  if (!calendar) return false;
-
-  const { data, error } = await supabase
-    .from('it_calendar_events')
-    .select('event_id')
-    .eq('calendar_id', calendar.id)
-    .eq('event_id', eventId)
-    .single();
+  const { data, error } = await supabase.rpc('cal_has_event', {
+    p_site: CALENDAR_SITE,
+    p_token: calendarToken,
+    p_event_id: eventId,
+  });
 
   if (error) return false;
-  return !!data;
+  return data === true;
 }
 
 /**

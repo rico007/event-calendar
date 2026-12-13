@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { checkSubmission } from '@/lib/submission-guard';
 import { createClient } from '@supabase/supabase-js';
 
 const supabase = createClient(
@@ -91,6 +92,13 @@ async function notifyByEmail(fields: Record<string, string | undefined | null>):
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
+
+    // Spam trap, field limits and a best-effort per-IP limit.
+    const guard = checkSubmission(request, body);
+    if (!guard.ok) {
+      if (guard.fakeSuccess) return NextResponse.json({ success: true, notified: false });
+      return NextResponse.json({ error: guard.error }, { status: guard.status });
+    }
 
     const {
       submitter_name,
