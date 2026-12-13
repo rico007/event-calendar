@@ -1,4 +1,9 @@
 /**
+ * NOTE (2026-12-13): inserts into `events` now require the service role key;
+ * this script uses the anon key and will be refused by RLS. Use
+ * scripts/import-csv.ts (SUPABASE_SERVICE_KEY) for bulk loads instead.
+ */
+/**
  * Script to load events from JSON file into Supabase database
  * Run with: node scripts/load_events_to_supabase.js
  */
