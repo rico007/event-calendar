@@ -14,7 +14,11 @@ Cleaning rules:
   * tags: research keywords mapped onto the site's curated tag list (TAG_RULES).
 
 Usage:
-    python3 app/scripts/build_new_site_insert.py <site>   (ai | ecommerce)
+    python3 app/scripts/build_new_site_insert.py <site> [<tag>]   (site: ai | ecommerce)
+
+With <tag>, only research files named *_<tag>*_2027.json are read and the output goes to
+insert_<tag>_2027.sql / review_<tag>_2027.csv (for a later pass, so earlier rows are not
+inserted twice).
 """
 from __future__ import annotations
 
@@ -46,7 +50,8 @@ SITES = {
     },
     "ecommerce": {
         "dir": "E-Commerce Events/research-2027", "table": "ecommerce_events",
-        "skip": {"LogiMAT"},
+        "skip": {"LogiMAT", "Balkan eCommerce Summit", "Shopping Today",
+                 "Meet Magento Netherlands", "All4Customer Paris"},
         "tags": {
             "Online Retail": ["e-commerce", "online retail", "retail", "merchants"],
             "Marketplaces": ["marketplace"],
@@ -65,7 +70,7 @@ SITES = {
     },
 }
 
-CITY_FIX = {"Berlin area": "Berlin", "Zurich Airport": "Zurich"}
+CITY_FIX = {"Berlin area": "Berlin", "Zurich Airport": "Zurich", "Nadarzyn near Warsaw": "Warsaw"}
 
 
 def city(loc: str) -> str:
@@ -97,9 +102,12 @@ def q(v: str | None) -> str:
 
 def main() -> None:
     site = SITES[sys.argv[1]]
+    tag = sys.argv[2] if len(sys.argv) > 2 else ""
+    pattern = f"*_{tag}*_2027.json" if tag else "*_2027.json"
+    suffix = f"{tag}_2027" if tag else "2027"
     base = REPO / site["dir"]
     rows = []
-    for f in sorted(glob.glob(str(base / "*_2027.json"))):
+    for f in sorted(glob.glob(str(base / pattern))):
         for e in json.load(open(f)):
             if e["name"] in site["skip"]:
                 continue
@@ -121,13 +129,13 @@ def main() -> None:
                          q(r["target_group"]), q(r["visitor_count"])]) + ")"
         for r in rows)
     sql = f"insert into public.{site['table']} ({', '.join(cols)}) values\n{values};\n"
-    (base / "insert_2027.sql").write_text(sql)
-    with open(base / "review_2027.csv", "w", newline="") as fh:
+    (base / f"insert_{suffix}.sql").write_text(sql)
+    with open(base / f"review_{suffix}.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
     dash = [r["name"] for r in rows if any(ch in json.dumps(r, ensure_ascii=False) for ch in "–—")]
-    print(f"{len(rows)} rows -> {base / 'insert_2027.sql'}; rows with dashes: {dash}")
+    print(f"{len(rows)} rows -> {base / f'insert_{suffix}.sql'}; rows with dashes: {dash}")
 
 
 if __name__ == "__main__":
