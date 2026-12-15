@@ -34,7 +34,7 @@ REPO = Path(__file__).resolve().parents[2]
 SITES = {
     "ai": {
         "dir": "AI Events/research-2027", "table": "ai_events",
-        "skip": {"Geneva AI Summit", "KI-Summit Germany"},
+        "skip": {"Geneva AI Summit", "KI-Summit Germany", "IDC AI Leadership Summit Spain"},
         "tags": {
             "Generative AI": ["generative", "llm", "genai"],
             "Machine Learning": ["machine learning", "pytorch", "data mining"],
